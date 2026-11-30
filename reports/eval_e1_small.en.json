@@ -1,0 +1,1159 @@
+{
+ "condition": "e1",
+ "model": "openai/whisper-small.en",
+ "tag": "small.en",
+ "n_items": 154,
+ "wer_all": {
+  "wer": 49.39,
+  "utts": 154,
+  "words": 1067,
+  "S": 269,
+  "D": 34,
+  "I": 224
+ },
+ "wer_primary": {
+  "wer": 49.25,
+  "utts": 153,
+  "words": 1064,
+  "S": 267,
+  "D": 33,
+  "I": 224
+ },
+ "cer_primary": {
+  "cer": 37.69
+ },
+ "flagged_excluded": 1,
+ "rtf": 0.13,
+ "audio_min": 20.5,
+ "infer_sec": 160.3,
+ "per_speaker": {
+  "01M": {
+   "wer": 77.03,
+   "utts": 31,
+   "words": 222,
+   "S": 139,
+   "D": 15,
+   "I": 17
+  },
+  "03F": {
+   "wer": 33.8,
+   "utts": 31,
+   "words": 213,
+   "S": 23,
+   "D": 7,
+   "I": 42
+  },
+  "11M": {
+   "wer": 82.03,
+   "utts": 31,
+   "words": 217,
+   "S": 55,
+   "D": 8,
+   "I": 115
+  },
+  "16M": {
+   "wer": 23.08,
+   "utts": 30,
+   "words": 208,
+   "S": 30,
+   "D": 3,
+   "I": 15
+  },
+  "30F": {
+   "wer": 26.96,
+   "utts": 30,
+   "words": 204,
+   "S": 20,
+   "D": 0,
+   "I": 35
+  }
+ },
+ "utterances": [
+  {
+   "id": "01M-Assessment-002A",
+   "speaker": "01M",
+   "ref_n": "one two three four five six seven eight nine one zero",
+   "hyp_n": "one two three four five six seven eight",
+   "snr_flagged": false
+  },
+  {
+   "id": "01M-Assessment-003A",
+   "speaker": "01M",
+   "ref_n": "one two three four five six seven eight nine one zero",
+   "hyp_n": "one two three four five six seven eight nine ten",
+   "snr_flagged": false
+  },
+  {
+   "id": "01M-Assessment-021A",
+   "speaker": "01M",
+   "ref_n": "a sock a tore a chore a chip",
+   "hyp_n": "i got a core i sure i cant",
+   "snr_flagged": false
+  },
+  {
+   "id": "01M-Assessment-022A",
+   "speaker": "01M",
+   "ref_n": "a sock a tore a chore a chip",
+   "hyp_n": "ive got a core a chore a chat",
+   "snr_flagged": false
+  },
+  {
+   "id": "01M-Assessment-023A",
+   "speaker": "01M",
+   "ref_n": "a she a kip a sore a chop",
+   "hyp_n": "is he a kip or a chop",
+   "snr_flagged": false
+  },
+  {
+   "id": "01M-Assessment-024A",
+   "speaker": "01M",
+   "ref_n": "a chew a shack a ship a cool",
+   "hyp_n": "acute i start i shift i go",
+   "snr_flagged": false
+  },
+  {
+   "id": "01M-Assessment-025A",
+   "speaker": "01M",
+   "ref_n": "a keep a shoot a chap a suit",
+   "hyp_n": "i keep i shoot i chat i sleep",
+   "snr_flagged": false
+  },
+  {
+   "id": "01M-Assessment-026A",
+   "speaker": "01M",
+   "ref_n": "a core a sip a cop a tool",
+   "hyp_n": "ako or a sta ako ako",
+   "snr_flagged": false
+  },
+  {
+   "id": "01M-Assessment-027A",
+   "speaker": "01M",
+   "ref_n": "a tip a top a sea a tan",
+   "hyp_n": "i cut a cup i see a can",
+   "snr_flagged": false
+  },
+  {
+   "id": "01M-Assessment-028A",
+   "speaker": "01M",
+   "ref_n": "a can a cheer a shock a sack",
+   "hyp_n": "i cant achieve a shot like that",
+   "snr_flagged": false
+  },
+  {
+   "id": "01M-Assessment-029A",
+   "speaker": "01M",
+   "ref_n": "a shore a team",
+   "hyp_n": "assure aqim",
+   "snr_flagged": false
+  },
+  {
+   "id": "01M-Assessment-030C",
+   "speaker": "01M",
+   "ref_n": "naughty neil saw a robin in a nest",
+   "hyp_n": "not in the old school im wrong with mma",
+   "snr_flagged": false
+  },
+  {
+   "id": "01M-Assessment-031C",
+   "speaker": "01M",
+   "ref_n": "tiny tim is putting a hat on",
+   "hyp_n": "tiny come and put your heart on",
+   "snr_flagged": false
+  },
+  {
+   "id": "01M-Assessment-032C",
+   "speaker": "01M",
+   "ref_n": "my daddy mended a door",
+   "hyp_n": "my government is a goal",
+   "snr_flagged": false
+  },
+  {
+   "id": "01M-Assessment-033C",
+   "speaker": "01M",
+   "ref_n": "i saw sam sitting on a bus",
+   "hyp_n": "i suppose that is all i have got",
+   "snr_flagged": false
+  },
+  {
+   "id": "01M-Assessment-034C",
+   "speaker": "01M",
+   "ref_n": "funny shaun is washing a dirty dish",
+   "hyp_n": "ill be sure to watch it after eight days",
+   "snr_flagged": false
+  },
+  {
+   "id": "01M-Assessment-035C",
+   "speaker": "01M",
+   "ref_n": "cheeky charlies watching a football match",
+   "hyp_n": "chitty charlie whats your football match",
+   "snr_flagged": false
+  },
+  {
+   "id": "01M-Assessment-036C",
+   "speaker": "01M",
+   "ref_n": "jolly johns got a magic badge",
+   "hyp_n": "jolly joyce got a massive glass",
+   "snr_flagged": false
+  },
+  {
+   "id": "01M-Assessment-037C",
+   "speaker": "01M",
+   "ref_n": "happy karen is making a cake",
+   "hyp_n": "happy karen with making a cake",
+   "snr_flagged": false
+  },
+  {
+   "id": "01M-Assessment-038C",
+   "speaker": "01M",
+   "ref_n": "baby garys got a bag of lego",
+   "hyp_n": "im going to take a picture of her",
+   "snr_flagged": false
+  },
+  {
+   "id": "01M-Assessment-039C",
+   "speaker": "01M",
+   "ref_n": "the puppy is playing with a rope",
+   "hyp_n": "with cochlear flame with our rope",
+   "snr_flagged": false
+  },
+  {
+   "id": "01M-Assessment-040C",
+   "speaker": "01M",
+   "ref_n": "bouncy bob is a baby boy",
+   "hyp_n": "some people have been deployed",
+   "snr_flagged": false
+  },
+  {
+   "id": "01M-Assessment-041C",
+   "speaker": "01M",
+   "ref_n": "the phone fell off the shelf",
+   "hyp_n": "lets blow this guy off the shelf",
+   "snr_flagged": false
+  },
+  {
+   "id": "01M-Assessment-042C",
+   "speaker": "01M",
+   "ref_n": "the hamster scrambled up stewarts sleeve",
+   "hyp_n": "the hump that scrambled up short sleeved",
+   "snr_flagged": false
+  },
+  {
+   "id": "01M-Assessment-043C",
+   "speaker": "01M",
+   "ref_n": "the nasty boy tossed the basket into the box",
+   "hyp_n": "the last day boys crossed the basket and threw the box",
+   "snr_flagged": false
+  },
+  {
+   "id": "01M-Assessment-048C",
+   "speaker": "01M",
+   "ref_n": "i saw sam sitting on a bus",
+   "hyp_n": "i still stand the area class",
+   "snr_flagged": false
+  },
+  {
+   "id": "01M-Assessment-049C",
+   "speaker": "01M",
+   "ref_n": "i saw sam sitting on a bus",
+   "hyp_n": "i still stand the area class",
+   "snr_flagged": false
+  },
+  {
+   "id": "01M-Assessment-050C",
+   "speaker": "01M",
+   "ref_n": "funny shaun is washing a dirty dish",
+   "hyp_n": "im going to show them what shade ive got in this",
+   "snr_flagged": false
+  },
+  {
+   "id": "01M-Assessment-051C",
+   "speaker": "01M",
+   "ref_n": "cheeky charlies watching a football match",
+   "hyp_n": "she is charlies watcher but wont match",
+   "snr_flagged": false
+  },
+  {
+   "id": "01M-Assessment-052C",
+   "speaker": "01M",
+   "ref_n": "jolly johns got a magic badge",
+   "hyp_n": "can only join but im actually fast",
+   "snr_flagged": false
+  },
+  {
+   "id": "01M-Assessment-053C",
+   "speaker": "01M",
+   "ref_n": "the hamster scrambled up stewarts sleeve",
+   "hyp_n": "the ham is a scramble cut short sleeve",
+   "snr_flagged": false
+  },
+  {
+   "id": "03F-Assessment-002A",
+   "speaker": "03F",
+   "ref_n": "one two three four five six seven eight nine one zero",
+   "hyp_n": "one two three four five six seven eight nine ten",
+   "snr_flagged": false
+  },
+  {
+   "id": "03F-Assessment-012A",
+   "speaker": "03F",
+   "ref_n": "bang",
+   "hyp_n": "oh hang on bang bang you do it good girl",
+   "snr_flagged": false
+  },
+  {
+   "id": "03F-Assessment-021A",
+   "speaker": "03F",
+   "ref_n": "a sock a tore a chore a chip",
+   "hyp_n": "a sock a toe a chore a chip",
+   "snr_flagged": false
+  },
+  {
+   "id": "03F-Assessment-022A",
+   "speaker": "03F",
+   "ref_n": "a she a kip a sore a chop",
+   "hyp_n": "a she a kip a sore a chop",
+   "snr_flagged": false
+  },
+  {
+   "id": "03F-Assessment-023A",
+   "speaker": "03F",
+   "ref_n": "a chew a shack a ship a cool",
+   "hyp_n": "a tube a shark a ship a cool",
+   "snr_flagged": false
+  },
+  {
+   "id": "03F-Assessment-024A",
+   "speaker": "03F",
+   "ref_n": "a keep a shoot a chap a suit",
+   "hyp_n": "a keep a shoot a chat a suit good girl",
+   "snr_flagged": false
+  },
+  {
+   "id": "03F-Assessment-025A",
+   "speaker": "03F",
+   "ref_n": "a core a sip a cop a tool",
+   "hyp_n": "a core a cup a tool",
+   "snr_flagged": false
+  },
+  {
+   "id": "03F-Assessment-026A",
+   "speaker": "03F",
+   "ref_n": "a tip a top a sea a tan",
+   "hyp_n": "a tip a tip a top a sea a tan",
+   "snr_flagged": false
+  },
+  {
+   "id": "03F-Assessment-027A",
+   "speaker": "03F",
+   "ref_n": "a can a cheer a shock a sack",
+   "hyp_n": "a can a cheer a shock a sack",
+   "snr_flagged": false
+  },
+  {
+   "id": "03F-Assessment-028A",
+   "speaker": "03F",
+   "ref_n": "a shore a team",
+   "hyp_n": "asho atin",
+   "snr_flagged": false
+  },
+  {
+   "id": "03F-Assessment-029C",
+   "speaker": "03F",
+   "ref_n": "naughty neil saw a robin in a nest",
+   "hyp_n": "naughty nails saw a robin in a nest",
+   "snr_flagged": false
+  },
+  {
+   "id": "03F-Assessment-030C",
+   "speaker": "03F",
+   "ref_n": "tiny tim is putting a hat on",
+   "hyp_n": "tiny tim is putting a hat on",
+   "snr_flagged": false
+  },
+  {
+   "id": "03F-Assessment-031C",
+   "speaker": "03F",
+   "ref_n": "my daddy mended a door",
+   "hyp_n": "my daddy mended a door",
+   "snr_flagged": false
+  },
+  {
+   "id": "03F-Assessment-032C",
+   "speaker": "03F",
+   "ref_n": "i saw sam sitting on a bus",
+   "hyp_n": "im sorry i didnt press the button",
+   "snr_flagged": false
+  },
+  {
+   "id": "03F-Assessment-033C",
+   "speaker": "03F",
+   "ref_n": "i saw sam sitting on a bus",
+   "hyp_n": "i saw sam sitting on a bus",
+   "snr_flagged": false
+  },
+  {
+   "id": "03F-Assessment-034C",
+   "speaker": "03F",
+   "ref_n": "funny shaun is washing a dirty dish",
+   "hyp_n": "youre too quick funny sean is washing a dirty dish you try it without me funny sean is washing the dirty dish your turn okay",
+   "snr_flagged": false
+  },
+  {
+   "id": "03F-Assessment-035C",
+   "speaker": "03F",
+   "ref_n": "cheeky charlies watching a football match",
+   "hyp_n": "cheeky charlie ill say it first cheaky charlie is watching a football match",
+   "snr_flagged": false
+  },
+  {
+   "id": "03F-Assessment-036C",
+   "speaker": "03F",
+   "ref_n": "jolly johns got a magic badge",
+   "hyp_n": "jolly johns got a magic badge good girl",
+   "snr_flagged": false
+  },
+  {
+   "id": "03F-Assessment-037C",
+   "speaker": "03F",
+   "ref_n": "happy karen is making a cake",
+   "hyp_n": "happy karen is making a cake",
+   "snr_flagged": false
+  },
+  {
+   "id": "03F-Assessment-038C",
+   "speaker": "03F",
+   "ref_n": "baby garys got a bag of lego",
+   "hyp_n": "baby garys got a bag of legos good girl",
+   "snr_flagged": false
+  },
+  {
+   "id": "03F-Assessment-039C",
+   "speaker": "03F",
+   "ref_n": "the puppy is playing with a rope",
+   "hyp_n": "the puppy is playing with a rope",
+   "snr_flagged": false
+  },
+  {
+   "id": "03F-Assessment-040C",
+   "speaker": "03F",
+   "ref_n": "bouncy bob is a baby boy",
+   "hyp_n": "bouncy bob is a baby boy",
+   "snr_flagged": false
+  },
+  {
+   "id": "03F-Assessment-041C",
+   "speaker": "03F",
+   "ref_n": "the phone fell off the shelf",
+   "hyp_n": "the phone fell off the shelf",
+   "snr_flagged": false
+  },
+  {
+   "id": "03F-Assessment-042C",
+   "speaker": "03F",
+   "ref_n": "the hamster scrambled up stewarts sleeve",
+   "hyp_n": "the hamster scrambled up stuarts sleeve",
+   "snr_flagged": false
+  },
+  {
+   "id": "03F-Assessment-043C",
+   "speaker": "03F",
+   "ref_n": "the nasty boy tossed the basket into the box",
+   "hyp_n": "the nasty boy tossed the basket into the box",
+   "snr_flagged": false
+  },
+  {
+   "id": "03F-Assessment-048C",
+   "speaker": "03F",
+   "ref_n": "i saw sam sitting on a bus",
+   "hyp_n": "im sitting on a bus",
+   "snr_flagged": false
+  },
+  {
+   "id": "03F-Assessment-049C",
+   "speaker": "03F",
+   "ref_n": "funny shaun is washing a dirty dish",
+   "hyp_n": "funny sean is washing a dirty dish",
+   "snr_flagged": false
+  },
+  {
+   "id": "03F-Assessment-050C",
+   "speaker": "03F",
+   "ref_n": "cheeky charlies watching a football match",
+   "hyp_n": "cheeky charlies watching a football match",
+   "snr_flagged": false
+  },
+  {
+   "id": "03F-Assessment-051C",
+   "speaker": "03F",
+   "ref_n": "jolly johns got a magic badge",
+   "hyp_n": "jolly johns got a magic badge",
+   "snr_flagged": false
+  },
+  {
+   "id": "03F-Assessment-052C",
+   "speaker": "03F",
+   "ref_n": "the hamster scrambled up stewarts sleeve",
+   "hyp_n": "the hamster scrambled up stuarts sleeve",
+   "snr_flagged": false
+  },
+  {
+   "id": "03F-Assessment-053C",
+   "speaker": "03F",
+   "ref_n": "the nasty boy tossed the basket into the box",
+   "hyp_n": "the nasty boy tossed the basket into the box",
+   "snr_flagged": false
+  },
+  {
+   "id": "11M-Assessment-002A",
+   "speaker": "11M",
+   "ref_n": "one two three four five six seven eight nine one zero",
+   "hyp_n": "one two three four five six seven eight nine ten",
+   "snr_flagged": false
+  },
+  {
+   "id": "11M-Assessment-004A",
+   "speaker": "11M",
+   "ref_n": "one two three four five six seven eight nine one zero",
+   "hyp_n": "one two three four five six seven eight nine ten",
+   "snr_flagged": false
+  },
+  {
+   "id": "11M-Assessment-015A",
+   "speaker": "11M",
+   "ref_n": "bang",
+   "hyp_n": "lets get one",
+   "snr_flagged": false
+  },
+  {
+   "id": "11M-Assessment-026A",
+   "speaker": "11M",
+   "ref_n": "a sock a tore a chore a chip",
+   "hyp_n": "a sore a tore a tore actual actual actual action okay",
+   "snr_flagged": false
+  },
+  {
+   "id": "11M-Assessment-027A",
+   "speaker": "11M",
+   "ref_n": "a she a kip a sore a chop",
+   "hyp_n": "ashii achi akep aki a saw akor achop good",
+   "snr_flagged": false
+  },
+  {
+   "id": "11M-Assessment-028A",
+   "speaker": "11M",
+   "ref_n": "a chew a shack a ship a cool",
+   "hyp_n": "achi achi ashak ashok ashok aku aku good boy",
+   "snr_flagged": false
+  },
+  {
+   "id": "11M-Assessment-029A",
+   "speaker": "11M",
+   "ref_n": "a keep a shoot a chap a suit",
+   "hyp_n": "i keep i shoot i chat i sit",
+   "snr_flagged": false
+  },
+  {
+   "id": "11M-Assessment-030A",
+   "speaker": "11M",
+   "ref_n": "a core a sip a cop a tool",
+   "hyp_n": "a core a set a cup a top a two",
+   "snr_flagged": false
+  },
+  {
+   "id": "11M-Assessment-031A",
+   "speaker": "11M",
+   "ref_n": "a tip a top a sea a tan",
+   "hyp_n": "a tip a top a sea a tan",
+   "snr_flagged": false
+  },
+  {
+   "id": "11M-Assessment-032A",
+   "speaker": "11M",
+   "ref_n": "a can a cheer a shock a sack",
+   "hyp_n": "a can a cheer a shock a sack a sock",
+   "snr_flagged": false
+  },
+  {
+   "id": "11M-Assessment-033A",
+   "speaker": "11M",
+   "ref_n": "a shore a team",
+   "hyp_n": "ashur ati atin",
+   "snr_flagged": false
+  },
+  {
+   "id": "11M-Assessment-034C",
+   "speaker": "11M",
+   "ref_n": "naughty neil saw a robin in a nest",
+   "hyp_n": "naughty neil saw a robin in a nest oh you remembered the last bit well done",
+   "snr_flagged": false
+  },
+  {
+   "id": "11M-Assessment-035C",
+   "speaker": "11M",
+   "ref_n": "tiny tim is putting a hat on",
+   "hyp_n": "tiny tim is putting a hat on",
+   "snr_flagged": false
+  },
+  {
+   "id": "11M-Assessment-036C",
+   "speaker": "11M",
+   "ref_n": "i saw sam sitting on a bus",
+   "hyp_n": "i saw sam sitting on a bus i got sam getting on the bus",
+   "snr_flagged": false
+  },
+  {
+   "id": "11M-Assessment-037C",
+   "speaker": "11M",
+   "ref_n": "my daddy mended a door",
+   "hyp_n": "my dad is going to the door",
+   "snr_flagged": false
+  },
+  {
+   "id": "11M-Assessment-038C",
+   "speaker": "11M",
+   "ref_n": "funny shaun is washing a dirty dish",
+   "hyp_n": "honey sean is washing a dirty dish",
+   "snr_flagged": false
+  },
+  {
+   "id": "11M-Assessment-039C",
+   "speaker": "11M",
+   "ref_n": "cheeky charlies watching a football match",
+   "hyp_n": "cheeky charlies watching a football match",
+   "snr_flagged": false
+  },
+  {
+   "id": "11M-Assessment-040C",
+   "speaker": "11M",
+   "ref_n": "jolly johns got a magic badge",
+   "hyp_n": "johns got a magic badge jilly john from magic badge good boy",
+   "snr_flagged": false
+  },
+  {
+   "id": "11M-Assessment-041C",
+   "speaker": "11M",
+   "ref_n": "happy karen is making a cake",
+   "hyp_n": "karen is making a cake hows karen making the cake",
+   "snr_flagged": false
+  },
+  {
+   "id": "11M-Assessment-042C",
+   "speaker": "11M",
+   "ref_n": "baby garys got a bag of lego",
+   "hyp_n": "garys got a bag of legos baby gary yeah thats good lets try that one again",
+   "snr_flagged": false
+  },
+  {
+   "id": "11M-Assessment-043C",
+   "speaker": "11M",
+   "ref_n": "the puppy is playing with a rope",
+   "hyp_n": "a poppier playing with a wolf",
+   "snr_flagged": false
+  },
+  {
+   "id": "11M-Assessment-044C",
+   "speaker": "11M",
+   "ref_n": "bouncy bob is a baby boy",
+   "hyp_n": "banksy bob is a baby boy",
+   "snr_flagged": false
+  },
+  {
+   "id": "11M-Assessment-045C",
+   "speaker": "11M",
+   "ref_n": "the phone fell off the shelf",
+   "hyp_n": "the phone fell off the shelf",
+   "snr_flagged": false
+  },
+  {
+   "id": "11M-Assessment-046C",
+   "speaker": "11M",
+   "ref_n": "the hamster scrambled up stewarts sleeve",
+   "hyp_n": "scrambled up stewets sleeve the scrambled to the scrambled sleeve good boy lets try that one again the hamster scrambled up scrampled up stewarts sleeve good boy",
+   "snr_flagged": false
+  },
+  {
+   "id": "11M-Assessment-047C",
+   "speaker": "11M",
+   "ref_n": "the nasty boy tossed the basket into the box",
+   "hyp_n": "basket into the box the nasty boy tossed tossed the basket into the bowl good boy",
+   "snr_flagged": false
+  },
+  {
+   "id": "11M-Assessment-053C",
+   "speaker": "11M",
+   "ref_n": "i saw sam sitting on a bus",
+   "hyp_n": "im sitting on a bus i woke up getting on the bus",
+   "snr_flagged": false
+  },
+  {
+   "id": "11M-Assessment-054C",
+   "speaker": "11M",
+   "ref_n": "funny shaun is washing a dirty dish",
+   "hyp_n": "mom is washing a dirty dash i need to show him how to wash it that is it",
+   "snr_flagged": false
+  },
+  {
+   "id": "11M-Assessment-055C",
+   "speaker": "11M",
+   "ref_n": "jolly johns got a magic badge",
+   "hyp_n": "johnny johns got a magic badge who dont got magic badge",
+   "snr_flagged": false
+  },
+  {
+   "id": "11M-Assessment-056C",
+   "speaker": "11M",
+   "ref_n": "cheeky charlies watching a football match",
+   "hyp_n": "g t charlies watching a football match football match",
+   "snr_flagged": false
+  },
+  {
+   "id": "11M-Assessment-057C",
+   "speaker": "11M",
+   "ref_n": "the hamster scrambled up stewarts sleeve",
+   "hyp_n": "the hamster scrambled up stuarts sleeve good boy well do that one in bits okay so the hamster",
+   "snr_flagged": false
+  },
+  {
+   "id": "11M-Assessment-058C",
+   "speaker": "11M",
+   "ref_n": "the nasty boy tossed the basket into the box",
+   "hyp_n": "the nasty boy toss the basket into the box",
+   "snr_flagged": false
+  },
+  {
+   "id": "16M-Assessment-002A",
+   "speaker": "16M",
+   "ref_n": "one two three four five six seven eight nine one zero",
+   "hyp_n": "one two three four five six seven eight nine ten",
+   "snr_flagged": false
+  },
+  {
+   "id": "16M-Assessment-013A",
+   "speaker": "16M",
+   "ref_n": "bang",
+   "hyp_n": "bang bang bang",
+   "snr_flagged": false
+  },
+  {
+   "id": "16M-Assessment-022A",
+   "speaker": "16M",
+   "ref_n": "a sock a tore a chore a chip",
+   "hyp_n": "a sock a tour a chore a chip",
+   "snr_flagged": false
+  },
+  {
+   "id": "16M-Assessment-023A",
+   "speaker": "16M",
+   "ref_n": "a she a kip a sore a chop",
+   "hyp_n": "a she a kep a sore a chomp",
+   "snr_flagged": false
+  },
+  {
+   "id": "16M-Assessment-024A",
+   "speaker": "16M",
+   "ref_n": "a chew a shack a ship a cool",
+   "hyp_n": "achoo a shack a ship a cool",
+   "snr_flagged": false
+  },
+  {
+   "id": "16M-Assessment-025A",
+   "speaker": "16M",
+   "ref_n": "a keep a shoot a chap a suit",
+   "hyp_n": "i keep i shoot i chap i suit",
+   "snr_flagged": false
+  },
+  {
+   "id": "16M-Assessment-026A",
+   "speaker": "16M",
+   "ref_n": "a core a sip a cop a tool",
+   "hyp_n": "a core a sep a cop a tool",
+   "snr_flagged": false
+  },
+  {
+   "id": "16M-Assessment-027A",
+   "speaker": "16M",
+   "ref_n": "a core a sip a cop a tool",
+   "hyp_n": "hes gonna do it sorry a core a sip a cope a two",
+   "snr_flagged": false
+  },
+  {
+   "id": "16M-Assessment-028A",
+   "speaker": "16M",
+   "ref_n": "a tip a top a sea a tan",
+   "hyp_n": "i tip i top i see i tan",
+   "snr_flagged": false
+  },
+  {
+   "id": "16M-Assessment-029A",
+   "speaker": "16M",
+   "ref_n": "a can a cheer a shock a sack",
+   "hyp_n": "a can a cheer a shock a sack",
+   "snr_flagged": false
+  },
+  {
+   "id": "16M-Assessment-030A",
+   "speaker": "16M",
+   "ref_n": "a shore a team",
+   "hyp_n": "assure a team",
+   "snr_flagged": false
+  },
+  {
+   "id": "16M-Assessment-031C",
+   "speaker": "16M",
+   "ref_n": "naughty neil saw a robin in a nest",
+   "hyp_n": "naughty neil saw a robin in a nest",
+   "snr_flagged": false
+  },
+  {
+   "id": "16M-Assessment-032C",
+   "speaker": "16M",
+   "ref_n": "tiny tim is putting a hat on",
+   "hyp_n": "tiny tim is putting a hat on",
+   "snr_flagged": false
+  },
+  {
+   "id": "16M-Assessment-033C",
+   "speaker": "16M",
+   "ref_n": "my daddy mended a door",
+   "hyp_n": "my daddy made me the door",
+   "snr_flagged": false
+  },
+  {
+   "id": "16M-Assessment-034C",
+   "speaker": "16M",
+   "ref_n": "i saw sam sitting on a bus",
+   "hyp_n": "i saw sam sitting on a bus",
+   "snr_flagged": false
+  },
+  {
+   "id": "16M-Assessment-035C",
+   "speaker": "16M",
+   "ref_n": "funny shaun is washing a dirty dish",
+   "hyp_n": "funny sean was washing a dirty dish",
+   "snr_flagged": false
+  },
+  {
+   "id": "16M-Assessment-036C",
+   "speaker": "16M",
+   "ref_n": "cheeky charlies watching a football match",
+   "hyp_n": "cheeky charlies watching a football match",
+   "snr_flagged": false
+  },
+  {
+   "id": "16M-Assessment-037C",
+   "speaker": "16M",
+   "ref_n": "jolly johns got a magic badge",
+   "hyp_n": "joey johns got a magic badge",
+   "snr_flagged": false
+  },
+  {
+   "id": "16M-Assessment-038C",
+   "speaker": "16M",
+   "ref_n": "happy karen is making a cake",
+   "hyp_n": "happy karen is making a cake",
+   "snr_flagged": false
+  },
+  {
+   "id": "16M-Assessment-039C",
+   "speaker": "16M",
+   "ref_n": "baby garys got a bag of lego",
+   "hyp_n": "baby gatties got a bag of legos baby gaddies got bag of legos",
+   "snr_flagged": false
+  },
+  {
+   "id": "16M-Assessment-040C",
+   "speaker": "16M",
+   "ref_n": "the puppy is playing with a rope",
+   "hyp_n": "the puppy is playing with a rope",
+   "snr_flagged": false
+  },
+  {
+   "id": "16M-Assessment-041C",
+   "speaker": "16M",
+   "ref_n": "bouncy bob is a baby boy",
+   "hyp_n": "bouncy bob is a baby boy",
+   "snr_flagged": false
+  },
+  {
+   "id": "16M-Assessment-042C",
+   "speaker": "16M",
+   "ref_n": "the hamster scrambled up stewarts sleeve",
+   "hyp_n": "the hamster scrambled up stuarts sleeve",
+   "snr_flagged": false
+  },
+  {
+   "id": "16M-Assessment-043C",
+   "speaker": "16M",
+   "ref_n": "the nasty boy tossed the basket into the box",
+   "hyp_n": "the nasty boy tossed the basket into the box",
+   "snr_flagged": false
+  },
+  {
+   "id": "16M-Assessment-050C",
+   "speaker": "16M",
+   "ref_n": "i saw sam sitting on a bus",
+   "hyp_n": "i saw sam setting on a bus",
+   "snr_flagged": false
+  },
+  {
+   "id": "16M-Assessment-051C",
+   "speaker": "16M",
+   "ref_n": "funny shaun is washing a dirty dish",
+   "hyp_n": "funny sean is washing a dirty dish",
+   "snr_flagged": false
+  },
+  {
+   "id": "16M-Assessment-052C",
+   "speaker": "16M",
+   "ref_n": "cheeky charlies watching a football match",
+   "hyp_n": "cheeky charlie is watching a football match",
+   "snr_flagged": false
+  },
+  {
+   "id": "16M-Assessment-053C",
+   "speaker": "16M",
+   "ref_n": "jolly johns got a magic badge",
+   "hyp_n": "jolly johns got a magic badge",
+   "snr_flagged": false
+  },
+  {
+   "id": "16M-Assessment-054C",
+   "speaker": "16M",
+   "ref_n": "the hamster scrambled up stewarts sleeve",
+   "hyp_n": "the hamster scrambled up stuarts sleeve",
+   "snr_flagged": false
+  },
+  {
+   "id": "16M-Assessment-055C",
+   "speaker": "16M",
+   "ref_n": "the nasty boy tossed the basket into the box",
+   "hyp_n": "the nasty boy tossed the basket into the box",
+   "snr_flagged": false
+  },
+  {
+   "id": "30F-Assessment-001A",
+   "speaker": "30F",
+   "ref_n": "swallow sag beg",
+   "hyp_n": "thank you",
+   "snr_flagged": true
+  },
+  {
+   "id": "30F-Assessment-012A",
+   "speaker": "30F",
+   "ref_n": "bang",
+   "hyp_n": "bang bang bang",
+   "snr_flagged": false
+  },
+  {
+   "id": "30F-Assessment-021A",
+   "speaker": "30F",
+   "ref_n": "a sock a tore a chore a chip",
+   "hyp_n": "a sock a tour a chore a chip",
+   "snr_flagged": false
+  },
+  {
+   "id": "30F-Assessment-022A",
+   "speaker": "30F",
+   "ref_n": "a sock a tore a chore a chip",
+   "hyp_n": "a sock a tour a chore a chip",
+   "snr_flagged": false
+  },
+  {
+   "id": "30F-Assessment-023A",
+   "speaker": "30F",
+   "ref_n": "a she a kip a sore a chop",
+   "hyp_n": "a she a kep a sore a chop",
+   "snr_flagged": false
+  },
+  {
+   "id": "30F-Assessment-024A",
+   "speaker": "30F",
+   "ref_n": "a chew a shack a ship a cool",
+   "hyp_n": "a true a shack a ship a cool",
+   "snr_flagged": false
+  },
+  {
+   "id": "30F-Assessment-025A",
+   "speaker": "30F",
+   "ref_n": "a keep a shoot a chap a suit",
+   "hyp_n": "i keep a shit a chap a suit",
+   "snr_flagged": false
+  },
+  {
+   "id": "30F-Assessment-026A",
+   "speaker": "30F",
+   "ref_n": "a core a sip a cop a tool",
+   "hyp_n": "a core a sip a cop a two a core a sip a cop a two",
+   "snr_flagged": false
+  },
+  {
+   "id": "30F-Assessment-027A",
+   "speaker": "30F",
+   "ref_n": "a tip a top a sea a tan",
+   "hyp_n": "a tip a top a sea a tan",
+   "snr_flagged": false
+  },
+  {
+   "id": "30F-Assessment-028A",
+   "speaker": "30F",
+   "ref_n": "a can a cheer a shock a sack",
+   "hyp_n": "a can a cheer a shulk a sack",
+   "snr_flagged": false
+  },
+  {
+   "id": "30F-Assessment-029A",
+   "speaker": "30F",
+   "ref_n": "a can a cheer a shock a sack",
+   "hyp_n": "a can a cheer a shulk a sack a can a cheer a shulk a snack and a sack at the end sack good girl",
+   "snr_flagged": false
+  },
+  {
+   "id": "30F-Assessment-030C",
+   "speaker": "30F",
+   "ref_n": "naughty neil saw a robin in a nest",
+   "hyp_n": "naughty neil saw a robin in a nest",
+   "snr_flagged": false
+  },
+  {
+   "id": "30F-Assessment-031C",
+   "speaker": "30F",
+   "ref_n": "naughty neil saw a robin in a nest",
+   "hyp_n": "naughty neil saw a robin in a nest",
+   "snr_flagged": false
+  },
+  {
+   "id": "30F-Assessment-032C",
+   "speaker": "30F",
+   "ref_n": "tiny tim is putting a hat on",
+   "hyp_n": "tiny tim is putting a hat on",
+   "snr_flagged": false
+  },
+  {
+   "id": "30F-Assessment-033C",
+   "speaker": "30F",
+   "ref_n": "my daddy mended a door",
+   "hyp_n": "my daddy mended the door",
+   "snr_flagged": false
+  },
+  {
+   "id": "30F-Assessment-034C",
+   "speaker": "30F",
+   "ref_n": "i saw sam sitting on a bus",
+   "hyp_n": "i saw sam sitting on a bus",
+   "snr_flagged": false
+  },
+  {
+   "id": "30F-Assessment-035C",
+   "speaker": "30F",
+   "ref_n": "funny shaun is washing a dirty dish",
+   "hyp_n": "funny sean is washing a dirty dish",
+   "snr_flagged": false
+  },
+  {
+   "id": "30F-Assessment-036C",
+   "speaker": "30F",
+   "ref_n": "cheeky charlies watching a football match",
+   "hyp_n": "cheeky charlie is watching a football match",
+   "snr_flagged": false
+  },
+  {
+   "id": "30F-Assessment-037C",
+   "speaker": "30F",
+   "ref_n": "jolly johns got a magic badge",
+   "hyp_n": "jolly johns got a magic badge",
+   "snr_flagged": false
+  },
+  {
+   "id": "30F-Assessment-038C",
+   "speaker": "30F",
+   "ref_n": "happy karen is making a cake",
+   "hyp_n": "happy karen is making a cake",
+   "snr_flagged": false
+  },
+  {
+   "id": "30F-Assessment-039C",
+   "speaker": "30F",
+   "ref_n": "baby garys got a bag of lego",
+   "hyp_n": "baby gaddies go to bag of lego baby gaddies go to bag of lego",
+   "snr_flagged": false
+  },
+  {
+   "id": "30F-Assessment-040C",
+   "speaker": "30F",
+   "ref_n": "the puppy is playing with a rope",
+   "hyp_n": "the puppy is playing with a rope",
+   "snr_flagged": false
+  },
+  {
+   "id": "30F-Assessment-041C",
+   "speaker": "30F",
+   "ref_n": "bouncy bob is a baby boy",
+   "hyp_n": "bouncy bob is a baby boy",
+   "snr_flagged": false
+  },
+  {
+   "id": "30F-Assessment-042C",
+   "speaker": "30F",
+   "ref_n": "the phone fell off the shelf",
+   "hyp_n": "the phone fell off the shelf",
+   "snr_flagged": false
+  },
+  {
+   "id": "30F-Assessment-043C",
+   "speaker": "30F",
+   "ref_n": "the hamster scrambled up stewarts sleeve",
+   "hyp_n": "the hamster scrambled up stuarts sleeve",
+   "snr_flagged": false
+  },
+  {
+   "id": "30F-Assessment-050C",
+   "speaker": "30F",
+   "ref_n": "i saw sam sitting on a bus",
+   "hyp_n": "i saw sam setting on a bus",
+   "snr_flagged": false
+  },
+  {
+   "id": "30F-Assessment-051C",
+   "speaker": "30F",
+   "ref_n": "i saw sam sitting on a bus",
+   "hyp_n": "i saw sam setting on a bus",
+   "snr_flagged": false
+  },
+  {
+   "id": "30F-Assessment-052C",
+   "speaker": "30F",
+   "ref_n": "funny shaun is washing a dirty dish",
+   "hyp_n": "funny sean is washing a dirty dish",
+   "snr_flagged": false
+  },
+  {
+   "id": "30F-Assessment-053C",
+   "speaker": "30F",
+   "ref_n": "cheeky charlies watching a football match",
+   "hyp_n": "cheeky charlies watching a football match",
+   "snr_flagged": false
+  },
+  {
+   "id": "30F-Assessment-054C",
+   "speaker": "30F",
+   "ref_n": "jolly johns got a magic badge",
+   "hyp_n": "jolly johns got a magic badge",
+   "snr_flagged": false
+  },
+  {
+   "id": "30F-Assessment-055C",
+   "speaker": "30F",
+   "ref_n": "the hamster scrambled up stewarts sleeve",
+   "hyp_n": "the hamster scrambled up stuarts sleeve",
+   "snr_flagged": false
+  }
+ ],
+ "wer_flagged_only": {
+  "wer": 100.0,
+  "utts": 1,
+  "words": 3,
+  "S": 2,
+  "D": 1,
+  "I": 0
+ }
+}

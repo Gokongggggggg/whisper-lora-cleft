@@ -1,0 +1,1616 @@
+{
+ "summary": {
+  "n_utts": 154,
+  "mean_wer_e1": 58.71,
+  "mean_wer_e2": 13.47,
+  "improved_utts": 100,
+  "regressed_utts": 7,
+  "unchanged_utts": 47,
+  "per_speaker": {
+   "01M": {
+    "e1": 79.0,
+    "e2": 41.5
+   },
+   "03F": {
+    "e1": 59.3,
+    "e2": 10.2
+   },
+   "11M": {
+    "e1": 93.0,
+    "e2": 11.7
+   },
+   "16M": {
+    "e1": 28.6,
+    "e2": 0.3
+   },
+   "30F": {
+    "e1": 32.6,
+    "e2": 3.2
+   }
+  },
+  "top_substitutions_e1": [
+   "a->i (x23)",
+   "shaun->sean (x7)",
+   "stewarts->stuarts (x7)",
+   "one->ten (x5)",
+   "a->the (x5)",
+   "chap->chat (x3)",
+   "charlies->is (x3)",
+   "tool->two (x3)",
+   "tore->tour (x3)",
+   "sitting->setting (x3)",
+   "sock->got (x2)",
+   "tore->core (x2)",
+   "a->ako (x2)",
+   "sea->see (x2)",
+   "a->assure (x2)"
+  ],
+  "top_substitutions_e2": [
+   "tore->core (x2)",
+   "scrambled->scramble (x2)",
+   "saw->still (x2)",
+   "sam->stand (x2)",
+   "bus->grass (x2)",
+   "i->im (x2)",
+   "sock->scot (x1)",
+   "sore->gore (x1)",
+   "shack->step (x1)",
+   "chap->chat (x1)",
+   "suit->sleep (x1)",
+   "sip->stit (x1)",
+   "tool->cool (x1)",
+   "tip->kit (x1)",
+   "top->cop (x1)"
+  ],
+  "nonword": {
+   "wer_e1": 303.88,
+   "wer_e2": 207.77,
+   "cer_e1": 319.39,
+   "cer_e2": 145.15,
+   "I_e1": 239,
+   "I_e2": 116
+  }
+ },
+ "utterances": [
+  {
+   "id": "01M-Assessment-002A",
+   "speaker": "01M",
+   "ref": "one two three four five six seven eight nine one zero",
+   "hyp_e1": "one two three four five six seven eight",
+   "hyp_e2": "one two three four five six seven eight",
+   "wer_e1": 27.3,
+   "wer_e2": 27.3,
+   "delta": 0.0
+  },
+  {
+   "id": "01M-Assessment-003A",
+   "speaker": "01M",
+   "ref": "one two three four five six seven eight nine one zero",
+   "hyp_e1": "one two three four five six seven eight nine ten",
+   "hyp_e2": "one two three four five six seven eight nine",
+   "wer_e1": 18.2,
+   "wer_e2": 18.2,
+   "delta": 0.0
+  },
+  {
+   "id": "01M-Assessment-021A",
+   "speaker": "01M",
+   "ref": "a sock a tore a chore a chip",
+   "hyp_e1": "i got a core i sure i cant",
+   "hyp_e2": "a sock a core a chore a chip",
+   "wer_e1": 87.5,
+   "wer_e2": 12.5,
+   "delta": -75.0
+  },
+  {
+   "id": "01M-Assessment-022A",
+   "speaker": "01M",
+   "ref": "a sock a tore a chore a chip",
+   "hyp_e1": "ive got a core a chore a chat",
+   "hyp_e2": "a scot a core a chore a chip",
+   "wer_e1": 50.0,
+   "wer_e2": 25.0,
+   "delta": -25.0
+  },
+  {
+   "id": "01M-Assessment-023A",
+   "speaker": "01M",
+   "ref": "a she a kip a sore a chop",
+   "hyp_e1": "is he a kip or a chop",
+   "hyp_e2": "a she a kip a gore a chop",
+   "wer_e1": 50.0,
+   "wer_e2": 12.5,
+   "delta": -37.5
+  },
+  {
+   "id": "01M-Assessment-024A",
+   "speaker": "01M",
+   "ref": "a chew a shack a ship a cool",
+   "hyp_e1": "acute i start i shift i go",
+   "hyp_e2": "a chew a step a ship a cool",
+   "wer_e1": 100.0,
+   "wer_e2": 12.5,
+   "delta": -87.5
+  },
+  {
+   "id": "01M-Assessment-025A",
+   "speaker": "01M",
+   "ref": "a keep a shoot a chap a suit",
+   "hyp_e1": "i keep i shoot i chat i sleep",
+   "hyp_e2": "a keep a shoot a chat a sleep",
+   "wer_e1": 75.0,
+   "wer_e2": 25.0,
+   "delta": -50.0
+  },
+  {
+   "id": "01M-Assessment-026A",
+   "speaker": "01M",
+   "ref": "a core a sip a cop a tool",
+   "hyp_e1": "ako or a sta ako ako",
+   "hyp_e2": "a core a stit a cop a cool",
+   "wer_e1": 87.5,
+   "wer_e2": 25.0,
+   "delta": -62.5
+  },
+  {
+   "id": "01M-Assessment-027A",
+   "speaker": "01M",
+   "ref": "a tip a top a sea a tan",
+   "hyp_e1": "i cut a cup i see a can",
+   "hyp_e2": "a kit a cop a ski a cam",
+   "wer_e1": 75.0,
+   "wer_e2": 50.0,
+   "delta": -25.0
+  },
+  {
+   "id": "01M-Assessment-028A",
+   "speaker": "01M",
+   "ref": "a can a cheer a shock a sack",
+   "hyp_e1": "i cant achieve a shot like that",
+   "hyp_e2": "a cam a cheer a shot a crack",
+   "wer_e1": 87.5,
+   "wer_e2": 37.5,
+   "delta": -50.0
+  },
+  {
+   "id": "01M-Assessment-029A",
+   "speaker": "01M",
+   "ref": "a shore a team",
+   "hyp_e1": "assure aqim",
+   "hyp_e2": "a shore a keem",
+   "wer_e1": 100.0,
+   "wer_e2": 25.0,
+   "delta": -75.0
+  },
+  {
+   "id": "01M-Assessment-030C",
+   "speaker": "01M",
+   "ref": "naughty neil saw a robin in a nest",
+   "hyp_e1": "not in the old school im wrong with mma",
+   "hyp_e2": "not only neils got a rugging in a mess",
+   "wer_e1": 112.5,
+   "wer_e2": 75.0,
+   "delta": -37.5
+  },
+  {
+   "id": "01M-Assessment-031C",
+   "speaker": "01M",
+   "ref": "tiny tim is putting a hat on",
+   "hyp_e1": "tiny come and put your heart on",
+   "hyp_e2": "tiny kim is putting a hat on",
+   "wer_e1": 71.4,
+   "wer_e2": 14.3,
+   "delta": -57.1
+  },
+  {
+   "id": "01M-Assessment-032C",
+   "speaker": "01M",
+   "ref": "my daddy mended a door",
+   "hyp_e1": "my government is a goal",
+   "hyp_e2": "my cara made me a gore",
+   "wer_e1": 60.0,
+   "wer_e2": 80.0,
+   "delta": 20.0
+  },
+  {
+   "id": "01M-Assessment-033C",
+   "speaker": "01M",
+   "ref": "i saw sam sitting on a bus",
+   "hyp_e1": "i suppose that is all i have got",
+   "hyp_e2": "i spoke them sitting on a bus",
+   "wer_e1": 100.0,
+   "wer_e2": 28.6,
+   "delta": -71.4
+  },
+  {
+   "id": "01M-Assessment-034C",
+   "speaker": "01M",
+   "ref": "funny shaun is washing a dirty dish",
+   "hyp_e1": "ill be sure to watch it after eight days",
+   "hyp_e2": "im sure if washer and kurt eat this",
+   "wer_e1": 128.6,
+   "wer_e2": 114.3,
+   "delta": -14.3
+  },
+  {
+   "id": "01M-Assessment-035C",
+   "speaker": "01M",
+   "ref": "cheeky charlies watching a football match",
+   "hyp_e1": "chitty charlie whats your football match",
+   "hyp_e2": "cheeky charlie watching a football match",
+   "wer_e1": 66.7,
+   "wer_e2": 16.7,
+   "delta": -50.0
+  },
+  {
+   "id": "01M-Assessment-036C",
+   "speaker": "01M",
+   "ref": "jolly johns got a magic badge",
+   "hyp_e1": "jolly joyce got a massive glass",
+   "hyp_e2": "jolly joys got a massive glass",
+   "wer_e1": 50.0,
+   "wer_e2": 50.0,
+   "delta": 0.0
+  },
+  {
+   "id": "01M-Assessment-037C",
+   "speaker": "01M",
+   "ref": "happy karen is making a cake",
+   "hyp_e1": "happy karen with making a cake",
+   "hyp_e2": "happy karen with making a cake",
+   "wer_e1": 16.7,
+   "wer_e2": 16.7,
+   "delta": 0.0
+  },
+  {
+   "id": "01M-Assessment-038C",
+   "speaker": "01M",
+   "ref": "baby garys got a bag of lego",
+   "hyp_e1": "im going to take a picture of her",
+   "hyp_e2": "baby garys got a bear a whole day ago",
+   "wer_e1": 85.7,
+   "wer_e2": 71.4,
+   "delta": -14.3
+  },
+  {
+   "id": "01M-Assessment-039C",
+   "speaker": "01M",
+   "ref": "the puppy is playing with a rope",
+   "hyp_e1": "with cochlear flame with our rope",
+   "hyp_e2": "the cockiest limb of our rope",
+   "wer_e1": 71.4,
+   "wer_e2": 71.4,
+   "delta": 0.0
+  },
+  {
+   "id": "01M-Assessment-040C",
+   "speaker": "01M",
+   "ref": "bouncy bob is a baby boy",
+   "hyp_e1": "some people have been deployed",
+   "hyp_e2": "some people have a baby boy",
+   "wer_e1": 100.0,
+   "wer_e2": 50.0,
+   "delta": -50.0
+  },
+  {
+   "id": "01M-Assessment-041C",
+   "speaker": "01M",
+   "ref": "the phone fell off the shelf",
+   "hyp_e1": "lets blow this guy off the shelf",
+   "hyp_e2": "the spoons got a lovely shell",
+   "wer_e1": 66.7,
+   "wer_e2": 83.3,
+   "delta": 16.7
+  },
+  {
+   "id": "01M-Assessment-042C",
+   "speaker": "01M",
+   "ref": "the hamster scrambled up stewarts sleeve",
+   "hyp_e1": "the hump that scrambled up short sleeved",
+   "hyp_e2": "the hamper scramble up short sleeve",
+   "wer_e1": 66.7,
+   "wer_e2": 50.0,
+   "delta": -16.7
+  },
+  {
+   "id": "01M-Assessment-043C",
+   "speaker": "01M",
+   "ref": "the nasty boy tossed the basket into the box",
+   "hyp_e1": "the last day boys crossed the basket and threw the box",
+   "hyp_e2": "the lasty boys cussed the basket into the box",
+   "wer_e1": 66.7,
+   "wer_e2": 33.3,
+   "delta": -33.3
+  },
+  {
+   "id": "01M-Assessment-048C",
+   "speaker": "01M",
+   "ref": "i saw sam sitting on a bus",
+   "hyp_e1": "i still stand the area class",
+   "hyp_e2": "i still stand sitting on a grass",
+   "wer_e1": 85.7,
+   "wer_e2": 42.9,
+   "delta": -42.9
+  },
+  {
+   "id": "01M-Assessment-049C",
+   "speaker": "01M",
+   "ref": "i saw sam sitting on a bus",
+   "hyp_e1": "i still stand the area class",
+   "hyp_e2": "i still stand sitting on a grass",
+   "wer_e1": 85.7,
+   "wer_e2": 42.9,
+   "delta": -42.9
+  },
+  {
+   "id": "01M-Assessment-050C",
+   "speaker": "01M",
+   "ref": "funny shaun is washing a dirty dish",
+   "hyp_e1": "im going to show them what shade ive got in this",
+   "hyp_e2": "bunny saun is watching a garden dish",
+   "wer_e1": 157.1,
+   "wer_e2": 57.1,
+   "delta": -100.0
+  },
+  {
+   "id": "01M-Assessment-051C",
+   "speaker": "01M",
+   "ref": "cheeky charlies watching a football match",
+   "hyp_e1": "she is charlies watcher but wont match",
+   "hyp_e2": "cheeky charlies watching a football match",
+   "wer_e1": 83.3,
+   "wer_e2": 0.0,
+   "delta": -83.3
+  },
+  {
+   "id": "01M-Assessment-052C",
+   "speaker": "01M",
+   "ref": "jolly johns got a magic badge",
+   "hyp_e1": "can only join but im actually fast",
+   "hyp_e2": "cally joes got a messy brush",
+   "wer_e1": 116.7,
+   "wer_e2": 66.7,
+   "delta": -50.0
+  },
+  {
+   "id": "01M-Assessment-053C",
+   "speaker": "01M",
+   "ref": "the hamster scrambled up stewarts sleeve",
+   "hyp_e1": "the ham is a scramble cut short sleeve",
+   "hyp_e2": "the hamster scramble hut shirts sleeve",
+   "wer_e1": 100.0,
+   "wer_e2": 50.0,
+   "delta": -50.0
+  },
+  {
+   "id": "03F-Assessment-002A",
+   "speaker": "03F",
+   "ref": "one two three four five six seven eight nine one zero",
+   "hyp_e1": "one two three four five six seven eight nine ten",
+   "hyp_e2": "one two",
+   "wer_e1": 18.2,
+   "wer_e2": 81.8,
+   "delta": 63.6
+  },
+  {
+   "id": "03F-Assessment-012A",
+   "speaker": "03F",
+   "ref": "bang",
+   "hyp_e1": "oh hang on bang bang you do it good girl",
+   "hyp_e2": "bang",
+   "wer_e1": 900.0,
+   "wer_e2": 0.0,
+   "delta": -900.0
+  },
+  {
+   "id": "03F-Assessment-021A",
+   "speaker": "03F",
+   "ref": "a sock a tore a chore a chip",
+   "hyp_e1": "a sock a toe a chore a chip",
+   "hyp_e2": "a sock a tore a chore a chip",
+   "wer_e1": 12.5,
+   "wer_e2": 0.0,
+   "delta": -12.5
+  },
+  {
+   "id": "03F-Assessment-022A",
+   "speaker": "03F",
+   "ref": "a she a kip a sore a chop",
+   "hyp_e1": "a she a kip a sore a chop",
+   "hyp_e2": "a she a kip a sore a chop",
+   "wer_e1": 0.0,
+   "wer_e2": 0.0,
+   "delta": 0.0
+  },
+  {
+   "id": "03F-Assessment-023A",
+   "speaker": "03F",
+   "ref": "a chew a shack a ship a cool",
+   "hyp_e1": "a tube a shark a ship a cool",
+   "hyp_e2": "a chew a shack a ship a cool",
+   "wer_e1": 25.0,
+   "wer_e2": 0.0,
+   "delta": -25.0
+  },
+  {
+   "id": "03F-Assessment-024A",
+   "speaker": "03F",
+   "ref": "a keep a shoot a chap a suit",
+   "hyp_e1": "a keep a shoot a chat a suit good girl",
+   "hyp_e2": "a keep a shoot a chap a suit",
+   "wer_e1": 37.5,
+   "wer_e2": 0.0,
+   "delta": -37.5
+  },
+  {
+   "id": "03F-Assessment-025A",
+   "speaker": "03F",
+   "ref": "a core a sip a cop a tool",
+   "hyp_e1": "a core a cup a tool",
+   "hyp_e2": "a core a sip a cop a tool",
+   "wer_e1": 37.5,
+   "wer_e2": 0.0,
+   "delta": -37.5
+  },
+  {
+   "id": "03F-Assessment-026A",
+   "speaker": "03F",
+   "ref": "a tip a top a sea a tan",
+   "hyp_e1": "a tip a tip a top a sea a tan",
+   "hyp_e2": "a tip a top a sea a tan",
+   "wer_e1": 25.0,
+   "wer_e2": 0.0,
+   "delta": -25.0
+  },
+  {
+   "id": "03F-Assessment-027A",
+   "speaker": "03F",
+   "ref": "a can a cheer a shock a sack",
+   "hyp_e1": "a can a cheer a shock a sack",
+   "hyp_e2": "a can a cheer a shock a sack",
+   "wer_e1": 0.0,
+   "wer_e2": 0.0,
+   "delta": 0.0
+  },
+  {
+   "id": "03F-Assessment-028A",
+   "speaker": "03F",
+   "ref": "a shore a team",
+   "hyp_e1": "asho atin",
+   "hyp_e2": "a shore a team",
+   "wer_e1": 100.0,
+   "wer_e2": 0.0,
+   "delta": -100.0
+  },
+  {
+   "id": "03F-Assessment-029C",
+   "speaker": "03F",
+   "ref": "naughty neil saw a robin in a nest",
+   "hyp_e1": "naughty nails saw a robin in a nest",
+   "hyp_e2": "a naughty nail saw a robin in a nest",
+   "wer_e1": 12.5,
+   "wer_e2": 25.0,
+   "delta": 12.5
+  },
+  {
+   "id": "03F-Assessment-030C",
+   "speaker": "03F",
+   "ref": "tiny tim is putting a hat on",
+   "hyp_e1": "tiny tim is putting a hat on",
+   "hyp_e2": "tiny tin is putting a hat on",
+   "wer_e1": 0.0,
+   "wer_e2": 14.3,
+   "delta": 14.3
+  },
+  {
+   "id": "03F-Assessment-031C",
+   "speaker": "03F",
+   "ref": "my daddy mended a door",
+   "hyp_e1": "my daddy mended a door",
+   "hyp_e2": "my daddy mended a door",
+   "wer_e1": 0.0,
+   "wer_e2": 0.0,
+   "delta": 0.0
+  },
+  {
+   "id": "03F-Assessment-032C",
+   "speaker": "03F",
+   "ref": "i saw sam sitting on a bus",
+   "hyp_e1": "im sorry i didnt press the button",
+   "hyp_e2": "im sorry i didnt press the button",
+   "wer_e1": 100.0,
+   "wer_e2": 100.0,
+   "delta": 0.0
+  },
+  {
+   "id": "03F-Assessment-033C",
+   "speaker": "03F",
+   "ref": "i saw sam sitting on a bus",
+   "hyp_e1": "i saw sam sitting on a bus",
+   "hyp_e2": "i saw sam sitting on a bus",
+   "wer_e1": 0.0,
+   "wer_e2": 0.0,
+   "delta": 0.0
+  },
+  {
+   "id": "03F-Assessment-034C",
+   "speaker": "03F",
+   "ref": "funny shaun is washing a dirty dish",
+   "hyp_e1": "youre too quick funny sean is washing a dirty dish you try it without me funny sean is washing the dirty dish your turn okay",
+   "hyp_e2": "funny shaun is washing a dirty dish",
+   "wer_e1": 271.4,
+   "wer_e2": 0.0,
+   "delta": -271.4
+  },
+  {
+   "id": "03F-Assessment-035C",
+   "speaker": "03F",
+   "ref": "cheeky charlies watching a football match",
+   "hyp_e1": "cheeky charlie ill say it first cheaky charlie is watching a football match",
+   "hyp_e2": "cheeky charlie is watching a football match",
+   "wer_e1": 133.3,
+   "wer_e2": 33.3,
+   "delta": -100.0
+  },
+  {
+   "id": "03F-Assessment-036C",
+   "speaker": "03F",
+   "ref": "jolly johns got a magic badge",
+   "hyp_e1": "jolly johns got a magic badge good girl",
+   "hyp_e2": "jolly johns got a magic badge",
+   "wer_e1": 33.3,
+   "wer_e2": 0.0,
+   "delta": -33.3
+  },
+  {
+   "id": "03F-Assessment-037C",
+   "speaker": "03F",
+   "ref": "happy karen is making a cake",
+   "hyp_e1": "happy karen is making a cake",
+   "hyp_e2": "happy karen is making a cake",
+   "wer_e1": 0.0,
+   "wer_e2": 0.0,
+   "delta": 0.0
+  },
+  {
+   "id": "03F-Assessment-038C",
+   "speaker": "03F",
+   "ref": "baby garys got a bag of lego",
+   "hyp_e1": "baby garys got a bag of legos good girl",
+   "hyp_e2": "baby garys got a bag of legos",
+   "wer_e1": 42.9,
+   "wer_e2": 14.3,
+   "delta": -28.6
+  },
+  {
+   "id": "03F-Assessment-039C",
+   "speaker": "03F",
+   "ref": "the puppy is playing with a rope",
+   "hyp_e1": "the puppy is playing with a rope",
+   "hyp_e2": "the puppy is playing with a rope",
+   "wer_e1": 0.0,
+   "wer_e2": 0.0,
+   "delta": 0.0
+  },
+  {
+   "id": "03F-Assessment-040C",
+   "speaker": "03F",
+   "ref": "bouncy bob is a baby boy",
+   "hyp_e1": "bouncy bob is a baby boy",
+   "hyp_e2": "bouncy bob is a baby boy",
+   "wer_e1": 0.0,
+   "wer_e2": 0.0,
+   "delta": 0.0
+  },
+  {
+   "id": "03F-Assessment-041C",
+   "speaker": "03F",
+   "ref": "the phone fell off the shelf",
+   "hyp_e1": "the phone fell off the shelf",
+   "hyp_e2": "the phone fell off the shelf",
+   "wer_e1": 0.0,
+   "wer_e2": 0.0,
+   "delta": 0.0
+  },
+  {
+   "id": "03F-Assessment-042C",
+   "speaker": "03F",
+   "ref": "the hamster scrambled up stewarts sleeve",
+   "hyp_e1": "the hamster scrambled up stuarts sleeve",
+   "hyp_e2": "the hamster scrambled up stew at sleeve",
+   "wer_e1": 16.7,
+   "wer_e2": 33.3,
+   "delta": 16.7
+  },
+  {
+   "id": "03F-Assessment-043C",
+   "speaker": "03F",
+   "ref": "the nasty boy tossed the basket into the box",
+   "hyp_e1": "the nasty boy tossed the basket into the box",
+   "hyp_e2": "the nasty boy tossed the basket into the box",
+   "wer_e1": 0.0,
+   "wer_e2": 0.0,
+   "delta": 0.0
+  },
+  {
+   "id": "03F-Assessment-048C",
+   "speaker": "03F",
+   "ref": "i saw sam sitting on a bus",
+   "hyp_e1": "im sitting on a bus",
+   "hyp_e2": "i see sam sitting on a bus",
+   "wer_e1": 42.9,
+   "wer_e2": 14.3,
+   "delta": -28.6
+  },
+  {
+   "id": "03F-Assessment-049C",
+   "speaker": "03F",
+   "ref": "funny shaun is washing a dirty dish",
+   "hyp_e1": "funny sean is washing a dirty dish",
+   "hyp_e2": "funny shaun is washing a dirty dish",
+   "wer_e1": 14.3,
+   "wer_e2": 0.0,
+   "delta": -14.3
+  },
+  {
+   "id": "03F-Assessment-050C",
+   "speaker": "03F",
+   "ref": "cheeky charlies watching a football match",
+   "hyp_e1": "cheeky charlies watching a football match",
+   "hyp_e2": "cheeky charlies watching a football match",
+   "wer_e1": 0.0,
+   "wer_e2": 0.0,
+   "delta": 0.0
+  },
+  {
+   "id": "03F-Assessment-051C",
+   "speaker": "03F",
+   "ref": "jolly johns got a magic badge",
+   "hyp_e1": "jolly johns got a magic badge",
+   "hyp_e2": "jolly johns got a magic badge",
+   "wer_e1": 0.0,
+   "wer_e2": 0.0,
+   "delta": 0.0
+  },
+  {
+   "id": "03F-Assessment-052C",
+   "speaker": "03F",
+   "ref": "the hamster scrambled up stewarts sleeve",
+   "hyp_e1": "the hamster scrambled up stuarts sleeve",
+   "hyp_e2": "the hamster scrambled up stewarts sleeve",
+   "wer_e1": 16.7,
+   "wer_e2": 0.0,
+   "delta": -16.7
+  },
+  {
+   "id": "03F-Assessment-053C",
+   "speaker": "03F",
+   "ref": "the nasty boy tossed the basket into the box",
+   "hyp_e1": "the nasty boy tossed the basket into the box",
+   "hyp_e2": "the nasty boy tossed the basket into the box",
+   "wer_e1": 0.0,
+   "wer_e2": 0.0,
+   "delta": 0.0
+  },
+  {
+   "id": "11M-Assessment-002A",
+   "speaker": "11M",
+   "ref": "one two three four five six seven eight nine one zero",
+   "hyp_e1": "one two three four five six seven eight nine ten",
+   "hyp_e2": "one two three four five six seven eight nine",
+   "wer_e1": 18.2,
+   "wer_e2": 18.2,
+   "delta": 0.0
+  },
+  {
+   "id": "11M-Assessment-004A",
+   "speaker": "11M",
+   "ref": "one two three four five six seven eight nine one zero",
+   "hyp_e1": "one two three four five six seven eight nine ten",
+   "hyp_e2": "one two three four five six seven eight nine one",
+   "wer_e1": 18.2,
+   "wer_e2": 9.1,
+   "delta": -9.1
+  },
+  {
+   "id": "11M-Assessment-015A",
+   "speaker": "11M",
+   "ref": "bang",
+   "hyp_e1": "lets get one",
+   "hyp_e2": "bang",
+   "wer_e1": 300.0,
+   "wer_e2": 0.0,
+   "delta": -300.0
+  },
+  {
+   "id": "11M-Assessment-026A",
+   "speaker": "11M",
+   "ref": "a sock a tore a chore a chip",
+   "hyp_e1": "a sore a tore a tore actual actual actual action okay",
+   "hyp_e2": "a sore a tore a chore a chip",
+   "wer_e1": 87.5,
+   "wer_e2": 12.5,
+   "delta": -75.0
+  },
+  {
+   "id": "11M-Assessment-027A",
+   "speaker": "11M",
+   "ref": "a she a kip a sore a chop",
+   "hyp_e1": "ashii achi akep aki a saw akor achop good",
+   "hyp_e2": "a she a kip a sore a chop",
+   "wer_e1": 100.0,
+   "wer_e2": 0.0,
+   "delta": -100.0
+  },
+  {
+   "id": "11M-Assessment-028A",
+   "speaker": "11M",
+   "ref": "a chew a shack a ship a cool",
+   "hyp_e1": "achi achi ashak ashok ashok aku aku good boy",
+   "hyp_e2": "a chew a shack a ship a cool",
+   "wer_e1": 112.5,
+   "wer_e2": 0.0,
+   "delta": -112.5
+  },
+  {
+   "id": "11M-Assessment-029A",
+   "speaker": "11M",
+   "ref": "a keep a shoot a chap a suit",
+   "hyp_e1": "i keep i shoot i chat i sit",
+   "hyp_e2": "a keep a shoot a chap a suit",
+   "wer_e1": 75.0,
+   "wer_e2": 0.0,
+   "delta": -75.0
+  },
+  {
+   "id": "11M-Assessment-030A",
+   "speaker": "11M",
+   "ref": "a core a sip a cop a tool",
+   "hyp_e1": "a core a set a cup a top a two",
+   "hyp_e2": "a core a sip a cop a tool",
+   "wer_e1": 62.5,
+   "wer_e2": 0.0,
+   "delta": -62.5
+  },
+  {
+   "id": "11M-Assessment-031A",
+   "speaker": "11M",
+   "ref": "a tip a top a sea a tan",
+   "hyp_e1": "a tip a top a sea a tan",
+   "hyp_e2": "a tip a top a sea a tan",
+   "wer_e1": 0.0,
+   "wer_e2": 0.0,
+   "delta": 0.0
+  },
+  {
+   "id": "11M-Assessment-032A",
+   "speaker": "11M",
+   "ref": "a can a cheer a shock a sack",
+   "hyp_e1": "a can a cheer a shock a sack a sock",
+   "hyp_e2": "a can a cheer a shock a sack",
+   "wer_e1": 25.0,
+   "wer_e2": 0.0,
+   "delta": -25.0
+  },
+  {
+   "id": "11M-Assessment-033A",
+   "speaker": "11M",
+   "ref": "a shore a team",
+   "hyp_e1": "ashur ati atin",
+   "hyp_e2": "a shore a team",
+   "wer_e1": 100.0,
+   "wer_e2": 0.0,
+   "delta": -100.0
+  },
+  {
+   "id": "11M-Assessment-034C",
+   "speaker": "11M",
+   "ref": "naughty neil saw a robin in a nest",
+   "hyp_e1": "naughty neil saw a robin in a nest oh you remembered the last bit well done",
+   "hyp_e2": "naughty neil saw a robin in a nest",
+   "wer_e1": 100.0,
+   "wer_e2": 0.0,
+   "delta": -100.0
+  },
+  {
+   "id": "11M-Assessment-035C",
+   "speaker": "11M",
+   "ref": "tiny tim is putting a hat on",
+   "hyp_e1": "tiny tim is putting a hat on",
+   "hyp_e2": "a tiny tim is putting a hat on",
+   "wer_e1": 0.0,
+   "wer_e2": 14.3,
+   "delta": 14.3
+  },
+  {
+   "id": "11M-Assessment-036C",
+   "speaker": "11M",
+   "ref": "i saw sam sitting on a bus",
+   "hyp_e1": "i saw sam sitting on a bus i got sam getting on the bus",
+   "hyp_e2": "i saw sam sitting on a bus",
+   "wer_e1": 100.0,
+   "wer_e2": 0.0,
+   "delta": -100.0
+  },
+  {
+   "id": "11M-Assessment-037C",
+   "speaker": "11M",
+   "ref": "my daddy mended a door",
+   "hyp_e1": "my dad is going to the door",
+   "hyp_e2": "my daddy gented a door",
+   "wer_e1": 100.0,
+   "wer_e2": 20.0,
+   "delta": -80.0
+  },
+  {
+   "id": "11M-Assessment-038C",
+   "speaker": "11M",
+   "ref": "funny shaun is washing a dirty dish",
+   "hyp_e1": "honey sean is washing a dirty dish",
+   "hyp_e2": "funny shaun is washing a dirty dish",
+   "wer_e1": 28.6,
+   "wer_e2": 0.0,
+   "delta": -28.6
+  },
+  {
+   "id": "11M-Assessment-039C",
+   "speaker": "11M",
+   "ref": "cheeky charlies watching a football match",
+   "hyp_e1": "cheeky charlies watching a football match",
+   "hyp_e2": "cheeky charlies watching a football match",
+   "wer_e1": 0.0,
+   "wer_e2": 0.0,
+   "delta": 0.0
+  },
+  {
+   "id": "11M-Assessment-040C",
+   "speaker": "11M",
+   "ref": "jolly johns got a magic badge",
+   "hyp_e1": "johns got a magic badge jilly john from magic badge good boy",
+   "hyp_e2": "jilly johns got a magic badge",
+   "wer_e1": 133.3,
+   "wer_e2": 16.7,
+   "delta": -116.7
+  },
+  {
+   "id": "11M-Assessment-041C",
+   "speaker": "11M",
+   "ref": "happy karen is making a cake",
+   "hyp_e1": "karen is making a cake hows karen making the cake",
+   "hyp_e2": "karen is making a cake",
+   "wer_e1": 100.0,
+   "wer_e2": 16.7,
+   "delta": -83.3
+  },
+  {
+   "id": "11M-Assessment-042C",
+   "speaker": "11M",
+   "ref": "baby garys got a bag of lego",
+   "hyp_e1": "garys got a bag of legos baby gary yeah thats good lets try that one again",
+   "hyp_e2": "baby garys got a bag of lego",
+   "wer_e1": 171.4,
+   "wer_e2": 0.0,
+   "delta": -171.4
+  },
+  {
+   "id": "11M-Assessment-043C",
+   "speaker": "11M",
+   "ref": "the puppy is playing with a rope",
+   "hyp_e1": "a poppier playing with a wolf",
+   "hyp_e2": "a poppy a plane with a rope",
+   "wer_e1": 57.1,
+   "wer_e2": 57.1,
+   "delta": 0.0
+  },
+  {
+   "id": "11M-Assessment-044C",
+   "speaker": "11M",
+   "ref": "bouncy bob is a baby boy",
+   "hyp_e1": "banksy bob is a baby boy",
+   "hyp_e2": "bouncy bob is a baby boy",
+   "wer_e1": 16.7,
+   "wer_e2": 0.0,
+   "delta": -16.7
+  },
+  {
+   "id": "11M-Assessment-045C",
+   "speaker": "11M",
+   "ref": "the phone fell off the shelf",
+   "hyp_e1": "the phone fell off the shelf",
+   "hyp_e2": "the phone fell off the shelf",
+   "wer_e1": 0.0,
+   "wer_e2": 0.0,
+   "delta": 0.0
+  },
+  {
+   "id": "11M-Assessment-046C",
+   "speaker": "11M",
+   "ref": "the hamster scrambled up stewarts sleeve",
+   "hyp_e1": "scrambled up stewets sleeve the scrambled to the scrambled sleeve good boy lets try that one again the hamster scrambled up scrampled up stewarts sleeve good boy",
+   "hyp_e2": "the scramble chewed up scrambled sleeve",
+   "wer_e1": 350.0,
+   "wer_e2": 50.0,
+   "delta": -300.0
+  },
+  {
+   "id": "11M-Assessment-047C",
+   "speaker": "11M",
+   "ref": "the nasty boy tossed the basket into the box",
+   "hyp_e1": "basket into the box the nasty boy tossed tossed the basket into the bowl good boy",
+   "hyp_e2": "the basket into the box",
+   "wer_e1": 88.9,
+   "wer_e2": 44.4,
+   "delta": -44.4
+  },
+  {
+   "id": "11M-Assessment-053C",
+   "speaker": "11M",
+   "ref": "i saw sam sitting on a bus",
+   "hyp_e1": "im sitting on a bus i woke up getting on the bus",
+   "hyp_e2": "im sitting on a bus",
+   "wer_e1": 128.6,
+   "wer_e2": 42.9,
+   "delta": -85.7
+  },
+  {
+   "id": "11M-Assessment-054C",
+   "speaker": "11M",
+   "ref": "funny shaun is washing a dirty dish",
+   "hyp_e1": "mom is washing a dirty dash i need to show him how to wash it that is it",
+   "hyp_e2": "one is washing a dirty dish",
+   "wer_e1": 214.3,
+   "wer_e2": 28.6,
+   "delta": -185.7
+  },
+  {
+   "id": "11M-Assessment-055C",
+   "speaker": "11M",
+   "ref": "jolly johns got a magic badge",
+   "hyp_e1": "johnny johns got a magic badge who dont got magic badge",
+   "hyp_e2": "jolly johns got a magic badge",
+   "wer_e1": 100.0,
+   "wer_e2": 0.0,
+   "delta": -100.0
+  },
+  {
+   "id": "11M-Assessment-056C",
+   "speaker": "11M",
+   "ref": "cheeky charlies watching a football match",
+   "hyp_e1": "g t charlies watching a football match football match",
+   "hyp_e2": "cheeky charlies watching a football match",
+   "wer_e1": 66.7,
+   "wer_e2": 0.0,
+   "delta": -66.7
+  },
+  {
+   "id": "11M-Assessment-057C",
+   "speaker": "11M",
+   "ref": "the hamster scrambled up stewarts sleeve",
+   "hyp_e1": "the hamster scrambled up stuarts sleeve good boy well do that one in bits okay so the hamster",
+   "hyp_e2": "the hamster scrambled up",
+   "wer_e1": 216.7,
+   "wer_e2": 33.3,
+   "delta": -183.3
+  },
+  {
+   "id": "11M-Assessment-058C",
+   "speaker": "11M",
+   "ref": "the nasty boy tossed the basket into the box",
+   "hyp_e1": "the nasty boy toss the basket into the box",
+   "hyp_e2": "the nasty boy tossed the basket into the box",
+   "wer_e1": 11.1,
+   "wer_e2": 0.0,
+   "delta": -11.1
+  },
+  {
+   "id": "16M-Assessment-002A",
+   "speaker": "16M",
+   "ref": "one two three four five six seven eight nine one zero",
+   "hyp_e1": "one two three four five six seven eight nine ten",
+   "hyp_e2": "one two three four five six seven eight nine one",
+   "wer_e1": 18.2,
+   "wer_e2": 9.1,
+   "delta": -9.1
+  },
+  {
+   "id": "16M-Assessment-013A",
+   "speaker": "16M",
+   "ref": "bang",
+   "hyp_e1": "bang bang bang",
+   "hyp_e2": "bang",
+   "wer_e1": 200.0,
+   "wer_e2": 0.0,
+   "delta": -200.0
+  },
+  {
+   "id": "16M-Assessment-022A",
+   "speaker": "16M",
+   "ref": "a sock a tore a chore a chip",
+   "hyp_e1": "a sock a tour a chore a chip",
+   "hyp_e2": "a sock a tore a chore a chip",
+   "wer_e1": 12.5,
+   "wer_e2": 0.0,
+   "delta": -12.5
+  },
+  {
+   "id": "16M-Assessment-023A",
+   "speaker": "16M",
+   "ref": "a she a kip a sore a chop",
+   "hyp_e1": "a she a kep a sore a chomp",
+   "hyp_e2": "a she a kip a sore a chop",
+   "wer_e1": 25.0,
+   "wer_e2": 0.0,
+   "delta": -25.0
+  },
+  {
+   "id": "16M-Assessment-024A",
+   "speaker": "16M",
+   "ref": "a chew a shack a ship a cool",
+   "hyp_e1": "achoo a shack a ship a cool",
+   "hyp_e2": "a chew a shack a ship a cool",
+   "wer_e1": 25.0,
+   "wer_e2": 0.0,
+   "delta": -25.0
+  },
+  {
+   "id": "16M-Assessment-025A",
+   "speaker": "16M",
+   "ref": "a keep a shoot a chap a suit",
+   "hyp_e1": "i keep i shoot i chap i suit",
+   "hyp_e2": "a keep a shoot a chap a suit",
+   "wer_e1": 50.0,
+   "wer_e2": 0.0,
+   "delta": -50.0
+  },
+  {
+   "id": "16M-Assessment-026A",
+   "speaker": "16M",
+   "ref": "a core a sip a cop a tool",
+   "hyp_e1": "a core a sep a cop a tool",
+   "hyp_e2": "a core a sip a cop a tool",
+   "wer_e1": 12.5,
+   "wer_e2": 0.0,
+   "delta": -12.5
+  },
+  {
+   "id": "16M-Assessment-027A",
+   "speaker": "16M",
+   "ref": "a core a sip a cop a tool",
+   "hyp_e1": "hes gonna do it sorry a core a sip a cope a two",
+   "hyp_e2": "a core a sip a cop a tool",
+   "wer_e1": 87.5,
+   "wer_e2": 0.0,
+   "delta": -87.5
+  },
+  {
+   "id": "16M-Assessment-028A",
+   "speaker": "16M",
+   "ref": "a tip a top a sea a tan",
+   "hyp_e1": "i tip i top i see i tan",
+   "hyp_e2": "a tip a top a sea a tan",
+   "wer_e1": 62.5,
+   "wer_e2": 0.0,
+   "delta": -62.5
+  },
+  {
+   "id": "16M-Assessment-029A",
+   "speaker": "16M",
+   "ref": "a can a cheer a shock a sack",
+   "hyp_e1": "a can a cheer a shock a sack",
+   "hyp_e2": "a can a cheer a shock a sack",
+   "wer_e1": 0.0,
+   "wer_e2": 0.0,
+   "delta": 0.0
+  },
+  {
+   "id": "16M-Assessment-030A",
+   "speaker": "16M",
+   "ref": "a shore a team",
+   "hyp_e1": "assure a team",
+   "hyp_e2": "a shore a team",
+   "wer_e1": 50.0,
+   "wer_e2": 0.0,
+   "delta": -50.0
+  },
+  {
+   "id": "16M-Assessment-031C",
+   "speaker": "16M",
+   "ref": "naughty neil saw a robin in a nest",
+   "hyp_e1": "naughty neil saw a robin in a nest",
+   "hyp_e2": "naughty neil saw a robin in a nest",
+   "wer_e1": 0.0,
+   "wer_e2": 0.0,
+   "delta": 0.0
+  },
+  {
+   "id": "16M-Assessment-032C",
+   "speaker": "16M",
+   "ref": "tiny tim is putting a hat on",
+   "hyp_e1": "tiny tim is putting a hat on",
+   "hyp_e2": "tiny tim is putting a hat on",
+   "wer_e1": 0.0,
+   "wer_e2": 0.0,
+   "delta": 0.0
+  },
+  {
+   "id": "16M-Assessment-033C",
+   "speaker": "16M",
+   "ref": "my daddy mended a door",
+   "hyp_e1": "my daddy made me the door",
+   "hyp_e2": "my daddy mended a door",
+   "wer_e1": 60.0,
+   "wer_e2": 0.0,
+   "delta": -60.0
+  },
+  {
+   "id": "16M-Assessment-034C",
+   "speaker": "16M",
+   "ref": "i saw sam sitting on a bus",
+   "hyp_e1": "i saw sam sitting on a bus",
+   "hyp_e2": "i saw sam sitting on a bus",
+   "wer_e1": 0.0,
+   "wer_e2": 0.0,
+   "delta": 0.0
+  },
+  {
+   "id": "16M-Assessment-035C",
+   "speaker": "16M",
+   "ref": "funny shaun is washing a dirty dish",
+   "hyp_e1": "funny sean was washing a dirty dish",
+   "hyp_e2": "funny shaun is washing a dirty dish",
+   "wer_e1": 28.6,
+   "wer_e2": 0.0,
+   "delta": -28.6
+  },
+  {
+   "id": "16M-Assessment-036C",
+   "speaker": "16M",
+   "ref": "cheeky charlies watching a football match",
+   "hyp_e1": "cheeky charlies watching a football match",
+   "hyp_e2": "cheeky charlies watching a football match",
+   "wer_e1": 0.0,
+   "wer_e2": 0.0,
+   "delta": 0.0
+  },
+  {
+   "id": "16M-Assessment-037C",
+   "speaker": "16M",
+   "ref": "jolly johns got a magic badge",
+   "hyp_e1": "joey johns got a magic badge",
+   "hyp_e2": "jolly johns got a magic badge",
+   "wer_e1": 16.7,
+   "wer_e2": 0.0,
+   "delta": -16.7
+  },
+  {
+   "id": "16M-Assessment-038C",
+   "speaker": "16M",
+   "ref": "happy karen is making a cake",
+   "hyp_e1": "happy karen is making a cake",
+   "hyp_e2": "happy karen is making a cake",
+   "wer_e1": 0.0,
+   "wer_e2": 0.0,
+   "delta": 0.0
+  },
+  {
+   "id": "16M-Assessment-039C",
+   "speaker": "16M",
+   "ref": "baby garys got a bag of lego",
+   "hyp_e1": "baby gatties got a bag of legos baby gaddies got bag of legos",
+   "hyp_e2": "baby garys got a bag of lego",
+   "wer_e1": 114.3,
+   "wer_e2": 0.0,
+   "delta": -114.3
+  },
+  {
+   "id": "16M-Assessment-040C",
+   "speaker": "16M",
+   "ref": "the puppy is playing with a rope",
+   "hyp_e1": "the puppy is playing with a rope",
+   "hyp_e2": "the puppy is playing with a rope",
+   "wer_e1": 0.0,
+   "wer_e2": 0.0,
+   "delta": 0.0
+  },
+  {
+   "id": "16M-Assessment-041C",
+   "speaker": "16M",
+   "ref": "bouncy bob is a baby boy",
+   "hyp_e1": "bouncy bob is a baby boy",
+   "hyp_e2": "bouncy bob is a baby boy",
+   "wer_e1": 0.0,
+   "wer_e2": 0.0,
+   "delta": 0.0
+  },
+  {
+   "id": "16M-Assessment-042C",
+   "speaker": "16M",
+   "ref": "the hamster scrambled up stewarts sleeve",
+   "hyp_e1": "the hamster scrambled up stuarts sleeve",
+   "hyp_e2": "the hamster scrambled up stewarts sleeve",
+   "wer_e1": 16.7,
+   "wer_e2": 0.0,
+   "delta": -16.7
+  },
+  {
+   "id": "16M-Assessment-043C",
+   "speaker": "16M",
+   "ref": "the nasty boy tossed the basket into the box",
+   "hyp_e1": "the nasty boy tossed the basket into the box",
+   "hyp_e2": "the nasty boy tossed the basket into the box",
+   "wer_e1": 0.0,
+   "wer_e2": 0.0,
+   "delta": 0.0
+  },
+  {
+   "id": "16M-Assessment-050C",
+   "speaker": "16M",
+   "ref": "i saw sam sitting on a bus",
+   "hyp_e1": "i saw sam setting on a bus",
+   "hyp_e2": "i saw sam sitting on a bus",
+   "wer_e1": 14.3,
+   "wer_e2": 0.0,
+   "delta": -14.3
+  },
+  {
+   "id": "16M-Assessment-051C",
+   "speaker": "16M",
+   "ref": "funny shaun is washing a dirty dish",
+   "hyp_e1": "funny sean is washing a dirty dish",
+   "hyp_e2": "funny shaun is washing a dirty dish",
+   "wer_e1": 14.3,
+   "wer_e2": 0.0,
+   "delta": -14.3
+  },
+  {
+   "id": "16M-Assessment-052C",
+   "speaker": "16M",
+   "ref": "cheeky charlies watching a football match",
+   "hyp_e1": "cheeky charlie is watching a football match",
+   "hyp_e2": "cheeky charlies watching a football match",
+   "wer_e1": 33.3,
+   "wer_e2": 0.0,
+   "delta": -33.3
+  },
+  {
+   "id": "16M-Assessment-053C",
+   "speaker": "16M",
+   "ref": "jolly johns got a magic badge",
+   "hyp_e1": "jolly johns got a magic badge",
+   "hyp_e2": "jolly johns got a magic badge",
+   "wer_e1": 0.0,
+   "wer_e2": 0.0,
+   "delta": 0.0
+  },
+  {
+   "id": "16M-Assessment-054C",
+   "speaker": "16M",
+   "ref": "the hamster scrambled up stewarts sleeve",
+   "hyp_e1": "the hamster scrambled up stuarts sleeve",
+   "hyp_e2": "the hamster scrambled up stewarts sleeve",
+   "wer_e1": 16.7,
+   "wer_e2": 0.0,
+   "delta": -16.7
+  },
+  {
+   "id": "16M-Assessment-055C",
+   "speaker": "16M",
+   "ref": "the nasty boy tossed the basket into the box",
+   "hyp_e1": "the nasty boy tossed the basket into the box",
+   "hyp_e2": "the nasty boy tossed the basket into the box",
+   "wer_e1": 0.0,
+   "wer_e2": 0.0,
+   "delta": 0.0
+  },
+  {
+   "id": "30F-Assessment-001A",
+   "speaker": "30F",
+   "ref": "swallow sag beg",
+   "hyp_e1": "thank you",
+   "hyp_e2": "thank you",
+   "wer_e1": 100.0,
+   "wer_e2": 100.0,
+   "delta": 0.0
+  },
+  {
+   "id": "30F-Assessment-012A",
+   "speaker": "30F",
+   "ref": "bang",
+   "hyp_e1": "bang bang bang",
+   "hyp_e2": "bang",
+   "wer_e1": 200.0,
+   "wer_e2": 0.0,
+   "delta": -200.0
+  },
+  {
+   "id": "30F-Assessment-021A",
+   "speaker": "30F",
+   "ref": "a sock a tore a chore a chip",
+   "hyp_e1": "a sock a tour a chore a chip",
+   "hyp_e2": "a sock a tore a chore a chip",
+   "wer_e1": 12.5,
+   "wer_e2": 0.0,
+   "delta": -12.5
+  },
+  {
+   "id": "30F-Assessment-022A",
+   "speaker": "30F",
+   "ref": "a sock a tore a chore a chip",
+   "hyp_e1": "a sock a tour a chore a chip",
+   "hyp_e2": "a sock a tore a chore a chip",
+   "wer_e1": 12.5,
+   "wer_e2": 0.0,
+   "delta": -12.5
+  },
+  {
+   "id": "30F-Assessment-023A",
+   "speaker": "30F",
+   "ref": "a she a kip a sore a chop",
+   "hyp_e1": "a she a kep a sore a chop",
+   "hyp_e2": "a she a kip a sore a chop",
+   "wer_e1": 12.5,
+   "wer_e2": 0.0,
+   "delta": -12.5
+  },
+  {
+   "id": "30F-Assessment-024A",
+   "speaker": "30F",
+   "ref": "a chew a shack a ship a cool",
+   "hyp_e1": "a true a shack a ship a cool",
+   "hyp_e2": "a chew a shack a ship a cool",
+   "wer_e1": 12.5,
+   "wer_e2": 0.0,
+   "delta": -12.5
+  },
+  {
+   "id": "30F-Assessment-025A",
+   "speaker": "30F",
+   "ref": "a keep a shoot a chap a suit",
+   "hyp_e1": "i keep a shit a chap a suit",
+   "hyp_e2": "a keep a shoot a chap a suit",
+   "wer_e1": 25.0,
+   "wer_e2": 0.0,
+   "delta": -25.0
+  },
+  {
+   "id": "30F-Assessment-026A",
+   "speaker": "30F",
+   "ref": "a core a sip a cop a tool",
+   "hyp_e1": "a core a sip a cop a two a core a sip a cop a two",
+   "hyp_e2": "a core a sip a cop a tool",
+   "wer_e1": 112.5,
+   "wer_e2": 0.0,
+   "delta": -112.5
+  },
+  {
+   "id": "30F-Assessment-027A",
+   "speaker": "30F",
+   "ref": "a tip a top a sea a tan",
+   "hyp_e1": "a tip a top a sea a tan",
+   "hyp_e2": "a tip a top a sea a tan",
+   "wer_e1": 0.0,
+   "wer_e2": 0.0,
+   "delta": 0.0
+  },
+  {
+   "id": "30F-Assessment-028A",
+   "speaker": "30F",
+   "ref": "a can a cheer a shock a sack",
+   "hyp_e1": "a can a cheer a shulk a sack",
+   "hyp_e2": "a can a cheer a shock a sack",
+   "wer_e1": 12.5,
+   "wer_e2": 0.0,
+   "delta": -12.5
+  },
+  {
+   "id": "30F-Assessment-029A",
+   "speaker": "30F",
+   "ref": "a can a cheer a shock a sack",
+   "hyp_e1": "a can a cheer a shulk a sack a can a cheer a shulk a snack and a sack at the end sack good girl",
+   "hyp_e2": "a can a cheer a shock a sack",
+   "wer_e1": 225.0,
+   "wer_e2": 0.0,
+   "delta": -225.0
+  },
+  {
+   "id": "30F-Assessment-030C",
+   "speaker": "30F",
+   "ref": "naughty neil saw a robin in a nest",
+   "hyp_e1": "naughty neil saw a robin in a nest",
+   "hyp_e2": "naughty neil saw a robin in a nest",
+   "wer_e1": 0.0,
+   "wer_e2": 0.0,
+   "delta": 0.0
+  },
+  {
+   "id": "30F-Assessment-031C",
+   "speaker": "30F",
+   "ref": "naughty neil saw a robin in a nest",
+   "hyp_e1": "naughty neil saw a robin in a nest",
+   "hyp_e2": "naughty neil saw a robin in a nest",
+   "wer_e1": 0.0,
+   "wer_e2": 0.0,
+   "delta": 0.0
+  },
+  {
+   "id": "30F-Assessment-032C",
+   "speaker": "30F",
+   "ref": "tiny tim is putting a hat on",
+   "hyp_e1": "tiny tim is putting a hat on",
+   "hyp_e2": "tiny tim is putting a hat on",
+   "wer_e1": 0.0,
+   "wer_e2": 0.0,
+   "delta": 0.0
+  },
+  {
+   "id": "30F-Assessment-033C",
+   "speaker": "30F",
+   "ref": "my daddy mended a door",
+   "hyp_e1": "my daddy mended the door",
+   "hyp_e2": "my daddy mended a door",
+   "wer_e1": 20.0,
+   "wer_e2": 0.0,
+   "delta": -20.0
+  },
+  {
+   "id": "30F-Assessment-034C",
+   "speaker": "30F",
+   "ref": "i saw sam sitting on a bus",
+   "hyp_e1": "i saw sam sitting on a bus",
+   "hyp_e2": "i saw sam sitting on a bus",
+   "wer_e1": 0.0,
+   "wer_e2": 0.0,
+   "delta": 0.0
+  },
+  {
+   "id": "30F-Assessment-035C",
+   "speaker": "30F",
+   "ref": "funny shaun is washing a dirty dish",
+   "hyp_e1": "funny sean is washing a dirty dish",
+   "hyp_e2": "funny shaun is washing a dirty dish",
+   "wer_e1": 14.3,
+   "wer_e2": 0.0,
+   "delta": -14.3
+  },
+  {
+   "id": "30F-Assessment-036C",
+   "speaker": "30F",
+   "ref": "cheeky charlies watching a football match",
+   "hyp_e1": "cheeky charlie is watching a football match",
+   "hyp_e2": "cheeky charlies watching a football match",
+   "wer_e1": 33.3,
+   "wer_e2": 0.0,
+   "delta": -33.3
+  },
+  {
+   "id": "30F-Assessment-037C",
+   "speaker": "30F",
+   "ref": "jolly johns got a magic badge",
+   "hyp_e1": "jolly johns got a magic badge",
+   "hyp_e2": "jolly johns got a magic badge",
+   "wer_e1": 0.0,
+   "wer_e2": 0.0,
+   "delta": 0.0
+  },
+  {
+   "id": "30F-Assessment-038C",
+   "speaker": "30F",
+   "ref": "happy karen is making a cake",
+   "hyp_e1": "happy karen is making a cake",
+   "hyp_e2": "happy karen is making a cake",
+   "wer_e1": 0.0,
+   "wer_e2": 0.0,
+   "delta": 0.0
+  },
+  {
+   "id": "30F-Assessment-039C",
+   "speaker": "30F",
+   "ref": "baby garys got a bag of lego",
+   "hyp_e1": "baby gaddies go to bag of lego baby gaddies go to bag of lego",
+   "hyp_e2": "baby garys got a bag of lego",
+   "wer_e1": 142.9,
+   "wer_e2": 0.0,
+   "delta": -142.9
+  },
+  {
+   "id": "30F-Assessment-040C",
+   "speaker": "30F",
+   "ref": "the puppy is playing with a rope",
+   "hyp_e1": "the puppy is playing with a rope",
+   "hyp_e2": "the puppy is playing with a rope",
+   "wer_e1": 0.0,
+   "wer_e2": 0.0,
+   "delta": 0.0
+  },
+  {
+   "id": "30F-Assessment-041C",
+   "speaker": "30F",
+   "ref": "bouncy bob is a baby boy",
+   "hyp_e1": "bouncy bob is a baby boy",
+   "hyp_e2": "bouncy bob is a baby boy",
+   "wer_e1": 0.0,
+   "wer_e2": 0.0,
+   "delta": 0.0
+  },
+  {
+   "id": "30F-Assessment-042C",
+   "speaker": "30F",
+   "ref": "the phone fell off the shelf",
+   "hyp_e1": "the phone fell off the shelf",
+   "hyp_e2": "the phone fell off the shelf",
+   "wer_e1": 0.0,
+   "wer_e2": 0.0,
+   "delta": 0.0
+  },
+  {
+   "id": "30F-Assessment-043C",
+   "speaker": "30F",
+   "ref": "the hamster scrambled up stewarts sleeve",
+   "hyp_e1": "the hamster scrambled up stuarts sleeve",
+   "hyp_e2": "the hamster scrambled up stewarts sleeve",
+   "wer_e1": 16.7,
+   "wer_e2": 0.0,
+   "delta": -16.7
+  },
+  {
+   "id": "30F-Assessment-050C",
+   "speaker": "30F",
+   "ref": "i saw sam sitting on a bus",
+   "hyp_e1": "i saw sam setting on a bus",
+   "hyp_e2": "i saw sam sitting on a bus",
+   "wer_e1": 14.3,
+   "wer_e2": 0.0,
+   "delta": -14.3
+  },
+  {
+   "id": "30F-Assessment-051C",
+   "speaker": "30F",
+   "ref": "i saw sam sitting on a bus",
+   "hyp_e1": "i saw sam setting on a bus",
+   "hyp_e2": "i saw sam sitting on a bus",
+   "wer_e1": 14.3,
+   "wer_e2": 0.0,
+   "delta": -14.3
+  },
+  {
+   "id": "30F-Assessment-052C",
+   "speaker": "30F",
+   "ref": "funny shaun is washing a dirty dish",
+   "hyp_e1": "funny sean is washing a dirty dish",
+   "hyp_e2": "funny shaun is washing a dirty dish",
+   "wer_e1": 14.3,
+   "wer_e2": 0.0,
+   "delta": -14.3
+  },
+  {
+   "id": "30F-Assessment-053C",
+   "speaker": "30F",
+   "ref": "cheeky charlies watching a football match",
+   "hyp_e1": "cheeky charlies watching a football match",
+   "hyp_e2": "cheeky charlies watching a football match",
+   "wer_e1": 0.0,
+   "wer_e2": 0.0,
+   "delta": 0.0
+  },
+  {
+   "id": "30F-Assessment-054C",
+   "speaker": "30F",
+   "ref": "jolly johns got a magic badge",
+   "hyp_e1": "jolly johns got a magic badge",
+   "hyp_e2": "jolly johns got a magic badge",
+   "wer_e1": 0.0,
+   "wer_e2": 0.0,
+   "delta": 0.0
+  },
+  {
+   "id": "30F-Assessment-055C",
+   "speaker": "30F",
+   "ref": "the hamster scrambled up stewarts sleeve",
+   "hyp_e1": "the hamster scrambled up stuarts sleeve",
+   "hyp_e2": "the hamster scrambled up stewarts sleeve",
+   "wer_e1": 16.7,
+   "wer_e2": 0.0,
+   "delta": -16.7
+  }
+ ]
+}

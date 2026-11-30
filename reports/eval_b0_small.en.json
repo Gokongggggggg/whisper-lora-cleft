@@ -1,0 +1,535 @@
+{
+ "condition": "b0",
+ "model": "openai/whisper-small.en",
+ "tag": "small.en",
+ "n_items": 49,
+ "wer_all": {
+  "wer": 3.89,
+  "utts": 49,
+  "words": 1079,
+  "S": 25,
+  "D": 12,
+  "I": 5
+ },
+ "wer_primary": {
+  "wer": 3.89,
+  "utts": 49,
+  "words": 1079,
+  "S": 25,
+  "D": 12,
+  "I": 5
+ },
+ "cer_primary": {
+  "cer": 2.17
+ },
+ "flagged_excluded": 0,
+ "rtf": 0.203,
+ "audio_min": 6.37,
+ "infer_sec": 77.5,
+ "per_speaker": {
+  "1089": {
+   "wer": 1.96,
+   "utts": 2,
+   "words": 51,
+   "S": 1,
+   "D": 0,
+   "I": 0
+  },
+  "121": {
+   "wer": 5.56,
+   "utts": 2,
+   "words": 36,
+   "S": 1,
+   "D": 1,
+   "I": 0
+  },
+  "1284": {
+   "wer": 0.0,
+   "utts": 1,
+   "words": 13,
+   "S": 0,
+   "D": 0,
+   "I": 0
+  },
+  "1580": {
+   "wer": 0.0,
+   "utts": 2,
+   "words": 25,
+   "S": 0,
+   "D": 0,
+   "I": 0
+  },
+  "1995": {
+   "wer": 7.69,
+   "utts": 2,
+   "words": 26,
+   "S": 2,
+   "D": 0,
+   "I": 0
+  },
+  "237": {
+   "wer": 5.56,
+   "utts": 1,
+   "words": 18,
+   "S": 1,
+   "D": 0,
+   "I": 0
+  },
+  "260": {
+   "wer": 0.0,
+   "utts": 2,
+   "words": 21,
+   "S": 0,
+   "D": 0,
+   "I": 0
+  },
+  "2830": {
+   "wer": 0.0,
+   "utts": 2,
+   "words": 30,
+   "S": 0,
+   "D": 0,
+   "I": 0
+  },
+  "3570": {
+   "wer": 1.79,
+   "utts": 3,
+   "words": 112,
+   "S": 2,
+   "D": 0,
+   "I": 0
+  },
+  "3729": {
+   "wer": 0.0,
+   "utts": 2,
+   "words": 12,
+   "S": 0,
+   "D": 0,
+   "I": 0
+  },
+  "4507": {
+   "wer": 0.0,
+   "utts": 1,
+   "words": 7,
+   "S": 0,
+   "D": 0,
+   "I": 0
+  },
+  "4970": {
+   "wer": 3.77,
+   "utts": 3,
+   "words": 53,
+   "S": 1,
+   "D": 0,
+   "I": 1
+  },
+  "4992": {
+   "wer": 6.06,
+   "utts": 1,
+   "words": 33,
+   "S": 2,
+   "D": 0,
+   "I": 0
+  },
+  "5105": {
+   "wer": 0.74,
+   "utts": 3,
+   "words": 136,
+   "S": 1,
+   "D": 0,
+   "I": 0
+  },
+  "5142": {
+   "wer": 28.57,
+   "utts": 1,
+   "words": 7,
+   "S": 2,
+   "D": 0,
+   "I": 0
+  },
+  "5639": {
+   "wer": 11.63,
+   "utts": 2,
+   "words": 129,
+   "S": 4,
+   "D": 10,
+   "I": 1
+  },
+  "61": {
+   "wer": 2.04,
+   "utts": 3,
+   "words": 49,
+   "S": 0,
+   "D": 0,
+   "I": 1
+  },
+  "672": {
+   "wer": 0.0,
+   "utts": 1,
+   "words": 6,
+   "S": 0,
+   "D": 0,
+   "I": 0
+  },
+  "6829": {
+   "wer": 4.76,
+   "utts": 1,
+   "words": 21,
+   "S": 0,
+   "D": 0,
+   "I": 1
+  },
+  "6930": {
+   "wer": 4.0,
+   "utts": 2,
+   "words": 25,
+   "S": 1,
+   "D": 0,
+   "I": 0
+  },
+  "7021": {
+   "wer": 0.0,
+   "utts": 2,
+   "words": 42,
+   "S": 0,
+   "D": 0,
+   "I": 0
+  },
+  "7176": {
+   "wer": 0.0,
+   "utts": 1,
+   "words": 25,
+   "S": 0,
+   "D": 0,
+   "I": 0
+  },
+  "7729": {
+   "wer": 4.55,
+   "utts": 2,
+   "words": 44,
+   "S": 1,
+   "D": 1,
+   "I": 0
+  },
+  "8455": {
+   "wer": 0.0,
+   "utts": 2,
+   "words": 21,
+   "S": 0,
+   "D": 0,
+   "I": 0
+  },
+  "8555": {
+   "wer": 6.19,
+   "utts": 4,
+   "words": 97,
+   "S": 5,
+   "D": 0,
+   "I": 1
+  },
+  "908": {
+   "wer": 2.5,
+   "utts": 1,
+   "words": 40,
+   "S": 1,
+   "D": 0,
+   "I": 0
+  }
+ },
+ "utterances": [
+  {
+   "id": "4970-29093-0015",
+   "speaker": "4970",
+   "ref_n": "you can begin by carrying a rod and putting down the figures",
+   "hyp_n": "you can begin by carrying a rod and putting down the figures"
+  },
+  {
+   "id": "5639-40744-0030",
+   "speaker": "5639",
+   "ref_n": "just then leocadia came to herself and embracing the cross seemed changed into a sea of tears and the gentleman remained in utter bewilderment until his wife had repeated to him from beginning to end leocadias whole story and he believed it through the blessed dispensation of heaven which had confirmed it by so many convincing testimonies",
+   "hyp_n": "just then leokeria came to herself and embracing the cross seemed changed into a sea of tears and the gentleman remaining in utter bewilderment until his wife had repeated to him from beginning to end leokedias whole story and he believed it through the blessed dispensation of heaven which had confirmed it by so many convincing testimonies"
+  },
+  {
+   "id": "8555-292519-0011",
+   "speaker": "8555",
+   "ref_n": "he had got into her courtyard",
+   "hyp_n": "he had got into her courtyard"
+  },
+  {
+   "id": "121-127105-0034",
+   "speaker": "121",
+   "ref_n": "it sounded dull it sounded strange and all the more so because of his main condition which was",
+   "hyp_n": "it sounded dull but sounded strange and all the more so because of his main condition which was"
+  },
+  {
+   "id": "8555-284447-0010",
+   "speaker": "8555",
+   "ref_n": "control yourselves my dears replied the boolooroo the worst punishment i know how to inflict on anyone this prisoner is about to suffer youll see a very pretty patching my royal daughters",
+   "hyp_n": "control yourselves my dears replied the boolaroo the worst punishment i know how to inflict on anyone this prisoner is about to suffer you will see a very pretty patching my royal daughters"
+  },
+  {
+   "id": "3570-5695-0012",
+   "speaker": "3570",
+   "ref_n": "it is also noticeable that the serviceability of consumption as a means of repute as well as the insistence on it as an element of decency is at its best in those portions of the community where the human contact of the individual is widest and the mobility of the population is greatest",
+   "hyp_n": "it is also noticeable that the serviceability of consumption as a means of repute as well as the insistence on it as an element of decency is at its best in those portions of the community where the human contact of the individual is widest and the mobility of the population is greatest"
+  },
+  {
+   "id": "2830-3980-0040",
+   "speaker": "2830",
+   "ref_n": "the greeting of the apostle is refreshing",
+   "hyp_n": "the greeting of the apostle is refreshing"
+  },
+  {
+   "id": "6930-81414-0003",
+   "speaker": "6930",
+   "ref_n": "no sound broke the stillness of the night",
+   "hyp_n": "no sound broke the stillness of the night"
+  },
+  {
+   "id": "5105-28240-0006",
+   "speaker": "5105",
+   "ref_n": "the wind being adverse the dobryna did not make very rapid progress but as the weather in spite of a few clouds remained calm and the sea was quite smooth she was enabled to hold a steady course",
+   "hyp_n": "the wind being adverse the dobrina did not make very rapid progress but as the weather in spite of a few clouds remained calm and the sea was quite smooth she was enabled to hold a steady course"
+  },
+  {
+   "id": "4970-29095-0034",
+   "speaker": "4970",
+   "ref_n": "why should i rust and be stupid and sit in inaction because i am a girl",
+   "hyp_n": "why should i rust and be stupid and sit in an action because i am a girl"
+  },
+  {
+   "id": "4507-16021-0014",
+   "speaker": "4507",
+   "ref_n": "now when has horror ever excluded study",
+   "hyp_n": "now when has horror ever excluded study"
+  },
+  {
+   "id": "61-70968-0017",
+   "speaker": "61",
+   "ref_n": "i could not see my boy injured excellence for but doing his duty as one of cumberlands sons",
+   "hyp_n": "i could not see my boy injured excellence for but doing his duty as one of cumberlands sons"
+  },
+  {
+   "id": "3729-6852-0021",
+   "speaker": "3729",
+   "ref_n": "i thank him and take my leave",
+   "hyp_n": "i thank him and take my leave"
+  },
+  {
+   "id": "3729-6852-0010",
+   "speaker": "3729",
+   "ref_n": "i never had any family",
+   "hyp_n": "i never had any family"
+  },
+  {
+   "id": "1284-1180-0012",
+   "speaker": "1284",
+   "ref_n": "we have come from a far lonelier place than this a lonelier place",
+   "hyp_n": "we have come from a far lonelier place than this a lonelier place"
+  },
+  {
+   "id": "1580-141083-0040",
+   "speaker": "1580",
+   "ref_n": "one hardly likes to throw suspicion where there are no proofs",
+   "hyp_n": "one hardly likes to throw suspicion where there are no proofs"
+  },
+  {
+   "id": "1580-141083-0004",
+   "speaker": "1580",
+   "ref_n": "i had to read it over carefully as the text must be absolutely correct",
+   "hyp_n": "i had to read it over carefully as the text must be absolutely correct"
+  },
+  {
+   "id": "672-122797-0031",
+   "speaker": "672",
+   "ref_n": "it blazed up famously help help",
+   "hyp_n": "it blazed up famously help help"
+  },
+  {
+   "id": "1995-1836-0013",
+   "speaker": "1995",
+   "ref_n": "mary taylor however related the tale of zora to missus greys private ear later",
+   "hyp_n": "mary taylor however related the tale of zora to mrs grays private ear later"
+  },
+  {
+   "id": "6930-75918-0015",
+   "speaker": "6930",
+   "ref_n": "thus it is that the honor of three is saved our countrys our masters and our own",
+   "hyp_n": "thus it is that the honor of three is saved our country our masters and our own"
+  },
+  {
+   "id": "3570-5695-0014",
+   "speaker": "3570",
+   "ref_n": "among the country population its place is to some extent taken by savings and home comforts known through the medium of neighborhood gossip sufficiently to serve the like general purpose of pecuniary repute",
+   "hyp_n": "among the country population its place is to some extent taken by savings and home comforts known through the medium of neighbourhood gossip sufficiently to serve the like general purpose of pecuniary repute"
+  },
+  {
+   "id": "7021-79740-0007",
+   "speaker": "7021",
+   "ref_n": "then turning to jane she asked in a somewhat altered tone has she been a good girl jane",
+   "hyp_n": "then turning to jane she asked in a somewhat altered tone has she been a good girl jane"
+  },
+  {
+   "id": "5105-28241-0001",
+   "speaker": "5105",
+   "ref_n": "after an apprenticeship on a merchant ship he had entered the imperial navy and had already reached the rank of lieutenant when the count appointed him to the charge of his own private yacht in which he was accustomed to spend by far the greater part of his time throughout the winter generally cruising in the mediterranean whilst in the summer he visited more northern waters",
+   "hyp_n": "after an apprenticeship on a merchant ship he had entered the imperial navy and had already reached the rank of lieutenant when the count appointed him to the charge of his own private yacht in which he was accustomed to spend by far the greater part of his time throughout the winter generally cruising in the mediterranean whilst in the summer he visited more northern waters"
+  },
+  {
+   "id": "7176-88083-0025",
+   "speaker": "7176",
+   "ref_n": "at the sudden sharp sting of it the great bird turned his head and noticed for the first time the fisherman standing on the bank",
+   "hyp_n": "at the sudden sharp sting of it the great bird turned his head and noticed for the first time the fisherman standing on the bank"
+  },
+  {
+   "id": "1995-1837-0022",
+   "speaker": "1995",
+   "ref_n": "up in the sick room zora lay on the little white bed",
+   "hyp_n": "up in the sick room zora lay on the little white bed"
+  },
+  {
+   "id": "260-123286-0008",
+   "speaker": "260",
+   "ref_n": "therefore dont talk to me about views and prospects",
+   "hyp_n": "therefore dont talk to me about views and prospects"
+  },
+  {
+   "id": "8455-210777-0021",
+   "speaker": "8455",
+   "ref_n": "but i mean to have my innings before long",
+   "hyp_n": "but i mean to have my innings before long"
+  },
+  {
+   "id": "1089-134686-0003",
+   "speaker": "1089",
+   "ref_n": "hello bertie any good in your mind",
+   "hyp_n": "hello bertie any good in your mind"
+  },
+  {
+   "id": "1089-134691-0012",
+   "speaker": "1089",
+   "ref_n": "it was idle for him to move himself to be generous towards them to tell himself that if he ever came to their gates stripped of his pride beaten and in beggars weeds that they would be generous towards him loving him as themselves",
+   "hyp_n": "it was idle for him to move himself to be generous towards them to tell himself that if he ever came to their gates stripped of his pride beaten and in beggars weeds that they would be generous toward him loving him as themselves"
+  },
+  {
+   "id": "5142-36377-0012",
+   "speaker": "5142",
+   "ref_n": "make acquaintance with mister jago sit together",
+   "hyp_n": "make acquaintance with ms giago sit together"
+  },
+  {
+   "id": "8555-284447-0019",
+   "speaker": "8555",
+   "ref_n": "before any could stop him he butted his majesty so furiously that the king soared far into the air and tumbled in a heap among the benches where he lay moaning and groaning",
+   "hyp_n": "before any could stop him he butted his majesty so furiously that the king soared far into the air and tumbled in a heap among the benches where he lay moaning and groaning"
+  },
+  {
+   "id": "7021-85628-0011",
+   "speaker": "7021",
+   "ref_n": "the princess sat down under a blue canopy with bouquets of roses and she let anders sit in a golden chair by her side",
+   "hyp_n": "the princess sat down under a blue canopy with bouquets of roses and she let anders sit in a golden chair by her side"
+  },
+  {
+   "id": "5105-28240-0008",
+   "speaker": "5105",
+   "ref_n": "a narrow channel formed a passage through the ridge of rocks that protected it from the open sea and which even in the roughest weather would ensure the calmness of its waters",
+   "hyp_n": "a narrow channel formed a passage through the ridge of rocks that protected it from the open sea and which even in the roughest weather would ensure the calmness of its waters"
+  },
+  {
+   "id": "260-123440-0008",
+   "speaker": "260",
+   "ref_n": "ill try if i know all the things i used to know",
+   "hyp_n": "ill try if i know all the things i used to know"
+  },
+  {
+   "id": "6829-68771-0019",
+   "speaker": "6829",
+   "ref_n": "she was dressed in the regulation costume of the maids at elmhurst a plain black gown with white apron and cap",
+   "hyp_n": "she was dressed in the regulation costume of the maids at elmhurst a plain black gown with a white apron and cap"
+  },
+  {
+   "id": "908-31957-0015",
+   "speaker": "908",
+   "ref_n": "that was the chrism of love which loves own crown with sanctifying sweetness did precede the third upon my lips was folded down in perfect purple state since when indeed i have been proud and said my love my own",
+   "hyp_n": "that was the chrism of love which loves own crown with sanctifying sweetness did proceed the third upon my lips was folded down in perfect purple state since when indeed i have been proud and said my love my own"
+  },
+  {
+   "id": "2830-3980-0047",
+   "speaker": "2830",
+   "ref_n": "to do so is to lose god altogether because god becomes intolerable when we seek to measure and to comprehend his infinite majesty",
+   "hyp_n": "to do so is to lose god altogether because god becomes intolerable when we seek to measure and to comprehend his infinite majesty"
+  },
+  {
+   "id": "237-126133-0014",
+   "speaker": "237",
+   "ref_n": "asked phronsie in intense interest slipping down out of pollys arms and crowding up close to jaspers side",
+   "hyp_n": "asked fonzie in intense interest slipping down out of pollys arms and crowding up close to jaspers side"
+  },
+  {
+   "id": "7729-102255-0007",
+   "speaker": "7729",
+   "ref_n": "his reception speech at westport in which he maintained the legality of the legislature and his determination to enforce their laws delighted his pro slavery auditors",
+   "hyp_n": "his reception speech at westport in which he maintained the legality of the legislature and his determination to enforce their laws delighted his pro slavery auditors"
+  },
+  {
+   "id": "8555-284449-0003",
+   "speaker": "8555",
+   "ref_n": "when the blueskins saw ghip ghisizzle they raised another great shout for he was the favorite of the soldiers and very popular with all the people",
+   "hyp_n": "when the bluescan saw gipca sizzle they raised another great shout for he was the favorite of the soldiers and very popular with all the people"
+  },
+  {
+   "id": "3570-5695-0015",
+   "speaker": "3570",
+   "ref_n": "the result is a great mobility of the labor employed in printing perhaps greater than in any other equally well defined and considerable body of workmen",
+   "hyp_n": "the result is a great mobility of the labour employed in printing perhaps greater than in any other equally well defined and considerable body of workmen"
+  },
+  {
+   "id": "4970-29093-0012",
+   "speaker": "4970",
+   "ref_n": "but philip did afford it and he wrote thanking his friends and declining because he said the political scheme would fail and ought to fail",
+   "hyp_n": "but philip did afford it and he wrote thanking his friends and declining because he said the political scheme would fail and ought to fail"
+  },
+  {
+   "id": "8455-210777-0065",
+   "speaker": "8455",
+   "ref_n": "i shall be happy to take charge of them said sir ferdinando",
+   "hyp_n": "i shall be happy to take charge of them said sir ferdinando"
+  },
+  {
+   "id": "7729-102255-0039",
+   "speaker": "7729",
+   "ref_n": "the inmates being removed at the appointed hour a few cannon balls were fired through the stone walls",
+   "hyp_n": "the inmates being removed at the appointed hour a few cannonballs were fired through the stone walls"
+  },
+  {
+   "id": "121-121726-0010",
+   "speaker": "121",
+   "ref_n": "housecleaning a domestic upheaval that makes it easy for the government to enlist all the soldiers it needs",
+   "hyp_n": "a domestic upheaval that makes it easy for the government to enlist all the soldiers it needs"
+  },
+  {
+   "id": "5639-40744-0003",
+   "speaker": "5639",
+   "ref_n": "in a moment he communicated his thoughts to his companions and in the next moment they resolved to turn back and carry her off to please rodolfo for the rich who are open handed always find parasites ready to encourage their bad propensities and thus to conceive this wicked design to communicate it approve it resolve on ravishing leocadia and to carry that design into effect was the work of a moment",
+   "hyp_n": "in a moment he communicated his thoughts to his companions and in the next moment they resolved to turn back and carry her off to please rodolfo for the rich who are open handed always find parasites ready to encourage their bad propensities and thus to conceive this wicked design to communicate it approve it resolve on ravish and leocadia and to carry"
+  },
+  {
+   "id": "4992-41806-0007",
+   "speaker": "4992",
+   "ref_n": "olive had painted the motto on a long narrow panel of canvas and giving it to mister popham stood by the fireside while he deftly fitted it into the place prepared for it",
+   "hyp_n": "olive had painted the motto on a long narrow panel of canvas and giving it to mr popum stood by the fireside while he deftly fitted it into the place prepared for it"
+  },
+  {
+   "id": "61-70970-0017",
+   "speaker": "61",
+   "ref_n": "rest and be still until i warn you",
+   "hyp_n": "rest and be still until i warn you"
+  },
+  {
+   "id": "61-70970-0024",
+   "speaker": "61",
+   "ref_n": "they moved thereafter cautiously about the hut groping before and about them to find something to show that warrenton had fulfilled his mission",
+   "hyp_n": "they moved thereafter cautiously about the hut groping before and about them to find something to show that the warrenton had fulfilled his mission"
+  }
+ ]
+}

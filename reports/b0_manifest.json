@@ -1,0 +1,443 @@
+[
+ {
+  "id": "4970-29093-0015",
+  "speaker": "4970",
+  "prompt": "YOU CAN BEGIN BY CARRYING A ROD AND PUTTING DOWN THE FIGURES",
+  "n_words": 12,
+  "orig_sec": 3.33,
+  "trimmed_sec": 3.1,
+  "wav": "data/processed/librispeech/4970-29093-0015.wav"
+ },
+ {
+  "id": "5639-40744-0030",
+  "speaker": "5639",
+  "prompt": "JUST THEN LEOCADIA CAME TO HERSELF AND EMBRACING THE CROSS SEEMED CHANGED INTO A SEA OF TEARS AND THE GENTLEMAN REMAINED IN UTTER BEWILDERMENT UNTIL HIS WIFE HAD REPEATED TO HIM FROM BEGINNING TO END LEOCADIA'S WHOLE STORY AND HE BELIEVED IT THROUGH THE BLESSED DISPENSATION OF HEAVEN WHICH HAD CONFIRMED IT BY SO MANY CONVINCING TESTIMONIES",
+  "n_words": 57,
+  "orig_sec": 22.29,
+  "trimmed_sec": 21.48,
+  "wav": "data/processed/librispeech/5639-40744-0030.wav"
+ },
+ {
+  "id": "8555-292519-0011",
+  "speaker": "8555",
+  "prompt": "HE HAD GOT INTO HER COURTYARD",
+  "n_words": 6,
+  "orig_sec": 3.08,
+  "trimmed_sec": 2.3,
+  "wav": "data/processed/librispeech/8555-292519-0011.wav"
+ },
+ {
+  "id": "121-127105-0034",
+  "speaker": "121",
+  "prompt": "IT SOUNDED DULL IT SOUNDED STRANGE AND ALL THE MORE SO BECAUSE OF HIS MAIN CONDITION WHICH WAS",
+  "n_words": 18,
+  "orig_sec": 7.41,
+  "trimmed_sec": 6.97,
+  "wav": "data/processed/librispeech/121-127105-0034.wav"
+ },
+ {
+  "id": "8555-284447-0010",
+  "speaker": "8555",
+  "prompt": "CONTROL YOURSELVES MY DEARS REPLIED THE BOOLOOROO THE WORST PUNISHMENT I KNOW HOW TO INFLICT ON ANYONE THIS PRISONER IS ABOUT TO SUFFER YOU'LL SEE A VERY PRETTY PATCHING MY ROYAL DAUGHTERS",
+  "n_words": 32,
+  "orig_sec": 12.93,
+  "trimmed_sec": 12.38,
+  "wav": "data/processed/librispeech/8555-284447-0010.wav"
+ },
+ {
+  "id": "3570-5695-0012",
+  "speaker": "3570",
+  "prompt": "IT IS ALSO NOTICEABLE THAT THE SERVICEABILITY OF CONSUMPTION AS A MEANS OF REPUTE AS WELL AS THE INSISTENCE ON IT AS AN ELEMENT OF DECENCY IS AT ITS BEST IN THOSE PORTIONS OF THE COMMUNITY WHERE THE HUMAN CONTACT OF THE INDIVIDUAL IS WIDEST AND THE MOBILITY OF THE POPULATION IS GREATEST",
+  "n_words": 53,
+  "orig_sec": 14.76,
+  "trimmed_sec": 14.76,
+  "wav": "data/processed/librispeech/3570-5695-0012.wav"
+ },
+ {
+  "id": "2830-3980-0040",
+  "speaker": "2830",
+  "prompt": "THE GREETING OF THE APOSTLE IS REFRESHING",
+  "n_words": 7,
+  "orig_sec": 2.62,
+  "trimmed_sec": 2.62,
+  "wav": "data/processed/librispeech/2830-3980-0040.wav"
+ },
+ {
+  "id": "6930-81414-0003",
+  "speaker": "6930",
+  "prompt": "NO SOUND BROKE THE STILLNESS OF THE NIGHT",
+  "n_words": 8,
+  "orig_sec": 3.29,
+  "trimmed_sec": 3.29,
+  "wav": "data/processed/librispeech/6930-81414-0003.wav"
+ },
+ {
+  "id": "5105-28240-0006",
+  "speaker": "5105",
+  "prompt": "THE WIND BEING ADVERSE THE DOBRYNA DID NOT MAKE VERY RAPID PROGRESS BUT AS THE WEATHER IN SPITE OF A FEW CLOUDS REMAINED CALM AND THE SEA WAS QUITE SMOOTH SHE WAS ENABLED TO HOLD A STEADY COURSE",
+  "n_words": 38,
+  "orig_sec": 13.88,
+  "trimmed_sec": 13.8,
+  "wav": "data/processed/librispeech/5105-28240-0006.wav"
+ },
+ {
+  "id": "4970-29095-0034",
+  "speaker": "4970",
+  "prompt": "WHY SHOULD I RUST AND BE STUPID AND SIT IN INACTION BECAUSE I AM A GIRL",
+  "n_words": 16,
+  "orig_sec": 5.81,
+  "trimmed_sec": 5.6,
+  "wav": "data/processed/librispeech/4970-29095-0034.wav"
+ },
+ {
+  "id": "4507-16021-0014",
+  "speaker": "4507",
+  "prompt": "NOW WHEN HAS HORROR EVER EXCLUDED STUDY",
+  "n_words": 7,
+  "orig_sec": 6.12,
+  "trimmed_sec": 5.33,
+  "wav": "data/processed/librispeech/4507-16021-0014.wav"
+ },
+ {
+  "id": "61-70968-0017",
+  "speaker": "61",
+  "prompt": "I COULD NOT SEE MY BOY INJURED EXCELLENCE FOR BUT DOING HIS DUTY AS ONE OF CUMBERLAND'S SONS",
+  "n_words": 18,
+  "orig_sec": 5.11,
+  "trimmed_sec": 5.11,
+  "wav": "data/processed/librispeech/61-70968-0017.wav"
+ },
+ {
+  "id": "3729-6852-0021",
+  "speaker": "3729",
+  "prompt": "I THANK HIM AND TAKE MY LEAVE",
+  "n_words": 7,
+  "orig_sec": 2.96,
+  "trimmed_sec": 2.96,
+  "wav": "data/processed/librispeech/3729-6852-0021.wav"
+ },
+ {
+  "id": "3729-6852-0010",
+  "speaker": "3729",
+  "prompt": "I NEVER HAD ANY FAMILY",
+  "n_words": 5,
+  "orig_sec": 2.75,
+  "trimmed_sec": 2.75,
+  "wav": "data/processed/librispeech/3729-6852-0010.wav"
+ },
+ {
+  "id": "1284-1180-0012",
+  "speaker": "1284",
+  "prompt": "WE HAVE COME FROM A FAR LONELIER PLACE THAN THIS A LONELIER PLACE",
+  "n_words": 13,
+  "orig_sec": 4.88,
+  "trimmed_sec": 4.75,
+  "wav": "data/processed/librispeech/1284-1180-0012.wav"
+ },
+ {
+  "id": "1580-141083-0040",
+  "speaker": "1580",
+  "prompt": "ONE HARDLY LIKES TO THROW SUSPICION WHERE THERE ARE NO PROOFS",
+  "n_words": 11,
+  "orig_sec": 3.75,
+  "trimmed_sec": 3.2,
+  "wav": "data/processed/librispeech/1580-141083-0040.wav"
+ },
+ {
+  "id": "1580-141083-0004",
+  "speaker": "1580",
+  "prompt": "I HAD TO READ IT OVER CAREFULLY AS THE TEXT MUST BE ABSOLUTELY CORRECT",
+  "n_words": 14,
+  "orig_sec": 4.51,
+  "trimmed_sec": 4.49,
+  "wav": "data/processed/librispeech/1580-141083-0004.wav"
+ },
+ {
+  "id": "672-122797-0031",
+  "speaker": "672",
+  "prompt": "IT BLAZED UP FAMOUSLY HELP HELP",
+  "n_words": 6,
+  "orig_sec": 3.98,
+  "trimmed_sec": 3.81,
+  "wav": "data/processed/librispeech/672-122797-0031.wav"
+ },
+ {
+  "id": "1995-1836-0013",
+  "speaker": "1995",
+  "prompt": "MARY TAYLOR HOWEVER RELATED THE TALE OF ZORA TO MISSUS GREY'S PRIVATE EAR LATER",
+  "n_words": 14,
+  "orig_sec": 5.3,
+  "trimmed_sec": 5.28,
+  "wav": "data/processed/librispeech/1995-1836-0013.wav"
+ },
+ {
+  "id": "6930-75918-0015",
+  "speaker": "6930",
+  "prompt": "THUS IT IS THAT THE HONOR OF THREE IS SAVED OUR COUNTRY'S OUR MASTER'S AND OUR OWN",
+  "n_words": 17,
+  "orig_sec": 6.38,
+  "trimmed_sec": 6.38,
+  "wav": "data/processed/librispeech/6930-75918-0015.wav"
+ },
+ {
+  "id": "3570-5695-0014",
+  "speaker": "3570",
+  "prompt": "AMONG THE COUNTRY POPULATION ITS PLACE IS TO SOME EXTENT TAKEN BY SAVINGS AND HOME COMFORTS KNOWN THROUGH THE MEDIUM OF NEIGHBORHOOD GOSSIP SUFFICIENTLY TO SERVE THE LIKE GENERAL PURPOSE OF PECUNIARY REPUTE",
+  "n_words": 33,
+  "orig_sec": 10.54,
+  "trimmed_sec": 10.54,
+  "wav": "data/processed/librispeech/3570-5695-0014.wav"
+ },
+ {
+  "id": "7021-79740-0007",
+  "speaker": "7021",
+  "prompt": "THEN TURNING TO JANE SHE ASKED IN A SOMEWHAT ALTERED TONE HAS SHE BEEN A GOOD GIRL JANE",
+  "n_words": 18,
+  "orig_sec": 6.99,
+  "trimmed_sec": 6.4,
+  "wav": "data/processed/librispeech/7021-79740-0007.wav"
+ },
+ {
+  "id": "5105-28241-0001",
+  "speaker": "5105",
+  "prompt": "AFTER AN APPRENTICESHIP ON A MERCHANT SHIP HE HAD ENTERED THE IMPERIAL NAVY AND HAD ALREADY REACHED THE RANK OF LIEUTENANT WHEN THE COUNT APPOINTED HIM TO THE CHARGE OF HIS OWN PRIVATE YACHT IN WHICH HE WAS ACCUSTOMED TO SPEND BY FAR THE GREATER PART OF HIS TIME THROUGHOUT THE WINTER GENERALLY CRUISING IN THE MEDITERRANEAN WHILST IN THE SUMMER HE VISITED MORE NORTHERN WATERS",
+  "n_words": 66,
+  "orig_sec": 21.02,
+  "trimmed_sec": 21.02,
+  "wav": "data/processed/librispeech/5105-28241-0001.wav"
+ },
+ {
+  "id": "7176-88083-0025",
+  "speaker": "7176",
+  "prompt": "AT THE SUDDEN SHARP STING OF IT THE GREAT BIRD TURNED HIS HEAD AND NOTICED FOR THE FIRST TIME THE FISHERMAN STANDING ON THE BANK",
+  "n_words": 25,
+  "orig_sec": 7.38,
+  "trimmed_sec": 7.38,
+  "wav": "data/processed/librispeech/7176-88083-0025.wav"
+ },
+ {
+  "id": "1995-1837-0022",
+  "speaker": "1995",
+  "prompt": "UP IN THE SICK ROOM ZORA LAY ON THE LITTLE WHITE BED",
+  "n_words": 12,
+  "orig_sec": 3.42,
+  "trimmed_sec": 3.15,
+  "wav": "data/processed/librispeech/1995-1837-0022.wav"
+ },
+ {
+  "id": "260-123286-0008",
+  "speaker": "260",
+  "prompt": "THEREFORE DON'T TALK TO ME ABOUT VIEWS AND PROSPECTS",
+  "n_words": 9,
+  "orig_sec": 3.73,
+  "trimmed_sec": 3.33,
+  "wav": "data/processed/librispeech/260-123286-0008.wav"
+ },
+ {
+  "id": "8455-210777-0021",
+  "speaker": "8455",
+  "prompt": "BUT I MEAN TO HAVE MY INNINGS BEFORE LONG",
+  "n_words": 9,
+  "orig_sec": 2.71,
+  "trimmed_sec": 2.59,
+  "wav": "data/processed/librispeech/8455-210777-0021.wav"
+ },
+ {
+  "id": "1089-134686-0003",
+  "speaker": "1089",
+  "prompt": "HELLO BERTIE ANY GOOD IN YOUR MIND",
+  "n_words": 7,
+  "orig_sec": 2.68,
+  "trimmed_sec": 2.23,
+  "wav": "data/processed/librispeech/1089-134686-0003.wav"
+ },
+ {
+  "id": "1089-134691-0012",
+  "speaker": "1089",
+  "prompt": "IT WAS IDLE FOR HIM TO MOVE HIMSELF TO BE GENEROUS TOWARDS THEM TO TELL HIMSELF THAT IF HE EVER CAME TO THEIR GATES STRIPPED OF HIS PRIDE BEATEN AND IN BEGGAR'S WEEDS THAT THEY WOULD BE GENEROUS TOWARDS HIM LOVING HIM AS THEMSELVES",
+  "n_words": 44,
+  "orig_sec": 15.03,
+  "trimmed_sec": 14.78,
+  "wav": "data/processed/librispeech/1089-134691-0012.wav"
+ },
+ {
+  "id": "5142-36377-0012",
+  "speaker": "5142",
+  "prompt": "MAKE ACQUAINTANCE WITH MISTER JAGO SIT TOGETHER",
+  "n_words": 7,
+  "orig_sec": 2.71,
+  "trimmed_sec": 2.62,
+  "wav": "data/processed/librispeech/5142-36377-0012.wav"
+ },
+ {
+  "id": "8555-284447-0019",
+  "speaker": "8555",
+  "prompt": "BEFORE ANY COULD STOP HIM HE BUTTED HIS MAJESTY SO FURIOUSLY THAT THE KING SOARED FAR INTO THE AIR AND TUMBLED IN A HEAP AMONG THE BENCHES WHERE HE LAY MOANING AND GROANING",
+  "n_words": 33,
+  "orig_sec": 10.28,
+  "trimmed_sec": 9.78,
+  "wav": "data/processed/librispeech/8555-284447-0019.wav"
+ },
+ {
+  "id": "7021-85628-0011",
+  "speaker": "7021",
+  "prompt": "THE PRINCESS SAT DOWN UNDER A BLUE CANOPY WITH BOUQUETS OF ROSES AND SHE LET ANDERS SIT IN A GOLDEN CHAIR BY HER SIDE",
+  "n_words": 24,
+  "orig_sec": 8.99,
+  "trimmed_sec": 8.53,
+  "wav": "data/processed/librispeech/7021-85628-0011.wav"
+ },
+ {
+  "id": "5105-28240-0008",
+  "speaker": "5105",
+  "prompt": "A NARROW CHANNEL FORMED A PASSAGE THROUGH THE RIDGE OF ROCKS THAT PROTECTED IT FROM THE OPEN SEA AND WHICH EVEN IN THE ROUGHEST WEATHER WOULD ENSURE THE CALMNESS OF ITS WATERS",
+  "n_words": 32,
+  "orig_sec": 11.48,
+  "trimmed_sec": 11.48,
+  "wav": "data/processed/librispeech/5105-28240-0008.wav"
+ },
+ {
+  "id": "260-123440-0008",
+  "speaker": "260",
+  "prompt": "I'LL TRY IF I KNOW ALL THE THINGS I USED TO KNOW",
+  "n_words": 12,
+  "orig_sec": 3.75,
+  "trimmed_sec": 3.58,
+  "wav": "data/processed/librispeech/260-123440-0008.wav"
+ },
+ {
+  "id": "6829-68771-0019",
+  "speaker": "6829",
+  "prompt": "SHE WAS DRESSED IN THE REGULATION COSTUME OF THE MAIDS AT ELMHURST A PLAIN BLACK GOWN WITH WHITE APRON AND CAP",
+  "n_words": 21,
+  "orig_sec": 7.42,
+  "trimmed_sec": 7.38,
+  "wav": "data/processed/librispeech/6829-68771-0019.wav"
+ },
+ {
+  "id": "908-31957-0015",
+  "speaker": "908",
+  "prompt": "THAT WAS THE CHRISM OF LOVE WHICH LOVE'S OWN CROWN WITH SANCTIFYING SWEETNESS DID PRECEDE THE THIRD UPON MY LIPS WAS FOLDED DOWN IN PERFECT PURPLE STATE SINCE WHEN INDEED I HAVE BEEN PROUD AND SAID MY LOVE MY OWN",
+  "n_words": 40,
+  "orig_sec": 21.46,
+  "trimmed_sec": 21.39,
+  "wav": "data/processed/librispeech/908-31957-0015.wav"
+ },
+ {
+  "id": "2830-3980-0047",
+  "speaker": "2830",
+  "prompt": "TO DO SO IS TO LOSE GOD ALTOGETHER BECAUSE GOD BECOMES INTOLERABLE WHEN WE SEEK TO MEASURE AND TO COMPREHEND HIS INFINITE MAJESTY",
+  "n_words": 23,
+  "orig_sec": 7.87,
+  "trimmed_sec": 7.87,
+  "wav": "data/processed/librispeech/2830-3980-0047.wav"
+ },
+ {
+  "id": "237-126133-0014",
+  "speaker": "237",
+  "prompt": "ASKED PHRONSIE IN INTENSE INTEREST SLIPPING DOWN OUT OF POLLY'S ARMS AND CROWDING UP CLOSE TO JASPER'S SIDE",
+  "n_words": 18,
+  "orig_sec": 6.79,
+  "trimmed_sec": 6.64,
+  "wav": "data/processed/librispeech/237-126133-0014.wav"
+ },
+ {
+  "id": "7729-102255-0007",
+  "speaker": "7729",
+  "prompt": "HIS RECEPTION SPEECH AT WESTPORT IN WHICH HE MAINTAINED THE LEGALITY OF THE LEGISLATURE AND HIS DETERMINATION TO ENFORCE THEIR LAWS DELIGHTED HIS PRO SLAVERY AUDITORS",
+  "n_words": 26,
+  "orig_sec": 11.53,
+  "trimmed_sec": 11.28,
+  "wav": "data/processed/librispeech/7729-102255-0007.wav"
+ },
+ {
+  "id": "8555-284449-0003",
+  "speaker": "8555",
+  "prompt": "WHEN THE BLUESKINS SAW GHIP GHISIZZLE THEY RAISED ANOTHER GREAT SHOUT FOR HE WAS THE FAVORITE OF THE SOLDIERS AND VERY POPULAR WITH ALL THE PEOPLE",
+  "n_words": 26,
+  "orig_sec": 8.88,
+  "trimmed_sec": 8.4,
+  "wav": "data/processed/librispeech/8555-284449-0003.wav"
+ },
+ {
+  "id": "3570-5695-0015",
+  "speaker": "3570",
+  "prompt": "THE RESULT IS A GREAT MOBILITY OF THE LABOR EMPLOYED IN PRINTING PERHAPS GREATER THAN IN ANY OTHER EQUALLY WELL DEFINED AND CONSIDERABLE BODY OF WORKMEN",
+  "n_words": 26,
+  "orig_sec": 7.95,
+  "trimmed_sec": 7.95,
+  "wav": "data/processed/librispeech/3570-5695-0015.wav"
+ },
+ {
+  "id": "4970-29093-0012",
+  "speaker": "4970",
+  "prompt": "BUT PHILIP DID AFFORD IT AND HE WROTE THANKING HIS FRIENDS AND DECLINING BECAUSE HE SAID THE POLITICAL SCHEME WOULD FAIL AND OUGHT TO FAIL",
+  "n_words": 25,
+  "orig_sec": 8.71,
+  "trimmed_sec": 7.83,
+  "wav": "data/processed/librispeech/4970-29093-0012.wav"
+ },
+ {
+  "id": "8455-210777-0065",
+  "speaker": "8455",
+  "prompt": "I SHALL BE HAPPY TO TAKE CHARGE OF THEM SAID SIR FERDINANDO",
+  "n_words": 12,
+  "orig_sec": 3.92,
+  "trimmed_sec": 3.5,
+  "wav": "data/processed/librispeech/8455-210777-0065.wav"
+ },
+ {
+  "id": "7729-102255-0039",
+  "speaker": "7729",
+  "prompt": "THE INMATES BEING REMOVED AT THE APPOINTED HOUR A FEW CANNON BALLS WERE FIRED THROUGH THE STONE WALLS",
+  "n_words": 18,
+  "orig_sec": 6.82,
+  "trimmed_sec": 6.3,
+  "wav": "data/processed/librispeech/7729-102255-0039.wav"
+ },
+ {
+  "id": "121-121726-0010",
+  "speaker": "121",
+  "prompt": "HOUSECLEANING A DOMESTIC UPHEAVAL THAT MAKES IT EASY FOR THE GOVERNMENT TO ENLIST ALL THE SOLDIERS IT NEEDS",
+  "n_words": 18,
+  "orig_sec": 9.81,
+  "trimmed_sec": 8.93,
+  "wav": "data/processed/librispeech/121-121726-0010.wav"
+ },
+ {
+  "id": "5639-40744-0003",
+  "speaker": "5639",
+  "prompt": "IN A MOMENT HE COMMUNICATED HIS THOUGHTS TO HIS COMPANIONS AND IN THE NEXT MOMENT THEY RESOLVED TO TURN BACK AND CARRY HER OFF TO PLEASE RODOLFO FOR THE RICH WHO ARE OPEN HANDED ALWAYS FIND PARASITES READY TO ENCOURAGE THEIR BAD PROPENSITIES AND THUS TO CONCEIVE THIS WICKED DESIGN TO COMMUNICATE IT APPROVE IT RESOLVE ON RAVISHING LEOCADIA AND TO CARRY THAT DESIGN INTO EFFECT WAS THE WORK OF A MOMENT",
+  "n_words": 72,
+  "orig_sec": 27.12,
+  "trimmed_sec": 26.25,
+  "wav": "data/processed/librispeech/5639-40744-0003.wav"
+ },
+ {
+  "id": "4992-41806-0007",
+  "speaker": "4992",
+  "prompt": "OLIVE HAD PAINTED THE MOTTO ON A LONG NARROW PANEL OF CANVAS AND GIVING IT TO MISTER POPHAM STOOD BY THE FIRESIDE WHILE HE DEFTLY FITTED IT INTO THE PLACE PREPARED FOR IT",
+  "n_words": 33,
+  "orig_sec": 11.41,
+  "trimmed_sec": 10.75,
+  "wav": "data/processed/librispeech/4992-41806-0007.wav"
+ },
+ {
+  "id": "61-70970-0017",
+  "speaker": "61",
+  "prompt": "REST AND BE STILL UNTIL I WARN YOU",
+  "n_words": 8,
+  "orig_sec": 2.55,
+  "trimmed_sec": 2.55,
+  "wav": "data/processed/librispeech/61-70970-0017.wav"
+ },
+ {
+  "id": "61-70970-0024",
+  "speaker": "61",
+  "prompt": "THEY MOVED THEREAFTER CAUTIOUSLY ABOUT THE HUT GROPING BEFORE AND ABOUT THEM TO FIND SOMETHING TO SHOW THAT WARRENTON HAD FULFILLED HIS MISSION",
+  "n_words": 23,
+  "orig_sec": 7.24,
+  "trimmed_sec": 7.24,
+  "wav": "data/processed/librispeech/61-70970-0024.wav"
+ }
+]

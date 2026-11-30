@@ -1,0 +1,16 @@
+# data mentah & olahan (besar + lisensi CC BY-NC tidak untuk redistribusi; download via rsync, lihat README)
+data/
+
+# model merged 465MB (regenerate: python scripts/train/merge_adapter.py)
+models/whisper-small.en-cleft-lora/
+
+# bundle Colab 460MB (regenerate: python scripts/data_prep/package_colab.py)
+colab_bundle.zip
+
+# session/tool artifacts
+.qwen/
+
+__pycache__/
+*.pyc
+*.egg-info/
+.ipynb_checkpoints/

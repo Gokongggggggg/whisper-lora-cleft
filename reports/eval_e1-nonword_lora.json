@@ -1,0 +1,837 @@
+{
+ "condition": "e1-nonword",
+ "model": "models/whisper-small.en-cleft-lora",
+ "tag": "lora",
+ "n_items": 108,
+ "wer_all": {
+  "wer": 212.04,
+  "utts": 108,
+  "words": 108,
+  "S": 102,
+  "D": 1,
+  "I": 126
+ },
+ "wer_primary": {
+  "wer": 207.77,
+  "utts": 103,
+  "words": 103,
+  "S": 97,
+  "D": 1,
+  "I": 116
+ },
+ "cer_primary": {
+  "cer": 145.15
+ },
+ "flagged_excluded": 5,
+ "rtf": 0.018,
+ "audio_min": 22.49,
+ "infer_sec": 23.9,
+ "per_speaker": {
+  "01M": {
+   "wer": 325.0,
+   "utts": 20,
+   "words": 20,
+   "S": 19,
+   "D": 0,
+   "I": 46
+  },
+  "03F": {
+   "wer": 281.25,
+   "utts": 16,
+   "words": 16,
+   "S": 15,
+   "D": 1,
+   "I": 29
+  },
+  "11M": {
+   "wer": 130.43,
+   "utts": 23,
+   "words": 23,
+   "S": 22,
+   "D": 0,
+   "I": 8
+  },
+  "16M": {
+   "wer": 177.27,
+   "utts": 22,
+   "words": 22,
+   "S": 20,
+   "D": 0,
+   "I": 19
+  },
+  "30F": {
+   "wer": 159.09,
+   "utts": 22,
+   "words": 22,
+   "S": 21,
+   "D": 0,
+   "I": 14
+  }
+ },
+ "utterances": [
+  {
+   "id": "01M-Assessment-004B",
+   "speaker": "01M",
+   "ref_n": "ata",
+   "hyp_n": "i care",
+   "snr_flagged": false
+  },
+  {
+   "id": "01M-Assessment-005B",
+   "speaker": "01M",
+   "ref_n": "ana",
+   "hyp_n": "anna",
+   "snr_flagged": false
+  },
+  {
+   "id": "01M-Assessment-006B",
+   "speaker": "01M",
+   "ref_n": "atha",
+   "hyp_n": "i f w e s t",
+   "snr_flagged": false
+  },
+  {
+   "id": "01M-Assessment-007B",
+   "speaker": "01M",
+   "ref_n": "asa",
+   "hyp_n": "a star a sky a star a star",
+   "snr_flagged": false
+  },
+  {
+   "id": "01M-Assessment-008B",
+   "speaker": "01M",
+   "ref_n": "asha",
+   "hyp_n": "a sha a sha",
+   "snr_flagged": false
+  },
+  {
+   "id": "01M-Assessment-009B",
+   "speaker": "01M",
+   "ref_n": "ala",
+   "hyp_n": "ella",
+   "snr_flagged": false
+  },
+  {
+   "id": "01M-Assessment-010B",
+   "speaker": "01M",
+   "ref_n": "aya",
+   "hyp_n": "iya",
+   "snr_flagged": false
+  },
+  {
+   "id": "01M-Assessment-011B",
+   "speaker": "01M",
+   "ref_n": "aka",
+   "hyp_n": "ackeh",
+   "snr_flagged": false
+  },
+  {
+   "id": "01M-Assessment-012B",
+   "speaker": "01M",
+   "ref_n": "acha",
+   "hyp_n": "a cha",
+   "snr_flagged": false
+  },
+  {
+   "id": "01M-Assessment-013B",
+   "speaker": "01M",
+   "ref_n": "apa",
+   "hyp_n": "a puh a puh",
+   "snr_flagged": false
+  },
+  {
+   "id": "01M-Assessment-014B",
+   "speaker": "01M",
+   "ref_n": "ama",
+   "hyp_n": "a ma a ma",
+   "snr_flagged": false
+  },
+  {
+   "id": "01M-Assessment-015B",
+   "speaker": "01M",
+   "ref_n": "afa",
+   "hyp_n": "a f a s u m",
+   "snr_flagged": false
+  },
+  {
+   "id": "01M-Assessment-016B",
+   "speaker": "01M",
+   "ref_n": "awa",
+   "hyp_n": "awa",
+   "snr_flagged": false
+  },
+  {
+   "id": "01M-Assessment-017B",
+   "speaker": "01M",
+   "ref_n": "iki",
+   "hyp_n": "ecky",
+   "snr_flagged": false
+  },
+  {
+   "id": "01M-Assessment-018B",
+   "speaker": "01M",
+   "ref_n": "oko",
+   "hyp_n": "o ki l o k u i t e s",
+   "snr_flagged": false
+  },
+  {
+   "id": "01M-Assessment-019B",
+   "speaker": "01M",
+   "ref_n": "iti",
+   "hyp_n": "ecky",
+   "snr_flagged": false
+  },
+  {
+   "id": "01M-Assessment-020B",
+   "speaker": "01M",
+   "ref_n": "oto",
+   "hyp_n": "ookey",
+   "snr_flagged": false
+  },
+  {
+   "id": "01M-Assessment-045B",
+   "speaker": "01M",
+   "ref_n": "asa",
+   "hyp_n": "a star a star",
+   "snr_flagged": false
+  },
+  {
+   "id": "01M-Assessment-046B",
+   "speaker": "01M",
+   "ref_n": "asa",
+   "hyp_n": "a star a star",
+   "snr_flagged": false
+  },
+  {
+   "id": "01M-Assessment-047B",
+   "speaker": "01M",
+   "ref_n": "asha",
+   "hyp_n": "a sha a sha",
+   "snr_flagged": false
+  },
+  {
+   "id": "03F-Assessment-003B",
+   "speaker": "03F",
+   "ref_n": "ata",
+   "hyp_n": "aunty aunty",
+   "snr_flagged": false
+  },
+  {
+   "id": "03F-Assessment-004B",
+   "speaker": "03F",
+   "ref_n": "ana",
+   "hyp_n": "anna",
+   "snr_flagged": false
+  },
+  {
+   "id": "03F-Assessment-005B",
+   "speaker": "03F",
+   "ref_n": "ara",
+   "hyp_n": "i love you",
+   "snr_flagged": true
+  },
+  {
+   "id": "03F-Assessment-006B",
+   "speaker": "03F",
+   "ref_n": "atha",
+   "hyp_n": "i love you so much i love you",
+   "snr_flagged": false
+  },
+  {
+   "id": "03F-Assessment-007B",
+   "speaker": "03F",
+   "ref_n": "asa",
+   "hyp_n": "giggles",
+   "snr_flagged": false
+  },
+  {
+   "id": "03F-Assessment-008B",
+   "speaker": "03F",
+   "ref_n": "asha",
+   "hyp_n": "",
+   "snr_flagged": false
+  },
+  {
+   "id": "03F-Assessment-009B",
+   "speaker": "03F",
+   "ref_n": "ala",
+   "hyp_n": "mama mama",
+   "snr_flagged": true
+  },
+  {
+   "id": "03F-Assessment-010B",
+   "speaker": "03F",
+   "ref_n": "aya",
+   "hyp_n": "i am",
+   "snr_flagged": false
+  },
+  {
+   "id": "03F-Assessment-011B",
+   "speaker": "03F",
+   "ref_n": "aka",
+   "hyp_n": "i dont know its a beep somewhere three more our cars for me",
+   "snr_flagged": false
+  },
+  {
+   "id": "03F-Assessment-013B",
+   "speaker": "03F",
+   "ref_n": "apa",
+   "hyp_n": "thank you",
+   "snr_flagged": true
+  },
+  {
+   "id": "03F-Assessment-014B",
+   "speaker": "03F",
+   "ref_n": "ama",
+   "hyp_n": "mama",
+   "snr_flagged": false
+  },
+  {
+   "id": "03F-Assessment-015B",
+   "speaker": "03F",
+   "ref_n": "afa",
+   "hyp_n": "bouncy music",
+   "snr_flagged": false
+  },
+  {
+   "id": "03F-Assessment-016B",
+   "speaker": "03F",
+   "ref_n": "awa",
+   "hyp_n": "i dont know how to do it",
+   "snr_flagged": true
+  },
+  {
+   "id": "03F-Assessment-017B",
+   "speaker": "03F",
+   "ref_n": "iki",
+   "hyp_n": "eating eating eating",
+   "snr_flagged": false
+  },
+  {
+   "id": "03F-Assessment-018B",
+   "speaker": "03F",
+   "ref_n": "oko",
+   "hyp_n": "ooh meh meh",
+   "snr_flagged": false
+  },
+  {
+   "id": "03F-Assessment-019B",
+   "speaker": "03F",
+   "ref_n": "iti",
+   "hyp_n": "linky",
+   "snr_flagged": false
+  },
+  {
+   "id": "03F-Assessment-020B",
+   "speaker": "03F",
+   "ref_n": "oto",
+   "hyp_n": "good guy",
+   "snr_flagged": false
+  },
+  {
+   "id": "03F-Assessment-044B",
+   "speaker": "03F",
+   "ref_n": "asa",
+   "hyp_n": "assa",
+   "snr_flagged": false
+  },
+  {
+   "id": "03F-Assessment-045B",
+   "speaker": "03F",
+   "ref_n": "asa",
+   "hyp_n": "papa",
+   "snr_flagged": true
+  },
+  {
+   "id": "03F-Assessment-046B",
+   "speaker": "03F",
+   "ref_n": "asha",
+   "hyp_n": "a child",
+   "snr_flagged": false
+  },
+  {
+   "id": "03F-Assessment-047B",
+   "speaker": "03F",
+   "ref_n": "acha",
+   "hyp_n": "good girl",
+   "snr_flagged": false
+  },
+  {
+   "id": "11M-Assessment-005B",
+   "speaker": "11M",
+   "ref_n": "ata",
+   "hyp_n": "atter",
+   "snr_flagged": false
+  },
+  {
+   "id": "11M-Assessment-006B",
+   "speaker": "11M",
+   "ref_n": "ana",
+   "hyp_n": "anna",
+   "snr_flagged": false
+  },
+  {
+   "id": "11M-Assessment-007B",
+   "speaker": "11M",
+   "ref_n": "ara",
+   "hyp_n": "a wah a wah",
+   "snr_flagged": false
+  },
+  {
+   "id": "11M-Assessment-008B",
+   "speaker": "11M",
+   "ref_n": "atha",
+   "hyp_n": "assa",
+   "snr_flagged": false
+  },
+  {
+   "id": "11M-Assessment-009B",
+   "speaker": "11M",
+   "ref_n": "asa",
+   "hyp_n": "acka",
+   "snr_flagged": false
+  },
+  {
+   "id": "11M-Assessment-010B",
+   "speaker": "11M",
+   "ref_n": "asha",
+   "hyp_n": "ashsha",
+   "snr_flagged": false
+  },
+  {
+   "id": "11M-Assessment-011B",
+   "speaker": "11M",
+   "ref_n": "ala",
+   "hyp_n": "ala",
+   "snr_flagged": false
+  },
+  {
+   "id": "11M-Assessment-012B",
+   "speaker": "11M",
+   "ref_n": "aya",
+   "hyp_n": "ia",
+   "snr_flagged": false
+  },
+  {
+   "id": "11M-Assessment-013B",
+   "speaker": "11M",
+   "ref_n": "aka",
+   "hyp_n": "acka",
+   "snr_flagged": false
+  },
+  {
+   "id": "11M-Assessment-014B",
+   "speaker": "11M",
+   "ref_n": "acha",
+   "hyp_n": "atcha",
+   "snr_flagged": false
+  },
+  {
+   "id": "11M-Assessment-016B",
+   "speaker": "11M",
+   "ref_n": "apa",
+   "hyp_n": "acka",
+   "snr_flagged": false
+  },
+  {
+   "id": "11M-Assessment-017B",
+   "speaker": "11M",
+   "ref_n": "apa",
+   "hyp_n": "papa",
+   "snr_flagged": false
+  },
+  {
+   "id": "11M-Assessment-018B",
+   "speaker": "11M",
+   "ref_n": "ama",
+   "hyp_n": "amma",
+   "snr_flagged": false
+  },
+  {
+   "id": "11M-Assessment-019B",
+   "speaker": "11M",
+   "ref_n": "afa",
+   "hyp_n": "a sha",
+   "snr_flagged": false
+  },
+  {
+   "id": "11M-Assessment-020B",
+   "speaker": "11M",
+   "ref_n": "awa",
+   "hyp_n": "hour",
+   "snr_flagged": false
+  },
+  {
+   "id": "11M-Assessment-021B",
+   "speaker": "11M",
+   "ref_n": "awa",
+   "hyp_n": "amma amman our our our",
+   "snr_flagged": false
+  },
+  {
+   "id": "11M-Assessment-022B",
+   "speaker": "11M",
+   "ref_n": "iki",
+   "hyp_n": "eeky",
+   "snr_flagged": false
+  },
+  {
+   "id": "11M-Assessment-023B",
+   "speaker": "11M",
+   "ref_n": "oko",
+   "hyp_n": "ocker",
+   "snr_flagged": false
+  },
+  {
+   "id": "11M-Assessment-024B",
+   "speaker": "11M",
+   "ref_n": "iti",
+   "hyp_n": "eetty",
+   "snr_flagged": false
+  },
+  {
+   "id": "11M-Assessment-025B",
+   "speaker": "11M",
+   "ref_n": "oto",
+   "hyp_n": "auto",
+   "snr_flagged": false
+  },
+  {
+   "id": "11M-Assessment-050B",
+   "speaker": "11M",
+   "ref_n": "asa",
+   "hyp_n": "assa",
+   "snr_flagged": false
+  },
+  {
+   "id": "11M-Assessment-051B",
+   "speaker": "11M",
+   "ref_n": "asha",
+   "hyp_n": "asher",
+   "snr_flagged": false
+  },
+  {
+   "id": "11M-Assessment-052B",
+   "speaker": "11M",
+   "ref_n": "acha",
+   "hyp_n": "icha",
+   "snr_flagged": false
+  },
+  {
+   "id": "16M-Assessment-003B",
+   "speaker": "16M",
+   "ref_n": "ata",
+   "hyp_n": "ata",
+   "snr_flagged": false
+  },
+  {
+   "id": "16M-Assessment-004B",
+   "speaker": "16M",
+   "ref_n": "ana",
+   "hyp_n": "anna",
+   "snr_flagged": false
+  },
+  {
+   "id": "16M-Assessment-005B",
+   "speaker": "16M",
+   "ref_n": "ara",
+   "hyp_n": "a rah",
+   "snr_flagged": false
+  },
+  {
+   "id": "16M-Assessment-006B",
+   "speaker": "16M",
+   "ref_n": "atha",
+   "hyp_n": "a saw",
+   "snr_flagged": false
+  },
+  {
+   "id": "16M-Assessment-007B",
+   "speaker": "16M",
+   "ref_n": "asa",
+   "hyp_n": "a saw",
+   "snr_flagged": false
+  },
+  {
+   "id": "16M-Assessment-008B",
+   "speaker": "16M",
+   "ref_n": "asha",
+   "hyp_n": "a sha",
+   "snr_flagged": false
+  },
+  {
+   "id": "16M-Assessment-009B",
+   "speaker": "16M",
+   "ref_n": "ala",
+   "hyp_n": "a la",
+   "snr_flagged": false
+  },
+  {
+   "id": "16M-Assessment-010B",
+   "speaker": "16M",
+   "ref_n": "aya",
+   "hyp_n": "aiya",
+   "snr_flagged": false
+  },
+  {
+   "id": "16M-Assessment-011B",
+   "speaker": "16M",
+   "ref_n": "aka",
+   "hyp_n": "a care",
+   "snr_flagged": false
+  },
+  {
+   "id": "16M-Assessment-012B",
+   "speaker": "16M",
+   "ref_n": "acha",
+   "hyp_n": "a cha",
+   "snr_flagged": false
+  },
+  {
+   "id": "16M-Assessment-014B",
+   "speaker": "16M",
+   "ref_n": "apa",
+   "hyp_n": "a pa",
+   "snr_flagged": false
+  },
+  {
+   "id": "16M-Assessment-015B",
+   "speaker": "16M",
+   "ref_n": "ama",
+   "hyp_n": "a ma",
+   "snr_flagged": false
+  },
+  {
+   "id": "16M-Assessment-016B",
+   "speaker": "16M",
+   "ref_n": "afa",
+   "hyp_n": "a pha",
+   "snr_flagged": false
+  },
+  {
+   "id": "16M-Assessment-017B",
+   "speaker": "16M",
+   "ref_n": "awa",
+   "hyp_n": "a wa",
+   "snr_flagged": false
+  },
+  {
+   "id": "16M-Assessment-018B",
+   "speaker": "16M",
+   "ref_n": "iki",
+   "hyp_n": "a key",
+   "snr_flagged": false
+  },
+  {
+   "id": "16M-Assessment-019B",
+   "speaker": "16M",
+   "ref_n": "oko",
+   "hyp_n": "okay",
+   "snr_flagged": false
+  },
+  {
+   "id": "16M-Assessment-020B",
+   "speaker": "16M",
+   "ref_n": "iti",
+   "hyp_n": "e t",
+   "snr_flagged": false
+  },
+  {
+   "id": "16M-Assessment-021B",
+   "speaker": "16M",
+   "ref_n": "oto",
+   "hyp_n": "alto",
+   "snr_flagged": false
+  },
+  {
+   "id": "16M-Assessment-046B",
+   "speaker": "16M",
+   "ref_n": "asa",
+   "hyp_n": "shes not said it okay",
+   "snr_flagged": false
+  },
+  {
+   "id": "16M-Assessment-047B",
+   "speaker": "16M",
+   "ref_n": "asa",
+   "hyp_n": "a saw",
+   "snr_flagged": false
+  },
+  {
+   "id": "16M-Assessment-048B",
+   "speaker": "16M",
+   "ref_n": "asha",
+   "hyp_n": "a sha",
+   "snr_flagged": false
+  },
+  {
+   "id": "16M-Assessment-049B",
+   "speaker": "16M",
+   "ref_n": "acha",
+   "hyp_n": "acha",
+   "snr_flagged": false
+  },
+  {
+   "id": "30F-Assessment-002B",
+   "speaker": "30F",
+   "ref_n": "ata",
+   "hyp_n": "atter",
+   "snr_flagged": false
+  },
+  {
+   "id": "30F-Assessment-003B",
+   "speaker": "30F",
+   "ref_n": "ata",
+   "hyp_n": "atter",
+   "snr_flagged": false
+  },
+  {
+   "id": "30F-Assessment-004B",
+   "speaker": "30F",
+   "ref_n": "ana",
+   "hyp_n": "anna",
+   "snr_flagged": false
+  },
+  {
+   "id": "30F-Assessment-005B",
+   "speaker": "30F",
+   "ref_n": "ara",
+   "hyp_n": "a bra",
+   "snr_flagged": false
+  },
+  {
+   "id": "30F-Assessment-006B",
+   "speaker": "30F",
+   "ref_n": "atha",
+   "hyp_n": "a saw",
+   "snr_flagged": false
+  },
+  {
+   "id": "30F-Assessment-007B",
+   "speaker": "30F",
+   "ref_n": "asa",
+   "hyp_n": "a saw",
+   "snr_flagged": false
+  },
+  {
+   "id": "30F-Assessment-008B",
+   "speaker": "30F",
+   "ref_n": "asha",
+   "hyp_n": "a sha",
+   "snr_flagged": false
+  },
+  {
+   "id": "30F-Assessment-009B",
+   "speaker": "30F",
+   "ref_n": "ala",
+   "hyp_n": "a la",
+   "snr_flagged": false
+  },
+  {
+   "id": "30F-Assessment-010B",
+   "speaker": "30F",
+   "ref_n": "aya",
+   "hyp_n": "aaya",
+   "snr_flagged": false
+  },
+  {
+   "id": "30F-Assessment-011B",
+   "speaker": "30F",
+   "ref_n": "aka",
+   "hyp_n": "a cow",
+   "snr_flagged": false
+  },
+  {
+   "id": "30F-Assessment-013B",
+   "speaker": "30F",
+   "ref_n": "apa",
+   "hyp_n": "appy",
+   "snr_flagged": false
+  },
+  {
+   "id": "30F-Assessment-014B",
+   "speaker": "30F",
+   "ref_n": "apa",
+   "hyp_n": "appy",
+   "snr_flagged": false
+  },
+  {
+   "id": "30F-Assessment-015B",
+   "speaker": "30F",
+   "ref_n": "ama",
+   "hyp_n": "a ma",
+   "snr_flagged": false
+  },
+  {
+   "id": "30F-Assessment-016B",
+   "speaker": "30F",
+   "ref_n": "afa",
+   "hyp_n": "a pho",
+   "snr_flagged": false
+  },
+  {
+   "id": "30F-Assessment-017B",
+   "speaker": "30F",
+   "ref_n": "awa",
+   "hyp_n": "awa",
+   "snr_flagged": false
+  },
+  {
+   "id": "30F-Assessment-018B",
+   "speaker": "30F",
+   "ref_n": "iki",
+   "hyp_n": "ekey",
+   "snr_flagged": false
+  },
+  {
+   "id": "30F-Assessment-019B",
+   "speaker": "30F",
+   "ref_n": "oko",
+   "hyp_n": "o call",
+   "snr_flagged": false
+  },
+  {
+   "id": "30F-Assessment-020B",
+   "speaker": "30F",
+   "ref_n": "iti",
+   "hyp_n": "e t",
+   "snr_flagged": false
+  },
+  {
+   "id": "30F-Assessment-046B",
+   "speaker": "30F",
+   "ref_n": "asa",
+   "hyp_n": "a saw",
+   "snr_flagged": false
+  },
+  {
+   "id": "30F-Assessment-047B",
+   "speaker": "30F",
+   "ref_n": "asa",
+   "hyp_n": "a saw",
+   "snr_flagged": false
+  },
+  {
+   "id": "30F-Assessment-048B",
+   "speaker": "30F",
+   "ref_n": "asa",
+   "hyp_n": "a saw",
+   "snr_flagged": false
+  },
+  {
+   "id": "30F-Assessment-049B",
+   "speaker": "30F",
+   "ref_n": "asha",
+   "hyp_n": "a sha",
+   "snr_flagged": false
+  }
+ ],
+ "wer_flagged_only": {
+  "wer": 300.0,
+  "utts": 5,
+  "words": 5,
+  "S": 5,
+  "D": 0,
+  "I": 10
+ }
+}

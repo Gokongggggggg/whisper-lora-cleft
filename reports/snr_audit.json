@@ -1,0 +1,10482 @@
+[
+ {
+  "split": "train",
+  "id": "05M-Assessment-001C",
+  "speaker": "05M",
+  "role": "primary",
+  "snr_db": 9.699999809265137,
+  "dur": 3.12
+ },
+ {
+  "split": "train",
+  "id": "05M-Assessment-002C",
+  "speaker": "05M",
+  "role": "primary",
+  "snr_db": 7.900000095367432,
+  "dur": 3.19
+ },
+ {
+  "split": "train",
+  "id": "05M-Assessment-003C",
+  "speaker": "05M",
+  "role": "primary",
+  "snr_db": 9.699999809265137,
+  "dur": 2.69
+ },
+ {
+  "split": "train",
+  "id": "05M-Assessment-004C",
+  "speaker": "05M",
+  "role": "primary",
+  "snr_db": 8.100000381469727,
+  "dur": 2.93
+ },
+ {
+  "split": "train",
+  "id": "05M-Assessment-005C",
+  "speaker": "05M",
+  "role": "primary",
+  "snr_db": 7.199999809265137,
+  "dur": 2.58
+ },
+ {
+  "split": "train",
+  "id": "05M-Assessment-006C",
+  "speaker": "05M",
+  "role": "primary",
+  "snr_db": 12.899999618530273,
+  "dur": 2.71
+ },
+ {
+  "split": "train",
+  "id": "05M-Assessment-007C",
+  "speaker": "05M",
+  "role": "primary",
+  "snr_db": 10.300000190734863,
+  "dur": 2.64
+ },
+ {
+  "split": "train",
+  "id": "05M-Assessment-008C",
+  "speaker": "05M",
+  "role": "primary",
+  "snr_db": 11.800000190734863,
+  "dur": 3.76
+ },
+ {
+  "split": "train",
+  "id": "05M-Assessment-009C",
+  "speaker": "05M",
+  "role": "primary",
+  "snr_db": 17.600000381469727,
+  "dur": 3.52
+ },
+ {
+  "split": "train",
+  "id": "05M-Assessment-011B",
+  "speaker": "05M",
+  "role": "nonword",
+  "snr_db": 7.0,
+  "dur": 7.42
+ },
+ {
+  "split": "train",
+  "id": "05M-Assessment-012B",
+  "speaker": "05M",
+  "role": "nonword",
+  "snr_db": 9.399999618530273,
+  "dur": 7.49
+ },
+ {
+  "split": "train",
+  "id": "05M-Assessment-013B",
+  "speaker": "05M",
+  "role": "nonword",
+  "snr_db": 9.699999809265137,
+  "dur": 7.09
+ },
+ {
+  "split": "train",
+  "id": "05M-Assessment-014C",
+  "speaker": "05M",
+  "role": "primary",
+  "snr_db": 7.900000095367432,
+  "dur": 2.72
+ },
+ {
+  "split": "train",
+  "id": "05M-Assessment-015C",
+  "speaker": "05M",
+  "role": "primary",
+  "snr_db": 8.199999809265137,
+  "dur": 3.32
+ },
+ {
+  "split": "train",
+  "id": "05M-Assessment-016C",
+  "speaker": "05M",
+  "role": "primary",
+  "snr_db": 9.399999618530273,
+  "dur": 3.52
+ },
+ {
+  "split": "train",
+  "id": "05M-Assessment-017C",
+  "speaker": "05M",
+  "role": "primary",
+  "snr_db": 9.399999618530273,
+  "dur": 3.81
+ },
+ {
+  "split": "train",
+  "id": "06M-Assessment-002A",
+  "speaker": "06M",
+  "role": "primary",
+  "snr_db": 29.0,
+  "dur": 9.38
+ },
+ {
+  "split": "train",
+  "id": "06M-Assessment-003B",
+  "speaker": "06M",
+  "role": "nonword",
+  "snr_db": 22.100000381469727,
+  "dur": 9.5
+ },
+ {
+  "split": "train",
+  "id": "06M-Assessment-004B",
+  "speaker": "06M",
+  "role": "nonword",
+  "snr_db": 21.299999237060547,
+  "dur": 10.22
+ },
+ {
+  "split": "train",
+  "id": "06M-Assessment-005B",
+  "speaker": "06M",
+  "role": "nonword",
+  "snr_db": 25.299999237060547,
+  "dur": 9.44
+ },
+ {
+  "split": "train",
+  "id": "06M-Assessment-006B",
+  "speaker": "06M",
+  "role": "nonword",
+  "snr_db": 23.299999237060547,
+  "dur": 10.07
+ },
+ {
+  "split": "train",
+  "id": "06M-Assessment-007B",
+  "speaker": "06M",
+  "role": "nonword",
+  "snr_db": 23.200000762939453,
+  "dur": 15.38
+ },
+ {
+  "split": "train",
+  "id": "06M-Assessment-008B",
+  "speaker": "06M",
+  "role": "nonword",
+  "snr_db": 22.700000762939453,
+  "dur": 9.52
+ },
+ {
+  "split": "train",
+  "id": "06M-Assessment-009B",
+  "speaker": "06M",
+  "role": "nonword",
+  "snr_db": 23.299999237060547,
+  "dur": 9.17
+ },
+ {
+  "split": "train",
+  "id": "06M-Assessment-010B",
+  "speaker": "06M",
+  "role": "nonword",
+  "snr_db": 25.5,
+  "dur": 12.91
+ },
+ {
+  "split": "train",
+  "id": "06M-Assessment-011B",
+  "speaker": "06M",
+  "role": "nonword",
+  "snr_db": 23.200000762939453,
+  "dur": 9.31
+ },
+ {
+  "split": "train",
+  "id": "06M-Assessment-012B",
+  "speaker": "06M",
+  "role": "nonword",
+  "snr_db": 24.200000762939453,
+  "dur": 9.1
+ },
+ {
+  "split": "train",
+  "id": "06M-Assessment-013A",
+  "speaker": "06M",
+  "role": "primary",
+  "snr_db": 25.0,
+  "dur": 8.82
+ },
+ {
+  "split": "train",
+  "id": "06M-Assessment-014B",
+  "speaker": "06M",
+  "role": "nonword",
+  "snr_db": 22.0,
+  "dur": 13.35
+ },
+ {
+  "split": "train",
+  "id": "06M-Assessment-015B",
+  "speaker": "06M",
+  "role": "nonword",
+  "snr_db": 23.399999618530273,
+  "dur": 8.07
+ },
+ {
+  "split": "train",
+  "id": "06M-Assessment-016B",
+  "speaker": "06M",
+  "role": "nonword",
+  "snr_db": 22.799999237060547,
+  "dur": 8.15
+ },
+ {
+  "split": "train",
+  "id": "06M-Assessment-017B",
+  "speaker": "06M",
+  "role": "nonword",
+  "snr_db": 27.0,
+  "dur": 8.07
+ },
+ {
+  "split": "train",
+  "id": "06M-Assessment-018B",
+  "speaker": "06M",
+  "role": "nonword",
+  "snr_db": 27.200000762939453,
+  "dur": 9.39
+ },
+ {
+  "split": "train",
+  "id": "06M-Assessment-019B",
+  "speaker": "06M",
+  "role": "nonword",
+  "snr_db": 23.799999237060547,
+  "dur": 9.36
+ },
+ {
+  "split": "train",
+  "id": "06M-Assessment-020B",
+  "speaker": "06M",
+  "role": "nonword",
+  "snr_db": 24.899999618530273,
+  "dur": 8.85
+ },
+ {
+  "split": "train",
+  "id": "06M-Assessment-021B",
+  "speaker": "06M",
+  "role": "nonword",
+  "snr_db": 26.700000762939453,
+  "dur": 9.1
+ },
+ {
+  "split": "train",
+  "id": "06M-Assessment-022A",
+  "speaker": "06M",
+  "role": "primary",
+  "snr_db": 27.100000381469727,
+  "dur": 4.19
+ },
+ {
+  "split": "train",
+  "id": "06M-Assessment-023A",
+  "speaker": "06M",
+  "role": "primary",
+  "snr_db": 24.299999237060547,
+  "dur": 4.86
+ },
+ {
+  "split": "train",
+  "id": "06M-Assessment-024A",
+  "speaker": "06M",
+  "role": "primary",
+  "snr_db": 28.600000381469727,
+  "dur": 9.45
+ },
+ {
+  "split": "train",
+  "id": "06M-Assessment-025A",
+  "speaker": "06M",
+  "role": "primary",
+  "snr_db": 26.799999237060547,
+  "dur": 4.39
+ },
+ {
+  "split": "train",
+  "id": "06M-Assessment-026A",
+  "speaker": "06M",
+  "role": "primary",
+  "snr_db": 26.399999618530273,
+  "dur": 3.81
+ },
+ {
+  "split": "train",
+  "id": "06M-Assessment-027A",
+  "speaker": "06M",
+  "role": "primary",
+  "snr_db": 27.600000381469727,
+  "dur": 3.4
+ },
+ {
+  "split": "train",
+  "id": "06M-Assessment-028A",
+  "speaker": "06M",
+  "role": "primary",
+  "snr_db": 25.899999618530273,
+  "dur": 4.67
+ },
+ {
+  "split": "train",
+  "id": "06M-Assessment-029A",
+  "speaker": "06M",
+  "role": "primary",
+  "snr_db": 27.200000762939453,
+  "dur": 2.44
+ },
+ {
+  "split": "train",
+  "id": "06M-Assessment-030C",
+  "speaker": "06M",
+  "role": "primary",
+  "snr_db": 28.5,
+  "dur": 3.26
+ },
+ {
+  "split": "train",
+  "id": "06M-Assessment-031C",
+  "speaker": "06M",
+  "role": "primary",
+  "snr_db": 25.799999237060547,
+  "dur": 3.52
+ },
+ {
+  "split": "train",
+  "id": "06M-Assessment-032C",
+  "speaker": "06M",
+  "role": "primary",
+  "snr_db": 26.5,
+  "dur": 2.71
+ },
+ {
+  "split": "train",
+  "id": "06M-Assessment-033C",
+  "speaker": "06M",
+  "role": "primary",
+  "snr_db": 27.899999618530273,
+  "dur": 3.03
+ },
+ {
+  "split": "train",
+  "id": "06M-Assessment-034C",
+  "speaker": "06M",
+  "role": "primary",
+  "snr_db": 28.899999618530273,
+  "dur": 3.56
+ },
+ {
+  "split": "train",
+  "id": "06M-Assessment-035C",
+  "speaker": "06M",
+  "role": "primary",
+  "snr_db": 31.5,
+  "dur": 3.32
+ },
+ {
+  "split": "train",
+  "id": "06M-Assessment-036C",
+  "speaker": "06M",
+  "role": "primary",
+  "snr_db": 30.799999237060547,
+  "dur": 3.37
+ },
+ {
+  "split": "train",
+  "id": "06M-Assessment-037C",
+  "speaker": "06M",
+  "role": "primary",
+  "snr_db": 27.700000762939453,
+  "dur": 3.61
+ },
+ {
+  "split": "train",
+  "id": "06M-Assessment-038C",
+  "speaker": "06M",
+  "role": "primary",
+  "snr_db": 26.299999237060547,
+  "dur": 3.01
+ },
+ {
+  "split": "train",
+  "id": "06M-Assessment-039C",
+  "speaker": "06M",
+  "role": "primary",
+  "snr_db": 29.700000762939453,
+  "dur": 3.31
+ },
+ {
+  "split": "train",
+  "id": "06M-Assessment-040C",
+  "speaker": "06M",
+  "role": "primary",
+  "snr_db": 30.399999618530273,
+  "dur": 2.95
+ },
+ {
+  "split": "train",
+  "id": "06M-Assessment-041C",
+  "speaker": "06M",
+  "role": "primary",
+  "snr_db": 30.799999237060547,
+  "dur": 2.96
+ },
+ {
+  "split": "train",
+  "id": "06M-Assessment-042C",
+  "speaker": "06M",
+  "role": "primary",
+  "snr_db": 29.700000762939453,
+  "dur": 2.77
+ },
+ {
+  "split": "train",
+  "id": "06M-Assessment-043C",
+  "speaker": "06M",
+  "role": "primary",
+  "snr_db": 28.399999618530273,
+  "dur": 3.3
+ },
+ {
+  "split": "train",
+  "id": "06M-Assessment-044C",
+  "speaker": "06M",
+  "role": "primary",
+  "snr_db": 25.899999618530273,
+  "dur": 4.03
+ },
+ {
+  "split": "train",
+  "id": "06M-Assessment-047B",
+  "speaker": "06M",
+  "role": "nonword",
+  "snr_db": 23.5,
+  "dur": 13.13
+ },
+ {
+  "split": "train",
+  "id": "06M-Assessment-048B",
+  "speaker": "06M",
+  "role": "nonword",
+  "snr_db": 21.799999237060547,
+  "dur": 8.92
+ },
+ {
+  "split": "train",
+  "id": "06M-Assessment-049B",
+  "speaker": "06M",
+  "role": "nonword",
+  "snr_db": 23.600000381469727,
+  "dur": 8.96
+ },
+ {
+  "split": "train",
+  "id": "06M-Assessment-050B",
+  "speaker": "06M",
+  "role": "nonword",
+  "snr_db": 24.299999237060547,
+  "dur": 8.15
+ },
+ {
+  "split": "train",
+  "id": "06M-Assessment-051C",
+  "speaker": "06M",
+  "role": "primary",
+  "snr_db": 23.600000381469727,
+  "dur": 2.64
+ },
+ {
+  "split": "train",
+  "id": "06M-Assessment-052C",
+  "speaker": "06M",
+  "role": "primary",
+  "snr_db": 26.299999237060547,
+  "dur": 3.23
+ },
+ {
+  "split": "train",
+  "id": "06M-Assessment-053C",
+  "speaker": "06M",
+  "role": "primary",
+  "snr_db": 23.799999237060547,
+  "dur": 3.27
+ },
+ {
+  "split": "train",
+  "id": "06M-Assessment-054C",
+  "speaker": "06M",
+  "role": "primary",
+  "snr_db": 26.5,
+  "dur": 2.96
+ },
+ {
+  "split": "train",
+  "id": "06M-Assessment-055C",
+  "speaker": "06M",
+  "role": "primary",
+  "snr_db": 26.700000762939453,
+  "dur": 3.11
+ },
+ {
+  "split": "train",
+  "id": "06M-Assessment-056C",
+  "speaker": "06M",
+  "role": "primary",
+  "snr_db": 24.799999237060547,
+  "dur": 4.05
+ },
+ {
+  "split": "train",
+  "id": "07M-Assessment-002A",
+  "speaker": "07M",
+  "role": "primary",
+  "snr_db": 24.600000381469727,
+  "dur": 6.55
+ },
+ {
+  "split": "train",
+  "id": "07M-Assessment-003B",
+  "speaker": "07M",
+  "role": "nonword",
+  "snr_db": 21.0,
+  "dur": 7.64
+ },
+ {
+  "split": "train",
+  "id": "07M-Assessment-004B",
+  "speaker": "07M",
+  "role": "nonword",
+  "snr_db": 23.100000381469727,
+  "dur": 7.71
+ },
+ {
+  "split": "train",
+  "id": "07M-Assessment-005B",
+  "speaker": "07M",
+  "role": "nonword",
+  "snr_db": 24.299999237060547,
+  "dur": 8.17
+ },
+ {
+  "split": "train",
+  "id": "07M-Assessment-006B",
+  "speaker": "07M",
+  "role": "nonword",
+  "snr_db": 24.399999618530273,
+  "dur": 8.12
+ },
+ {
+  "split": "train",
+  "id": "07M-Assessment-007B",
+  "speaker": "07M",
+  "role": "nonword",
+  "snr_db": 23.700000762939453,
+  "dur": 8.22
+ },
+ {
+  "split": "train",
+  "id": "07M-Assessment-008B",
+  "speaker": "07M",
+  "role": "nonword",
+  "snr_db": 28.0,
+  "dur": 8.44
+ },
+ {
+  "split": "train",
+  "id": "07M-Assessment-009B",
+  "speaker": "07M",
+  "role": "nonword",
+  "snr_db": 26.399999618530273,
+  "dur": 8.61
+ },
+ {
+  "split": "train",
+  "id": "07M-Assessment-010B",
+  "speaker": "07M",
+  "role": "nonword",
+  "snr_db": 25.600000381469727,
+  "dur": 8.56
+ },
+ {
+  "split": "train",
+  "id": "07M-Assessment-011B",
+  "speaker": "07M",
+  "role": "nonword",
+  "snr_db": 29.0,
+  "dur": 8.16
+ },
+ {
+  "split": "train",
+  "id": "07M-Assessment-012B",
+  "speaker": "07M",
+  "role": "nonword",
+  "snr_db": 28.899999618530273,
+  "dur": 7.96
+ },
+ {
+  "split": "train",
+  "id": "07M-Assessment-013A",
+  "speaker": "07M",
+  "role": "primary",
+  "snr_db": 19.799999237060547,
+  "dur": 7.35
+ },
+ {
+  "split": "train",
+  "id": "07M-Assessment-014B",
+  "speaker": "07M",
+  "role": "nonword",
+  "snr_db": 29.700000762939453,
+  "dur": 7.53
+ },
+ {
+  "split": "train",
+  "id": "07M-Assessment-015B",
+  "speaker": "07M",
+  "role": "nonword",
+  "snr_db": 25.899999618530273,
+  "dur": 7.57
+ },
+ {
+  "split": "train",
+  "id": "07M-Assessment-016B",
+  "speaker": "07M",
+  "role": "nonword",
+  "snr_db": 30.0,
+  "dur": 7.83
+ },
+ {
+  "split": "train",
+  "id": "07M-Assessment-017B",
+  "speaker": "07M",
+  "role": "nonword",
+  "snr_db": 28.5,
+  "dur": 7.72
+ },
+ {
+  "split": "train",
+  "id": "07M-Assessment-018B",
+  "speaker": "07M",
+  "role": "nonword",
+  "snr_db": 26.0,
+  "dur": 8.5
+ },
+ {
+  "split": "train",
+  "id": "07M-Assessment-019B",
+  "speaker": "07M",
+  "role": "nonword",
+  "snr_db": 26.299999237060547,
+  "dur": 8.39
+ },
+ {
+  "split": "train",
+  "id": "07M-Assessment-020B",
+  "speaker": "07M",
+  "role": "nonword",
+  "snr_db": 27.200000762939453,
+  "dur": 8.85
+ },
+ {
+  "split": "train",
+  "id": "07M-Assessment-021B",
+  "speaker": "07M",
+  "role": "nonword",
+  "snr_db": 25.899999618530273,
+  "dur": 8.46
+ },
+ {
+  "split": "train",
+  "id": "07M-Assessment-022A",
+  "speaker": "07M",
+  "role": "primary",
+  "snr_db": 31.600000381469727,
+  "dur": 3.9
+ },
+ {
+  "split": "train",
+  "id": "07M-Assessment-023A",
+  "speaker": "07M",
+  "role": "primary",
+  "snr_db": 32.20000076293945,
+  "dur": 4.44
+ },
+ {
+  "split": "train",
+  "id": "07M-Assessment-024A",
+  "speaker": "07M",
+  "role": "primary",
+  "snr_db": 26.600000381469727,
+  "dur": 6.97
+ },
+ {
+  "split": "train",
+  "id": "07M-Assessment-025A",
+  "speaker": "07M",
+  "role": "primary",
+  "snr_db": 27.100000381469727,
+  "dur": 9.08
+ },
+ {
+  "split": "train",
+  "id": "07M-Assessment-026A",
+  "speaker": "07M",
+  "role": "primary",
+  "snr_db": 29.799999237060547,
+  "dur": 4.17
+ },
+ {
+  "split": "train",
+  "id": "07M-Assessment-027A",
+  "speaker": "07M",
+  "role": "primary",
+  "snr_db": 30.5,
+  "dur": 3.74
+ },
+ {
+  "split": "train",
+  "id": "07M-Assessment-028A",
+  "speaker": "07M",
+  "role": "primary",
+  "snr_db": 27.200000762939453,
+  "dur": 5.63
+ },
+ {
+  "split": "train",
+  "id": "07M-Assessment-029A",
+  "speaker": "07M",
+  "role": "primary",
+  "snr_db": 30.299999237060547,
+  "dur": 4.57
+ },
+ {
+  "split": "train",
+  "id": "07M-Assessment-030A",
+  "speaker": "07M",
+  "role": "primary",
+  "snr_db": 32.900001525878906,
+  "dur": 2.6
+ },
+ {
+  "split": "train",
+  "id": "07M-Assessment-031C",
+  "speaker": "07M",
+  "role": "primary",
+  "snr_db": 29.600000381469727,
+  "dur": 4.02
+ },
+ {
+  "split": "train",
+  "id": "07M-Assessment-032C",
+  "speaker": "07M",
+  "role": "primary",
+  "snr_db": 28.600000381469727,
+  "dur": 3.0
+ },
+ {
+  "split": "train",
+  "id": "07M-Assessment-033C",
+  "speaker": "07M",
+  "role": "primary",
+  "snr_db": 29.299999237060547,
+  "dur": 2.71
+ },
+ {
+  "split": "train",
+  "id": "07M-Assessment-034C",
+  "speaker": "07M",
+  "role": "primary",
+  "snr_db": 28.399999618530273,
+  "dur": 3.25
+ },
+ {
+  "split": "train",
+  "id": "07M-Assessment-035C",
+  "speaker": "07M",
+  "role": "primary",
+  "snr_db": 28.100000381469727,
+  "dur": 3.6
+ },
+ {
+  "split": "train",
+  "id": "07M-Assessment-036C",
+  "speaker": "07M",
+  "role": "primary",
+  "snr_db": 26.600000381469727,
+  "dur": 3.17
+ },
+ {
+  "split": "train",
+  "id": "07M-Assessment-037C",
+  "speaker": "07M",
+  "role": "primary",
+  "snr_db": 26.700000762939453,
+  "dur": 3.38
+ },
+ {
+  "split": "train",
+  "id": "07M-Assessment-038C",
+  "speaker": "07M",
+  "role": "primary",
+  "snr_db": 21.5,
+  "dur": 3.73
+ },
+ {
+  "split": "train",
+  "id": "07M-Assessment-039C",
+  "speaker": "07M",
+  "role": "primary",
+  "snr_db": 28.5,
+  "dur": 3.52
+ },
+ {
+  "split": "train",
+  "id": "07M-Assessment-040C",
+  "speaker": "07M",
+  "role": "primary",
+  "snr_db": 25.799999237060547,
+  "dur": 2.65
+ },
+ {
+  "split": "train",
+  "id": "07M-Assessment-041C",
+  "speaker": "07M",
+  "role": "primary",
+  "snr_db": 26.5,
+  "dur": 3.03
+ },
+ {
+  "split": "train",
+  "id": "07M-Assessment-042C",
+  "speaker": "07M",
+  "role": "primary",
+  "snr_db": 26.600000381469727,
+  "dur": 2.81
+ },
+ {
+  "split": "train",
+  "id": "07M-Assessment-043C",
+  "speaker": "07M",
+  "role": "primary",
+  "snr_db": 24.899999618530273,
+  "dur": 5.26
+ },
+ {
+  "split": "train",
+  "id": "07M-Assessment-044C",
+  "speaker": "07M",
+  "role": "primary",
+  "snr_db": 25.399999618530273,
+  "dur": 4.17
+ },
+ {
+  "split": "train",
+  "id": "07M-Assessment-047B",
+  "speaker": "07M",
+  "role": "nonword",
+  "snr_db": 28.600000381469727,
+  "dur": 7.71
+ },
+ {
+  "split": "train",
+  "id": "07M-Assessment-048B",
+  "speaker": "07M",
+  "role": "nonword",
+  "snr_db": 27.0,
+  "dur": 8.41
+ },
+ {
+  "split": "train",
+  "id": "07M-Assessment-049B",
+  "speaker": "07M",
+  "role": "nonword",
+  "snr_db": 27.399999618530273,
+  "dur": 7.95
+ },
+ {
+  "split": "train",
+  "id": "07M-Assessment-050C",
+  "speaker": "07M",
+  "role": "primary",
+  "snr_db": 27.799999237060547,
+  "dur": 3.87
+ },
+ {
+  "split": "train",
+  "id": "07M-Assessment-051C",
+  "speaker": "07M",
+  "role": "primary",
+  "snr_db": 29.0,
+  "dur": 3.49
+ },
+ {
+  "split": "train",
+  "id": "07M-Assessment-052C",
+  "speaker": "07M",
+  "role": "primary",
+  "snr_db": 28.299999237060547,
+  "dur": 3.09
+ },
+ {
+  "split": "train",
+  "id": "07M-Assessment-053C",
+  "speaker": "07M",
+  "role": "primary",
+  "snr_db": 26.200000762939453,
+  "dur": 3.0
+ },
+ {
+  "split": "train",
+  "id": "07M-Assessment-054C",
+  "speaker": "07M",
+  "role": "primary",
+  "snr_db": 25.799999237060547,
+  "dur": 3.46
+ },
+ {
+  "split": "train",
+  "id": "07M-Assessment-055C",
+  "speaker": "07M",
+  "role": "primary",
+  "snr_db": 28.299999237060547,
+  "dur": 4.16
+ },
+ {
+  "split": "train",
+  "id": "15F-Assessment-002A",
+  "speaker": "15F",
+  "role": "primary",
+  "snr_db": 26.100000381469727,
+  "dur": 19.05
+ },
+ {
+  "split": "train",
+  "id": "15F-Assessment-003B",
+  "speaker": "15F",
+  "role": "nonword",
+  "snr_db": 25.200000762939453,
+  "dur": 23.39
+ },
+ {
+  "split": "train",
+  "id": "15F-Assessment-004B",
+  "speaker": "15F",
+  "role": "nonword",
+  "snr_db": 23.799999237060547,
+  "dur": 15.17
+ },
+ {
+  "split": "train",
+  "id": "15F-Assessment-005B",
+  "speaker": "15F",
+  "role": "nonword",
+  "snr_db": 26.700000762939453,
+  "dur": 14.47
+ },
+ {
+  "split": "train",
+  "id": "15F-Assessment-006B",
+  "speaker": "15F",
+  "role": "nonword",
+  "snr_db": 26.700000762939453,
+  "dur": 14.76
+ },
+ {
+  "split": "train",
+  "id": "15F-Assessment-007B",
+  "speaker": "15F",
+  "role": "nonword",
+  "snr_db": 26.700000762939453,
+  "dur": 19.37
+ },
+ {
+  "split": "train",
+  "id": "15F-Assessment-008B",
+  "speaker": "15F",
+  "role": "nonword",
+  "snr_db": 26.5,
+  "dur": 21.39
+ },
+ {
+  "split": "train",
+  "id": "15F-Assessment-009B",
+  "speaker": "15F",
+  "role": "nonword",
+  "snr_db": 27.700000762939453,
+  "dur": 16.72
+ },
+ {
+  "split": "train",
+  "id": "15F-Assessment-010B",
+  "speaker": "15F",
+  "role": "nonword",
+  "snr_db": 31.200000762939453,
+  "dur": 13.31
+ },
+ {
+  "split": "train",
+  "id": "15F-Assessment-011B",
+  "speaker": "15F",
+  "role": "nonword",
+  "snr_db": 27.700000762939453,
+  "dur": 15.07
+ },
+ {
+  "split": "train",
+  "id": "15F-Assessment-012B",
+  "speaker": "15F",
+  "role": "nonword",
+  "snr_db": 27.399999618530273,
+  "dur": 15.08
+ },
+ {
+  "split": "train",
+  "id": "15F-Assessment-013B",
+  "speaker": "15F",
+  "role": "nonword",
+  "snr_db": 27.600000381469727,
+  "dur": 15.23
+ },
+ {
+  "split": "train",
+  "id": "15F-Assessment-014A",
+  "speaker": "15F",
+  "role": "primary",
+  "snr_db": 23.299999237060547,
+  "dur": 13.34
+ },
+ {
+  "split": "train",
+  "id": "15F-Assessment-015B",
+  "speaker": "15F",
+  "role": "nonword",
+  "snr_db": 25.399999618530273,
+  "dur": 15.6
+ },
+ {
+  "split": "train",
+  "id": "15F-Assessment-016B",
+  "speaker": "15F",
+  "role": "nonword",
+  "snr_db": 37.099998474121094,
+  "dur": 20.34
+ },
+ {
+  "split": "train",
+  "id": "15F-Assessment-017B",
+  "speaker": "15F",
+  "role": "nonword",
+  "snr_db": 26.700000762939453,
+  "dur": 15.33
+ },
+ {
+  "split": "train",
+  "id": "15F-Assessment-018B",
+  "speaker": "15F",
+  "role": "nonword",
+  "snr_db": 11.899999618530273,
+  "dur": 3.46
+ },
+ {
+  "split": "train",
+  "id": "15F-Assessment-019B",
+  "speaker": "15F",
+  "role": "nonword",
+  "snr_db": 29.100000381469727,
+  "dur": 16.7
+ },
+ {
+  "split": "train",
+  "id": "15F-Assessment-020B",
+  "speaker": "15F",
+  "role": "nonword",
+  "snr_db": 26.0,
+  "dur": 15.84
+ },
+ {
+  "split": "train",
+  "id": "15F-Assessment-021B",
+  "speaker": "15F",
+  "role": "nonword",
+  "snr_db": 31.600000381469727,
+  "dur": 15.0
+ },
+ {
+  "split": "train",
+  "id": "15F-Assessment-022B",
+  "speaker": "15F",
+  "role": "nonword",
+  "snr_db": 23.899999618530273,
+  "dur": 15.89
+ },
+ {
+  "split": "train",
+  "id": "15F-Assessment-023B",
+  "speaker": "15F",
+  "role": "nonword",
+  "snr_db": 29.899999618530273,
+  "dur": 16.02
+ },
+ {
+  "split": "train",
+  "id": "15F-Assessment-024A",
+  "speaker": "15F",
+  "role": "primary",
+  "snr_db": 25.899999618530273,
+  "dur": 14.8
+ },
+ {
+  "split": "train",
+  "id": "15F-Assessment-025A",
+  "speaker": "15F",
+  "role": "primary",
+  "snr_db": 24.899999618530273,
+  "dur": 16.94
+ },
+ {
+  "split": "train",
+  "id": "15F-Assessment-026A",
+  "speaker": "15F",
+  "role": "primary",
+  "snr_db": 20.299999237060547,
+  "dur": 16.88
+ },
+ {
+  "split": "train",
+  "id": "15F-Assessment-027A",
+  "speaker": "15F",
+  "role": "primary",
+  "snr_db": 22.399999618530273,
+  "dur": 34.75
+ },
+ {
+  "split": "train",
+  "id": "15F-Assessment-028A",
+  "speaker": "15F",
+  "role": "primary",
+  "snr_db": 22.399999618530273,
+  "dur": 16.64
+ },
+ {
+  "split": "train",
+  "id": "15F-Assessment-029A",
+  "speaker": "15F",
+  "role": "primary",
+  "snr_db": 22.299999237060547,
+  "dur": 16.32
+ },
+ {
+  "split": "train",
+  "id": "15F-Assessment-030A",
+  "speaker": "15F",
+  "role": "primary",
+  "snr_db": 22.100000381469727,
+  "dur": 18.63
+ },
+ {
+  "split": "train",
+  "id": "15F-Assessment-031A",
+  "speaker": "15F",
+  "role": "primary",
+  "snr_db": 22.899999618530273,
+  "dur": 11.76
+ },
+ {
+  "split": "train",
+  "id": "15F-Assessment-032C",
+  "speaker": "15F",
+  "role": "primary",
+  "snr_db": 27.5,
+  "dur": 10.89
+ },
+ {
+  "split": "train",
+  "id": "15F-Assessment-033C",
+  "speaker": "15F",
+  "role": "primary",
+  "snr_db": 26.700000762939453,
+  "dur": 8.13
+ },
+ {
+  "split": "train",
+  "id": "15F-Assessment-034C",
+  "speaker": "15F",
+  "role": "primary",
+  "snr_db": 26.299999237060547,
+  "dur": 6.99
+ },
+ {
+  "split": "train",
+  "id": "15F-Assessment-035C",
+  "speaker": "15F",
+  "role": "primary",
+  "snr_db": 24.700000762939453,
+  "dur": 7.59
+ },
+ {
+  "split": "train",
+  "id": "15F-Assessment-036C",
+  "speaker": "15F",
+  "role": "primary",
+  "snr_db": 26.299999237060547,
+  "dur": 11.48
+ },
+ {
+  "split": "train",
+  "id": "15F-Assessment-037C",
+  "speaker": "15F",
+  "role": "primary",
+  "snr_db": 28.399999618530273,
+  "dur": 9.13
+ },
+ {
+  "split": "train",
+  "id": "15F-Assessment-038C",
+  "speaker": "15F",
+  "role": "primary",
+  "snr_db": 28.600000381469727,
+  "dur": 10.65
+ },
+ {
+  "split": "train",
+  "id": "15F-Assessment-039C",
+  "speaker": "15F",
+  "role": "primary",
+  "snr_db": 29.700000762939453,
+  "dur": 7.76
+ },
+ {
+  "split": "train",
+  "id": "15F-Assessment-040C",
+  "speaker": "15F",
+  "role": "primary",
+  "snr_db": 28.600000381469727,
+  "dur": 7.5
+ },
+ {
+  "split": "train",
+  "id": "15F-Assessment-041C",
+  "speaker": "15F",
+  "role": "primary",
+  "snr_db": 27.700000762939453,
+  "dur": 7.88
+ },
+ {
+  "split": "train",
+  "id": "15F-Assessment-042C",
+  "speaker": "15F",
+  "role": "primary",
+  "snr_db": 31.700000762939453,
+  "dur": 7.16
+ },
+ {
+  "split": "train",
+  "id": "15F-Assessment-043C",
+  "speaker": "15F",
+  "role": "primary",
+  "snr_db": 31.100000381469727,
+  "dur": 10.1
+ },
+ {
+  "split": "train",
+  "id": "15F-Assessment-044C",
+  "speaker": "15F",
+  "role": "primary",
+  "snr_db": 28.5,
+  "dur": 28.49
+ },
+ {
+  "split": "train",
+  "id": "15F-Assessment-045C",
+  "speaker": "15F",
+  "role": "primary",
+  "snr_db": 27.799999237060547,
+  "dur": 29.56
+ },
+ {
+  "split": "train",
+  "id": "15F-Assessment-048B",
+  "speaker": "15F",
+  "role": "nonword",
+  "snr_db": 27.899999618530273,
+  "dur": 15.12
+ },
+ {
+  "split": "train",
+  "id": "15F-Assessment-049B",
+  "speaker": "15F",
+  "role": "nonword",
+  "snr_db": 28.399999618530273,
+  "dur": 15.12
+ },
+ {
+  "split": "train",
+  "id": "15F-Assessment-050B",
+  "speaker": "15F",
+  "role": "nonword",
+  "snr_db": 30.100000381469727,
+  "dur": 13.91
+ },
+ {
+  "split": "train",
+  "id": "15F-Assessment-051C",
+  "speaker": "15F",
+  "role": "primary",
+  "snr_db": 26.600000381469727,
+  "dur": 9.17
+ },
+ {
+  "split": "train",
+  "id": "15F-Assessment-052C",
+  "speaker": "15F",
+  "role": "primary",
+  "snr_db": 25.700000762939453,
+  "dur": 9.29
+ },
+ {
+  "split": "train",
+  "id": "15F-Assessment-053C",
+  "speaker": "15F",
+  "role": "primary",
+  "snr_db": 25.899999618530273,
+  "dur": 7.93
+ },
+ {
+  "split": "train",
+  "id": "15F-Assessment-054C",
+  "speaker": "15F",
+  "role": "primary",
+  "snr_db": 25.100000381469727,
+  "dur": 12.61
+ },
+ {
+  "split": "train",
+  "id": "15F-Assessment-055C",
+  "speaker": "15F",
+  "role": "primary",
+  "snr_db": 27.799999237060547,
+  "dur": 24.78
+ },
+ {
+  "split": "train",
+  "id": "15F-Assessment-056C",
+  "speaker": "15F",
+  "role": "primary",
+  "snr_db": 30.200000762939453,
+  "dur": 11.06
+ },
+ {
+  "split": "train",
+  "id": "17F-Assessment-001A",
+  "speaker": "17F",
+  "role": "primary",
+  "snr_db": 19.700000762939453,
+  "dur": 9.87
+ },
+ {
+  "split": "train",
+  "id": "17F-Assessment-002B",
+  "speaker": "17F",
+  "role": "nonword",
+  "snr_db": 19.299999237060547,
+  "dur": 14.09
+ },
+ {
+  "split": "train",
+  "id": "17F-Assessment-003B",
+  "speaker": "17F",
+  "role": "nonword",
+  "snr_db": 23.0,
+  "dur": 14.59
+ },
+ {
+  "split": "train",
+  "id": "17F-Assessment-004B",
+  "speaker": "17F",
+  "role": "nonword",
+  "snr_db": 23.299999237060547,
+  "dur": 14.36
+ },
+ {
+  "split": "train",
+  "id": "17F-Assessment-005B",
+  "speaker": "17F",
+  "role": "nonword",
+  "snr_db": 23.399999618530273,
+  "dur": 14.99
+ },
+ {
+  "split": "train",
+  "id": "17F-Assessment-006B",
+  "speaker": "17F",
+  "role": "nonword",
+  "snr_db": 23.0,
+  "dur": 14.59
+ },
+ {
+  "split": "train",
+  "id": "17F-Assessment-007B",
+  "speaker": "17F",
+  "role": "nonword",
+  "snr_db": 23.299999237060547,
+  "dur": 14.36
+ },
+ {
+  "split": "train",
+  "id": "17F-Assessment-008B",
+  "speaker": "17F",
+  "role": "nonword",
+  "snr_db": 23.399999618530273,
+  "dur": 14.99
+ },
+ {
+  "split": "train",
+  "id": "17F-Assessment-009B",
+  "speaker": "17F",
+  "role": "nonword",
+  "snr_db": 20.899999618530273,
+  "dur": 14.16
+ },
+ {
+  "split": "train",
+  "id": "17F-Assessment-010B",
+  "speaker": "17F",
+  "role": "nonword",
+  "snr_db": 21.200000762939453,
+  "dur": 13.91
+ },
+ {
+  "split": "train",
+  "id": "17F-Assessment-011B",
+  "speaker": "17F",
+  "role": "nonword",
+  "snr_db": 23.100000381469727,
+  "dur": 13.44
+ },
+ {
+  "split": "train",
+  "id": "17F-Assessment-012A",
+  "speaker": "17F",
+  "role": "primary",
+  "snr_db": 24.700000762939453,
+  "dur": 10.37
+ },
+ {
+  "split": "train",
+  "id": "17F-Assessment-013B",
+  "speaker": "17F",
+  "role": "nonword",
+  "snr_db": 19.899999618530273,
+  "dur": 14.9
+ },
+ {
+  "split": "train",
+  "id": "17F-Assessment-014B",
+  "speaker": "17F",
+  "role": "nonword",
+  "snr_db": 20.799999237060547,
+  "dur": 17.09
+ },
+ {
+  "split": "train",
+  "id": "17F-Assessment-015B",
+  "speaker": "17F",
+  "role": "nonword",
+  "snr_db": 19.0,
+  "dur": 14.63
+ },
+ {
+  "split": "train",
+  "id": "17F-Assessment-016B",
+  "speaker": "17F",
+  "role": "nonword",
+  "snr_db": 23.399999618530273,
+  "dur": 13.07
+ },
+ {
+  "split": "train",
+  "id": "17F-Assessment-017B",
+  "speaker": "17F",
+  "role": "nonword",
+  "snr_db": 21.600000381469727,
+  "dur": 15.71
+ },
+ {
+  "split": "train",
+  "id": "17F-Assessment-018B",
+  "speaker": "17F",
+  "role": "nonword",
+  "snr_db": 19.0,
+  "dur": 14.63
+ },
+ {
+  "split": "train",
+  "id": "17F-Assessment-019B",
+  "speaker": "17F",
+  "role": "nonword",
+  "snr_db": 20.799999237060547,
+  "dur": 13.05
+ },
+ {
+  "split": "train",
+  "id": "17F-Assessment-020B",
+  "speaker": "17F",
+  "role": "nonword",
+  "snr_db": 17.200000762939453,
+  "dur": 15.16
+ },
+ {
+  "split": "train",
+  "id": "17F-Assessment-021B",
+  "speaker": "17F",
+  "role": "nonword",
+  "snr_db": 19.600000381469727,
+  "dur": 18.07
+ },
+ {
+  "split": "train",
+  "id": "17F-Assessment-022B",
+  "speaker": "17F",
+  "role": "nonword",
+  "snr_db": 22.899999618530273,
+  "dur": 14.71
+ },
+ {
+  "split": "train",
+  "id": "17F-Assessment-023B",
+  "speaker": "17F",
+  "role": "nonword",
+  "snr_db": 20.200000762939453,
+  "dur": 16.57
+ },
+ {
+  "split": "train",
+  "id": "17F-Assessment-024A",
+  "speaker": "17F",
+  "role": "primary",
+  "snr_db": 18.100000381469727,
+  "dur": 9.72
+ },
+ {
+  "split": "train",
+  "id": "17F-Assessment-025A",
+  "speaker": "17F",
+  "role": "primary",
+  "snr_db": 18.200000762939453,
+  "dur": 9.43
+ },
+ {
+  "split": "train",
+  "id": "17F-Assessment-026A",
+  "speaker": "17F",
+  "role": "primary",
+  "snr_db": 20.0,
+  "dur": 10.01
+ },
+ {
+  "split": "train",
+  "id": "17F-Assessment-027A",
+  "speaker": "17F",
+  "role": "primary",
+  "snr_db": 18.100000381469727,
+  "dur": 9.72
+ },
+ {
+  "split": "train",
+  "id": "17F-Assessment-028A",
+  "speaker": "17F",
+  "role": "primary",
+  "snr_db": 18.200000762939453,
+  "dur": 9.43
+ },
+ {
+  "split": "train",
+  "id": "17F-Assessment-029A",
+  "speaker": "17F",
+  "role": "primary",
+  "snr_db": 20.0,
+  "dur": 10.01
+ },
+ {
+  "split": "train",
+  "id": "17F-Assessment-030A",
+  "speaker": "17F",
+  "role": "primary",
+  "snr_db": 16.700000762939453,
+  "dur": 9.21
+ },
+ {
+  "split": "train",
+  "id": "17F-Assessment-031A",
+  "speaker": "17F",
+  "role": "primary",
+  "snr_db": 18.299999237060547,
+  "dur": 9.36
+ },
+ {
+  "split": "train",
+  "id": "17F-Assessment-032C",
+  "speaker": "17F",
+  "role": "primary",
+  "snr_db": 20.399999618530273,
+  "dur": 15.21
+ },
+ {
+  "split": "train",
+  "id": "17F-Assessment-033C",
+  "speaker": "17F",
+  "role": "primary",
+  "snr_db": 20.100000381469727,
+  "dur": 7.41
+ },
+ {
+  "split": "train",
+  "id": "17F-Assessment-034C",
+  "speaker": "17F",
+  "role": "primary",
+  "snr_db": 22.200000762939453,
+  "dur": 8.08
+ },
+ {
+  "split": "train",
+  "id": "17F-Assessment-035C",
+  "speaker": "17F",
+  "role": "primary",
+  "snr_db": 20.399999618530273,
+  "dur": 15.21
+ },
+ {
+  "split": "train",
+  "id": "17F-Assessment-036C",
+  "speaker": "17F",
+  "role": "primary",
+  "snr_db": 20.100000381469727,
+  "dur": 7.41
+ },
+ {
+  "split": "train",
+  "id": "17F-Assessment-037C",
+  "speaker": "17F",
+  "role": "primary",
+  "snr_db": 22.200000762939453,
+  "dur": 8.08
+ },
+ {
+  "split": "train",
+  "id": "17F-Assessment-038C",
+  "speaker": "17F",
+  "role": "primary",
+  "snr_db": 20.799999237060547,
+  "dur": 6.85
+ },
+ {
+  "split": "train",
+  "id": "17F-Assessment-039C",
+  "speaker": "17F",
+  "role": "primary",
+  "snr_db": 22.5,
+  "dur": 8.6
+ },
+ {
+  "split": "train",
+  "id": "17F-Assessment-040C",
+  "speaker": "17F",
+  "role": "primary",
+  "snr_db": 22.899999618530273,
+  "dur": 5.62
+ },
+ {
+  "split": "train",
+  "id": "17F-Assessment-041C",
+  "speaker": "17F",
+  "role": "primary",
+  "snr_db": 24.600000381469727,
+  "dur": 6.54
+ },
+ {
+  "split": "train",
+  "id": "17F-Assessment-042C",
+  "speaker": "17F",
+  "role": "primary",
+  "snr_db": 21.899999618530273,
+  "dur": 5.63
+ },
+ {
+  "split": "train",
+  "id": "17F-Assessment-043C",
+  "speaker": "17F",
+  "role": "primary",
+  "snr_db": 26.600000381469727,
+  "dur": 8.3
+ },
+ {
+  "split": "train",
+  "id": "17F-Assessment-044C",
+  "speaker": "17F",
+  "role": "primary",
+  "snr_db": 23.799999237060547,
+  "dur": 7.76
+ },
+ {
+  "split": "train",
+  "id": "17F-Assessment-045C",
+  "speaker": "17F",
+  "role": "primary",
+  "snr_db": 21.700000762939453,
+  "dur": 6.7
+ },
+ {
+  "split": "train",
+  "id": "17F-Assessment-048B",
+  "speaker": "17F",
+  "role": "nonword",
+  "snr_db": 20.0,
+  "dur": 13.5
+ },
+ {
+  "split": "train",
+  "id": "17F-Assessment-049B",
+  "speaker": "17F",
+  "role": "nonword",
+  "snr_db": 19.600000381469727,
+  "dur": 13.64
+ },
+ {
+  "split": "train",
+  "id": "17F-Assessment-050B",
+  "speaker": "17F",
+  "role": "nonword",
+  "snr_db": 20.399999618530273,
+  "dur": 17.16
+ },
+ {
+  "split": "train",
+  "id": "17F-Assessment-051C",
+  "speaker": "17F",
+  "role": "primary",
+  "snr_db": 23.0,
+  "dur": 5.2
+ },
+ {
+  "split": "train",
+  "id": "17F-Assessment-052C",
+  "speaker": "17F",
+  "role": "primary",
+  "snr_db": 21.799999237060547,
+  "dur": 8.24
+ },
+ {
+  "split": "train",
+  "id": "17F-Assessment-053C",
+  "speaker": "17F",
+  "role": "primary",
+  "snr_db": 24.399999618530273,
+  "dur": 5.57
+ },
+ {
+  "split": "train",
+  "id": "17F-Assessment-054C",
+  "speaker": "17F",
+  "role": "primary",
+  "snr_db": 23.0,
+  "dur": 5.2
+ },
+ {
+  "split": "train",
+  "id": "17F-Assessment-055C",
+  "speaker": "17F",
+  "role": "primary",
+  "snr_db": 21.799999237060547,
+  "dur": 8.24
+ },
+ {
+  "split": "train",
+  "id": "17F-Assessment-056C",
+  "speaker": "17F",
+  "role": "primary",
+  "snr_db": 24.399999618530273,
+  "dur": 5.57
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-002A",
+  "speaker": "18F",
+  "role": "primary",
+  "snr_db": 27.0,
+  "dur": 9.51
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-003B",
+  "speaker": "18F",
+  "role": "nonword",
+  "snr_db": 25.799999237060547,
+  "dur": 14.4
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-004B",
+  "speaker": "18F",
+  "role": "nonword",
+  "snr_db": 24.799999237060547,
+  "dur": 11.49
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-005B",
+  "speaker": "18F",
+  "role": "nonword",
+  "snr_db": 28.200000762939453,
+  "dur": 9.78
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-006B",
+  "speaker": "18F",
+  "role": "nonword",
+  "snr_db": 24.600000381469727,
+  "dur": 9.93
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-007B",
+  "speaker": "18F",
+  "role": "nonword",
+  "snr_db": 24.299999237060547,
+  "dur": 12.86
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-008B",
+  "speaker": "18F",
+  "role": "nonword",
+  "snr_db": 23.600000381469727,
+  "dur": 11.59
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-009B",
+  "speaker": "18F",
+  "role": "nonword",
+  "snr_db": 24.899999618530273,
+  "dur": 18.68
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-010B",
+  "speaker": "18F",
+  "role": "nonword",
+  "snr_db": 26.200000762939453,
+  "dur": 11.31
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-011B",
+  "speaker": "18F",
+  "role": "nonword",
+  "snr_db": 26.799999237060547,
+  "dur": 18.0
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-012B",
+  "speaker": "18F",
+  "role": "nonword",
+  "snr_db": 24.5,
+  "dur": 14.49
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-013A",
+  "speaker": "18F",
+  "role": "primary",
+  "snr_db": 29.100000381469727,
+  "dur": 16.94
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-014B",
+  "speaker": "18F",
+  "role": "nonword",
+  "snr_db": 26.600000381469727,
+  "dur": 12.9
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-015B",
+  "speaker": "18F",
+  "role": "nonword",
+  "snr_db": 27.700000762939453,
+  "dur": 11.38
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-016B",
+  "speaker": "18F",
+  "role": "nonword",
+  "snr_db": 25.200000762939453,
+  "dur": 10.14
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-017B",
+  "speaker": "18F",
+  "role": "nonword",
+  "snr_db": 27.799999237060547,
+  "dur": 12.04
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-018B",
+  "speaker": "18F",
+  "role": "nonword",
+  "snr_db": 28.299999237060547,
+  "dur": 13.47
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-019B",
+  "speaker": "18F",
+  "role": "nonword",
+  "snr_db": 30.0,
+  "dur": 13.15
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-020B",
+  "speaker": "18F",
+  "role": "nonword",
+  "snr_db": 29.600000381469727,
+  "dur": 17.52
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-021B",
+  "speaker": "18F",
+  "role": "nonword",
+  "snr_db": 31.799999237060547,
+  "dur": 11.61
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-022A",
+  "speaker": "18F",
+  "role": "primary",
+  "snr_db": 23.799999237060547,
+  "dur": 8.05
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-023A",
+  "speaker": "18F",
+  "role": "primary",
+  "snr_db": 27.100000381469727,
+  "dur": 9.46
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-024A",
+  "speaker": "18F",
+  "role": "primary",
+  "snr_db": 23.700000762939453,
+  "dur": 34.68
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-025A",
+  "speaker": "18F",
+  "role": "primary",
+  "snr_db": 25.600000381469727,
+  "dur": 8.23
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-026A",
+  "speaker": "18F",
+  "role": "primary",
+  "snr_db": 21.399999618530273,
+  "dur": 7.21
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-027A",
+  "speaker": "18F",
+  "role": "primary",
+  "snr_db": 29.200000762939453,
+  "dur": 8.59
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-028A",
+  "speaker": "18F",
+  "role": "primary",
+  "snr_db": 17.899999618530273,
+  "dur": 2.59
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-029A",
+  "speaker": "18F",
+  "role": "primary",
+  "snr_db": 24.0,
+  "dur": 8.66
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-030A",
+  "speaker": "18F",
+  "role": "primary",
+  "snr_db": 24.600000381469727,
+  "dur": 10.34
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-031A",
+  "speaker": "18F",
+  "role": "primary",
+  "snr_db": 24.899999618530273,
+  "dur": 5.91
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-032C",
+  "speaker": "18F",
+  "role": "primary",
+  "snr_db": 31.200000762939453,
+  "dur": 28.46
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-033C",
+  "speaker": "18F",
+  "role": "primary",
+  "snr_db": 35.20000076293945,
+  "dur": 8.96
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-034C",
+  "speaker": "18F",
+  "role": "primary",
+  "snr_db": 27.0,
+  "dur": 7.41
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-035C",
+  "speaker": "18F",
+  "role": "primary",
+  "snr_db": 24.899999618530273,
+  "dur": 4.47
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-036C",
+  "speaker": "18F",
+  "role": "primary",
+  "snr_db": 25.200000762939453,
+  "dur": 5.39
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-037C",
+  "speaker": "18F",
+  "role": "primary",
+  "snr_db": 29.100000381469727,
+  "dur": 19.28
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-038C",
+  "speaker": "18F",
+  "role": "primary",
+  "snr_db": 29.100000381469727,
+  "dur": 15.72
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-039C",
+  "speaker": "18F",
+  "role": "primary",
+  "snr_db": 27.399999618530273,
+  "dur": 6.2
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-040C",
+  "speaker": "18F",
+  "role": "primary",
+  "snr_db": 27.700000762939453,
+  "dur": 7.72
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-041C",
+  "speaker": "18F",
+  "role": "primary",
+  "snr_db": 29.299999237060547,
+  "dur": 9.09
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-042C",
+  "speaker": "18F",
+  "role": "primary",
+  "snr_db": 22.799999237060547,
+  "dur": 4.71
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-043C",
+  "speaker": "18F",
+  "role": "primary",
+  "snr_db": 25.5,
+  "dur": 6.27
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-044C",
+  "speaker": "18F",
+  "role": "primary",
+  "snr_db": 27.799999237060547,
+  "dur": 5.11
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-045C",
+  "speaker": "18F",
+  "role": "primary",
+  "snr_db": 26.100000381469727,
+  "dur": 5.97
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-046C",
+  "speaker": "18F",
+  "role": "primary",
+  "snr_db": 25.700000762939453,
+  "dur": 5.47
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-047C",
+  "speaker": "18F",
+  "role": "primary",
+  "snr_db": 19.299999237060547,
+  "dur": 30.14
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-048C",
+  "speaker": "18F",
+  "role": "primary",
+  "snr_db": 23.399999618530273,
+  "dur": 12.6
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-049C",
+  "speaker": "18F",
+  "role": "primary",
+  "snr_db": 26.299999237060547,
+  "dur": 8.16
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-052B",
+  "speaker": "18F",
+  "role": "nonword",
+  "snr_db": 27.299999237060547,
+  "dur": 13.77
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-053B",
+  "speaker": "18F",
+  "role": "nonword",
+  "snr_db": 24.899999618530273,
+  "dur": 12.97
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-054B",
+  "speaker": "18F",
+  "role": "nonword",
+  "snr_db": 24.399999618530273,
+  "dur": 11.2
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-055C",
+  "speaker": "18F",
+  "role": "primary",
+  "snr_db": 23.100000381469727,
+  "dur": 4.18
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-056C",
+  "speaker": "18F",
+  "role": "primary",
+  "snr_db": 23.399999618530273,
+  "dur": 13.97
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-057C",
+  "speaker": "18F",
+  "role": "primary",
+  "snr_db": 24.899999618530273,
+  "dur": 4.04
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-058C",
+  "speaker": "18F",
+  "role": "primary",
+  "snr_db": 22.799999237060547,
+  "dur": 6.71
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-059C",
+  "speaker": "18F",
+  "role": "primary",
+  "snr_db": 23.399999618530273,
+  "dur": 12.68
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-060C",
+  "speaker": "18F",
+  "role": "primary",
+  "snr_db": 28.700000762939453,
+  "dur": 20.15
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-061C",
+  "speaker": "18F",
+  "role": "primary",
+  "snr_db": 24.200000762939453,
+  "dur": 9.23
+ },
+ {
+  "split": "train",
+  "id": "18F-Assessment-062C",
+  "speaker": "18F",
+  "role": "primary",
+  "snr_db": 25.399999618530273,
+  "dur": 9.94
+ },
+ {
+  "split": "train",
+  "id": "19F-Assessment-002A",
+  "speaker": "19F",
+  "role": "primary",
+  "snr_db": 19.399999618530273,
+  "dur": 38.65
+ },
+ {
+  "split": "train",
+  "id": "19F-Assessment-003B",
+  "speaker": "19F",
+  "role": "nonword",
+  "snr_db": 21.200000762939453,
+  "dur": 25.12
+ },
+ {
+  "split": "train",
+  "id": "19F-Assessment-004B",
+  "speaker": "19F",
+  "role": "nonword",
+  "snr_db": 22.799999237060547,
+  "dur": 14.76
+ },
+ {
+  "split": "train",
+  "id": "19F-Assessment-005B",
+  "speaker": "19F",
+  "role": "nonword",
+  "snr_db": 20.5,
+  "dur": 14.52
+ },
+ {
+  "split": "train",
+  "id": "19F-Assessment-006B",
+  "speaker": "19F",
+  "role": "nonword",
+  "snr_db": 18.200000762939453,
+  "dur": 19.38
+ },
+ {
+  "split": "train",
+  "id": "19F-Assessment-007B",
+  "speaker": "19F",
+  "role": "nonword",
+  "snr_db": 19.799999237060547,
+  "dur": 15.57
+ },
+ {
+  "split": "train",
+  "id": "19F-Assessment-008B",
+  "speaker": "19F",
+  "role": "nonword",
+  "snr_db": 19.600000381469727,
+  "dur": 16.7
+ },
+ {
+  "split": "train",
+  "id": "19F-Assessment-009B",
+  "speaker": "19F",
+  "role": "nonword",
+  "snr_db": 21.399999618530273,
+  "dur": 13.86
+ },
+ {
+  "split": "train",
+  "id": "19F-Assessment-010B",
+  "speaker": "19F",
+  "role": "nonword",
+  "snr_db": 21.299999237060547,
+  "dur": 14.09
+ },
+ {
+  "split": "train",
+  "id": "19F-Assessment-011B",
+  "speaker": "19F",
+  "role": "nonword",
+  "snr_db": 18.200000762939453,
+  "dur": 15.65
+ },
+ {
+  "split": "train",
+  "id": "19F-Assessment-012B",
+  "speaker": "19F",
+  "role": "nonword",
+  "snr_db": 18.700000762939453,
+  "dur": 13.01
+ },
+ {
+  "split": "train",
+  "id": "19F-Assessment-013A",
+  "speaker": "19F",
+  "role": "primary",
+  "snr_db": 21.700000762939453,
+  "dur": 24.96
+ },
+ {
+  "split": "train",
+  "id": "19F-Assessment-014B",
+  "speaker": "19F",
+  "role": "nonword",
+  "snr_db": 20.200000762939453,
+  "dur": 25.23
+ },
+ {
+  "split": "train",
+  "id": "19F-Assessment-015B",
+  "speaker": "19F",
+  "role": "nonword",
+  "snr_db": 22.399999618530273,
+  "dur": 11.24
+ },
+ {
+  "split": "train",
+  "id": "19F-Assessment-016B",
+  "speaker": "19F",
+  "role": "nonword",
+  "snr_db": 22.5,
+  "dur": 16.08
+ },
+ {
+  "split": "train",
+  "id": "19F-Assessment-017B",
+  "speaker": "19F",
+  "role": "nonword",
+  "snr_db": 23.0,
+  "dur": 14.11
+ },
+ {
+  "split": "train",
+  "id": "19F-Assessment-018B",
+  "speaker": "19F",
+  "role": "nonword",
+  "snr_db": 17.799999237060547,
+  "dur": 23.21
+ },
+ {
+  "split": "train",
+  "id": "19F-Assessment-019B",
+  "speaker": "19F",
+  "role": "nonword",
+  "snr_db": 16.600000381469727,
+  "dur": 13.9
+ },
+ {
+  "split": "train",
+  "id": "19F-Assessment-020B",
+  "speaker": "19F",
+  "role": "nonword",
+  "snr_db": 19.399999618530273,
+  "dur": 12.5
+ },
+ {
+  "split": "train",
+  "id": "19F-Assessment-021B",
+  "speaker": "19F",
+  "role": "nonword",
+  "snr_db": 19.5,
+  "dur": 12.93
+ },
+ {
+  "split": "train",
+  "id": "19F-Assessment-022A",
+  "speaker": "19F",
+  "role": "primary",
+  "snr_db": 19.299999237060547,
+  "dur": 25.19
+ },
+ {
+  "split": "train",
+  "id": "19F-Assessment-023A",
+  "speaker": "19F",
+  "role": "primary",
+  "snr_db": 17.0,
+  "dur": 15.35
+ },
+ {
+  "split": "train",
+  "id": "20F-Assessment-002A",
+  "speaker": "20F",
+  "role": "primary",
+  "snr_db": 25.899999618530273,
+  "dur": 18.39
+ },
+ {
+  "split": "train",
+  "id": "20F-Assessment-003B",
+  "speaker": "20F",
+  "role": "nonword",
+  "snr_db": 20.5,
+  "dur": 23.03
+ },
+ {
+  "split": "train",
+  "id": "20F-Assessment-004B",
+  "speaker": "20F",
+  "role": "nonword",
+  "snr_db": 27.0,
+  "dur": 16.2
+ },
+ {
+  "split": "train",
+  "id": "20F-Assessment-005B",
+  "speaker": "20F",
+  "role": "nonword",
+  "snr_db": 26.299999237060547,
+  "dur": 14.58
+ },
+ {
+  "split": "train",
+  "id": "20F-Assessment-006B",
+  "speaker": "20F",
+  "role": "nonword",
+  "snr_db": 24.600000381469727,
+  "dur": 13.93
+ },
+ {
+  "split": "train",
+  "id": "20F-Assessment-007B",
+  "speaker": "20F",
+  "role": "nonword",
+  "snr_db": 27.700000762939453,
+  "dur": 13.76
+ },
+ {
+  "split": "train",
+  "id": "20F-Assessment-008B",
+  "speaker": "20F",
+  "role": "nonword",
+  "snr_db": 26.399999618530273,
+  "dur": 13.01
+ },
+ {
+  "split": "train",
+  "id": "20F-Assessment-009B",
+  "speaker": "20F",
+  "role": "nonword",
+  "snr_db": 27.799999237060547,
+  "dur": 12.36
+ },
+ {
+  "split": "train",
+  "id": "20F-Assessment-010B",
+  "speaker": "20F",
+  "role": "nonword",
+  "snr_db": 23.899999618530273,
+  "dur": 12.24
+ },
+ {
+  "split": "train",
+  "id": "20F-Assessment-011A",
+  "speaker": "20F",
+  "role": "primary",
+  "snr_db": 25.799999237060547,
+  "dur": 11.67
+ },
+ {
+  "split": "train",
+  "id": "20F-Assessment-012B",
+  "speaker": "20F",
+  "role": "nonword",
+  "snr_db": 26.700000762939453,
+  "dur": 11.89
+ },
+ {
+  "split": "train",
+  "id": "20F-Assessment-013B",
+  "speaker": "20F",
+  "role": "nonword",
+  "snr_db": 26.299999237060547,
+  "dur": 12.5
+ },
+ {
+  "split": "train",
+  "id": "20F-Assessment-014B",
+  "speaker": "20F",
+  "role": "nonword",
+  "snr_db": 23.899999618530273,
+  "dur": 12.28
+ },
+ {
+  "split": "train",
+  "id": "20F-Assessment-015B",
+  "speaker": "20F",
+  "role": "nonword",
+  "snr_db": 30.299999237060547,
+  "dur": 11.82
+ },
+ {
+  "split": "train",
+  "id": "20F-Assessment-016B",
+  "speaker": "20F",
+  "role": "nonword",
+  "snr_db": 34.0,
+  "dur": 11.97
+ },
+ {
+  "split": "train",
+  "id": "20F-Assessment-017B",
+  "speaker": "20F",
+  "role": "nonword",
+  "snr_db": 25.700000762939453,
+  "dur": 13.0
+ },
+ {
+  "split": "train",
+  "id": "20F-Assessment-018B",
+  "speaker": "20F",
+  "role": "nonword",
+  "snr_db": 27.299999237060547,
+  "dur": 11.88
+ },
+ {
+  "split": "train",
+  "id": "20F-Assessment-019A",
+  "speaker": "20F",
+  "role": "primary",
+  "snr_db": 30.0,
+  "dur": 9.95
+ },
+ {
+  "split": "train",
+  "id": "20F-Assessment-020A",
+  "speaker": "20F",
+  "role": "primary",
+  "snr_db": 25.899999618530273,
+  "dur": 13.05
+ },
+ {
+  "split": "train",
+  "id": "20F-Assessment-021A",
+  "speaker": "20F",
+  "role": "primary",
+  "snr_db": 20.899999618530273,
+  "dur": 11.37
+ },
+ {
+  "split": "train",
+  "id": "20F-Assessment-022A",
+  "speaker": "20F",
+  "role": "primary",
+  "snr_db": 26.299999237060547,
+  "dur": 21.2
+ },
+ {
+  "split": "train",
+  "id": "20F-Assessment-023A",
+  "speaker": "20F",
+  "role": "primary",
+  "snr_db": 24.100000381469727,
+  "dur": 10.04
+ },
+ {
+  "split": "train",
+  "id": "20F-Assessment-024A",
+  "speaker": "20F",
+  "role": "primary",
+  "snr_db": 28.0,
+  "dur": 5.69
+ },
+ {
+  "split": "train",
+  "id": "20F-Assessment-025C",
+  "speaker": "20F",
+  "role": "primary",
+  "snr_db": 29.5,
+  "dur": 7.45
+ },
+ {
+  "split": "train",
+  "id": "20F-Assessment-026C",
+  "speaker": "20F",
+  "role": "primary",
+  "snr_db": 30.5,
+  "dur": 5.96
+ },
+ {
+  "split": "train",
+  "id": "20F-Assessment-027C",
+  "speaker": "20F",
+  "role": "primary",
+  "snr_db": 32.0,
+  "dur": 6.63
+ },
+ {
+  "split": "train",
+  "id": "20F-Assessment-028C",
+  "speaker": "20F",
+  "role": "primary",
+  "snr_db": 30.5,
+  "dur": 7.64
+ },
+ {
+  "split": "train",
+  "id": "20F-Assessment-029C",
+  "speaker": "20F",
+  "role": "primary",
+  "snr_db": 31.100000381469727,
+  "dur": 7.21
+ },
+ {
+  "split": "train",
+  "id": "20F-Assessment-030C",
+  "speaker": "20F",
+  "role": "primary",
+  "snr_db": 30.200000762939453,
+  "dur": 7.09
+ },
+ {
+  "split": "train",
+  "id": "20F-Assessment-031C",
+  "speaker": "20F",
+  "role": "primary",
+  "snr_db": 31.299999237060547,
+  "dur": 6.5
+ },
+ {
+  "split": "train",
+  "id": "20F-Assessment-032C",
+  "speaker": "20F",
+  "role": "primary",
+  "snr_db": 33.5,
+  "dur": 6.85
+ },
+ {
+  "split": "train",
+  "id": "20F-Assessment-033C",
+  "speaker": "20F",
+  "role": "primary",
+  "snr_db": 31.899999618530273,
+  "dur": 7.11
+ },
+ {
+  "split": "train",
+  "id": "20F-Assessment-034C",
+  "speaker": "20F",
+  "role": "primary",
+  "snr_db": 31.0,
+  "dur": 6.26
+ },
+ {
+  "split": "train",
+  "id": "20F-Assessment-035C",
+  "speaker": "20F",
+  "role": "primary",
+  "snr_db": 35.29999923706055,
+  "dur": 6.44
+ },
+ {
+  "split": "train",
+  "id": "20F-Assessment-036C",
+  "speaker": "20F",
+  "role": "primary",
+  "snr_db": 34.400001525878906,
+  "dur": 5.5
+ },
+ {
+  "split": "train",
+  "id": "20F-Assessment-037C",
+  "speaker": "20F",
+  "role": "primary",
+  "snr_db": 31.600000381469727,
+  "dur": 7.72
+ },
+ {
+  "split": "train",
+  "id": "20F-Assessment-038C",
+  "speaker": "20F",
+  "role": "primary",
+  "snr_db": 30.899999618530273,
+  "dur": 7.85
+ },
+ {
+  "split": "train",
+  "id": "20F-Assessment-041B",
+  "speaker": "20F",
+  "role": "nonword",
+  "snr_db": 28.600000381469727,
+  "dur": 11.89
+ },
+ {
+  "split": "train",
+  "id": "20F-Assessment-042B",
+  "speaker": "20F",
+  "role": "nonword",
+  "snr_db": 31.799999237060547,
+  "dur": 11.23
+ },
+ {
+  "split": "train",
+  "id": "20F-Assessment-043B",
+  "speaker": "20F",
+  "role": "nonword",
+  "snr_db": 30.700000762939453,
+  "dur": 11.85
+ },
+ {
+  "split": "train",
+  "id": "20F-Assessment-044C",
+  "speaker": "20F",
+  "role": "primary",
+  "snr_db": 32.099998474121094,
+  "dur": 6.4
+ },
+ {
+  "split": "train",
+  "id": "20F-Assessment-045C",
+  "speaker": "20F",
+  "role": "primary",
+  "snr_db": 32.5,
+  "dur": 6.84
+ },
+ {
+  "split": "train",
+  "id": "20F-Assessment-046C",
+  "speaker": "20F",
+  "role": "primary",
+  "snr_db": 33.70000076293945,
+  "dur": 6.99
+ },
+ {
+  "split": "train",
+  "id": "20F-Assessment-047C",
+  "speaker": "20F",
+  "role": "primary",
+  "snr_db": 29.5,
+  "dur": 6.84
+ },
+ {
+  "split": "train",
+  "id": "20F-Assessment-048C",
+  "speaker": "20F",
+  "role": "primary",
+  "snr_db": 28.399999618530273,
+  "dur": 8.07
+ },
+ {
+  "split": "train",
+  "id": "21M-Assessment-002A",
+  "speaker": "21M",
+  "role": "primary",
+  "snr_db": 29.299999237060547,
+  "dur": 16.17
+ },
+ {
+  "split": "train",
+  "id": "21M-Assessment-003B",
+  "speaker": "21M",
+  "role": "nonword",
+  "snr_db": 28.799999237060547,
+  "dur": 13.06
+ },
+ {
+  "split": "train",
+  "id": "21M-Assessment-004B",
+  "speaker": "21M",
+  "role": "nonword",
+  "snr_db": 29.299999237060547,
+  "dur": 10.52
+ },
+ {
+  "split": "train",
+  "id": "21M-Assessment-005B",
+  "speaker": "21M",
+  "role": "nonword",
+  "snr_db": 30.899999618530273,
+  "dur": 10.32
+ },
+ {
+  "split": "train",
+  "id": "21M-Assessment-006B",
+  "speaker": "21M",
+  "role": "nonword",
+  "snr_db": 27.299999237060547,
+  "dur": 11.54
+ },
+ {
+  "split": "train",
+  "id": "21M-Assessment-007B",
+  "speaker": "21M",
+  "role": "nonword",
+  "snr_db": 26.399999618530273,
+  "dur": 11.05
+ },
+ {
+  "split": "train",
+  "id": "21M-Assessment-008B",
+  "speaker": "21M",
+  "role": "nonword",
+  "snr_db": 27.200000762939453,
+  "dur": 11.97
+ },
+ {
+  "split": "train",
+  "id": "21M-Assessment-009B",
+  "speaker": "21M",
+  "role": "nonword",
+  "snr_db": 28.200000762939453,
+  "dur": 10.54
+ },
+ {
+  "split": "train",
+  "id": "21M-Assessment-010B",
+  "speaker": "21M",
+  "role": "nonword",
+  "snr_db": 26.299999237060547,
+  "dur": 10.88
+ },
+ {
+  "split": "train",
+  "id": "21M-Assessment-011B",
+  "speaker": "21M",
+  "role": "nonword",
+  "snr_db": 28.0,
+  "dur": 12.05
+ },
+ {
+  "split": "train",
+  "id": "21M-Assessment-012B",
+  "speaker": "21M",
+  "role": "nonword",
+  "snr_db": 28.299999237060547,
+  "dur": 10.94
+ },
+ {
+  "split": "train",
+  "id": "21M-Assessment-013A",
+  "speaker": "21M",
+  "role": "primary",
+  "snr_db": 32.599998474121094,
+  "dur": 9.51
+ },
+ {
+  "split": "train",
+  "id": "21M-Assessment-014B",
+  "speaker": "21M",
+  "role": "nonword",
+  "snr_db": 29.399999618530273,
+  "dur": 10.84
+ },
+ {
+  "split": "train",
+  "id": "21M-Assessment-015B",
+  "speaker": "21M",
+  "role": "nonword",
+  "snr_db": 27.200000762939453,
+  "dur": 10.3
+ },
+ {
+  "split": "train",
+  "id": "21M-Assessment-016B",
+  "speaker": "21M",
+  "role": "nonword",
+  "snr_db": 29.799999237060547,
+  "dur": 10.97
+ },
+ {
+  "split": "train",
+  "id": "21M-Assessment-017B",
+  "speaker": "21M",
+  "role": "nonword",
+  "snr_db": 33.099998474121094,
+  "dur": 10.6
+ },
+ {
+  "split": "train",
+  "id": "21M-Assessment-018B",
+  "speaker": "21M",
+  "role": "nonword",
+  "snr_db": 29.899999618530273,
+  "dur": 11.1
+ },
+ {
+  "split": "train",
+  "id": "21M-Assessment-019B",
+  "speaker": "21M",
+  "role": "nonword",
+  "snr_db": 33.599998474121094,
+  "dur": 11.17
+ },
+ {
+  "split": "train",
+  "id": "21M-Assessment-020B",
+  "speaker": "21M",
+  "role": "nonword",
+  "snr_db": 27.700000762939453,
+  "dur": 11.51
+ },
+ {
+  "split": "train",
+  "id": "21M-Assessment-021B",
+  "speaker": "21M",
+  "role": "nonword",
+  "snr_db": 29.899999618530273,
+  "dur": 11.16
+ },
+ {
+  "split": "train",
+  "id": "21M-Assessment-022A",
+  "speaker": "21M",
+  "role": "primary",
+  "snr_db": 29.200000762939453,
+  "dur": 10.57
+ },
+ {
+  "split": "train",
+  "id": "21M-Assessment-023A",
+  "speaker": "21M",
+  "role": "primary",
+  "snr_db": 26.799999237060547,
+  "dur": 10.34
+ },
+ {
+  "split": "train",
+  "id": "21M-Assessment-024A",
+  "speaker": "21M",
+  "role": "primary",
+  "snr_db": 28.0,
+  "dur": 10.95
+ },
+ {
+  "split": "train",
+  "id": "21M-Assessment-025A",
+  "speaker": "21M",
+  "role": "primary",
+  "snr_db": 24.600000381469727,
+  "dur": 11.3
+ },
+ {
+  "split": "train",
+  "id": "21M-Assessment-026A",
+  "speaker": "21M",
+  "role": "primary",
+  "snr_db": 29.799999237060547,
+  "dur": 11.18
+ },
+ {
+  "split": "train",
+  "id": "21M-Assessment-027A",
+  "speaker": "21M",
+  "role": "primary",
+  "snr_db": 27.5,
+  "dur": 10.94
+ },
+ {
+  "split": "train",
+  "id": "21M-Assessment-028A",
+  "speaker": "21M",
+  "role": "primary",
+  "snr_db": 28.700000762939453,
+  "dur": 11.49
+ },
+ {
+  "split": "train",
+  "id": "21M-Assessment-029A",
+  "speaker": "21M",
+  "role": "primary",
+  "snr_db": 26.799999237060547,
+  "dur": 6.01
+ },
+ {
+  "split": "train",
+  "id": "21M-Assessment-030C",
+  "speaker": "21M",
+  "role": "primary",
+  "snr_db": 27.299999237060547,
+  "dur": 8.87
+ },
+ {
+  "split": "train",
+  "id": "21M-Assessment-031C",
+  "speaker": "21M",
+  "role": "primary",
+  "snr_db": 27.0,
+  "dur": 6.99
+ },
+ {
+  "split": "train",
+  "id": "21M-Assessment-032C",
+  "speaker": "21M",
+  "role": "primary",
+  "snr_db": 26.0,
+  "dur": 6.34
+ },
+ {
+  "split": "train",
+  "id": "21M-Assessment-033C",
+  "speaker": "21M",
+  "role": "primary",
+  "snr_db": 27.899999618530273,
+  "dur": 7.28
+ },
+ {
+  "split": "train",
+  "id": "21M-Assessment-034C",
+  "speaker": "21M",
+  "role": "primary",
+  "snr_db": 26.5,
+  "dur": 8.15
+ },
+ {
+  "split": "train",
+  "id": "21M-Assessment-035C",
+  "speaker": "21M",
+  "role": "primary",
+  "snr_db": 25.700000762939453,
+  "dur": 7.7
+ },
+ {
+  "split": "train",
+  "id": "21M-Assessment-036C",
+  "speaker": "21M",
+  "role": "primary",
+  "snr_db": 25.700000762939453,
+  "dur": 7.7
+ },
+ {
+  "split": "train",
+  "id": "21M-Assessment-037C",
+  "speaker": "21M",
+  "role": "primary",
+  "snr_db": 25.700000762939453,
+  "dur": 7.33
+ },
+ {
+  "split": "train",
+  "id": "21M-Assessment-038C",
+  "speaker": "21M",
+  "role": "primary",
+  "snr_db": 25.899999618530273,
+  "dur": 6.8
+ },
+ {
+  "split": "train",
+  "id": "21M-Assessment-039C",
+  "speaker": "21M",
+  "role": "primary",
+  "snr_db": 25.5,
+  "dur": 6.77
+ },
+ {
+  "split": "train",
+  "id": "21M-Assessment-040C",
+  "speaker": "21M",
+  "role": "primary",
+  "snr_db": 26.0,
+  "dur": 6.63
+ },
+ {
+  "split": "train",
+  "id": "21M-Assessment-041C",
+  "speaker": "21M",
+  "role": "primary",
+  "snr_db": 28.0,
+  "dur": 5.65
+ },
+ {
+  "split": "train",
+  "id": "21M-Assessment-042C",
+  "speaker": "21M",
+  "role": "primary",
+  "snr_db": 24.799999237060547,
+  "dur": 8.36
+ },
+ {
+  "split": "train",
+  "id": "21M-Assessment-043C",
+  "speaker": "21M",
+  "role": "primary",
+  "snr_db": 27.399999618530273,
+  "dur": 12.18
+ },
+ {
+  "split": "train",
+  "id": "21M-Assessment-046B",
+  "speaker": "21M",
+  "role": "nonword",
+  "snr_db": 28.299999237060547,
+  "dur": 11.99
+ },
+ {
+  "split": "train",
+  "id": "21M-Assessment-047B",
+  "speaker": "21M",
+  "role": "nonword",
+  "snr_db": 27.100000381469727,
+  "dur": 12.11
+ },
+ {
+  "split": "train",
+  "id": "21M-Assessment-048B",
+  "speaker": "21M",
+  "role": "nonword",
+  "snr_db": 29.0,
+  "dur": 11.47
+ },
+ {
+  "split": "train",
+  "id": "21M-Assessment-049C",
+  "speaker": "21M",
+  "role": "primary",
+  "snr_db": 27.200000762939453,
+  "dur": 7.06
+ },
+ {
+  "split": "train",
+  "id": "21M-Assessment-050C",
+  "speaker": "21M",
+  "role": "primary",
+  "snr_db": 28.0,
+  "dur": 7.3
+ },
+ {
+  "split": "train",
+  "id": "21M-Assessment-051C",
+  "speaker": "21M",
+  "role": "primary",
+  "snr_db": 25.899999618530273,
+  "dur": 7.28
+ },
+ {
+  "split": "train",
+  "id": "21M-Assessment-052C",
+  "speaker": "21M",
+  "role": "primary",
+  "snr_db": 28.899999618530273,
+  "dur": 6.87
+ },
+ {
+  "split": "train",
+  "id": "21M-Assessment-053C",
+  "speaker": "21M",
+  "role": "primary",
+  "snr_db": 27.200000762939453,
+  "dur": 7.44
+ },
+ {
+  "split": "train",
+  "id": "21M-Assessment-054C",
+  "speaker": "21M",
+  "role": "primary",
+  "snr_db": 26.700000762939453,
+  "dur": 9.2
+ },
+ {
+  "split": "train",
+  "id": "24M-Assessment-001A",
+  "speaker": "24M",
+  "role": "primary",
+  "snr_db": 26.899999618530273,
+  "dur": 16.64
+ },
+ {
+  "split": "train",
+  "id": "24M-Assessment-002A",
+  "speaker": "24M",
+  "role": "primary",
+  "snr_db": 23.799999237060547,
+  "dur": 16.8
+ },
+ {
+  "split": "train",
+  "id": "24M-Assessment-003A",
+  "speaker": "24M",
+  "role": "primary",
+  "snr_db": 27.5,
+  "dur": 17.01
+ },
+ {
+  "split": "train",
+  "id": "24M-Assessment-004B",
+  "speaker": "24M",
+  "role": "nonword",
+  "snr_db": 24.0,
+  "dur": 10.95
+ },
+ {
+  "split": "train",
+  "id": "24M-Assessment-005B",
+  "speaker": "24M",
+  "role": "nonword",
+  "snr_db": 24.100000381469727,
+  "dur": 9.95
+ },
+ {
+  "split": "train",
+  "id": "24M-Assessment-006B",
+  "speaker": "24M",
+  "role": "nonword",
+  "snr_db": 27.100000381469727,
+  "dur": 10.15
+ },
+ {
+  "split": "train",
+  "id": "24M-Assessment-007B",
+  "speaker": "24M",
+  "role": "nonword",
+  "snr_db": 26.700000762939453,
+  "dur": 13.31
+ },
+ {
+  "split": "train",
+  "id": "24M-Assessment-008B",
+  "speaker": "24M",
+  "role": "nonword",
+  "snr_db": 27.399999618530273,
+  "dur": 10.22
+ },
+ {
+  "split": "train",
+  "id": "24M-Assessment-009B",
+  "speaker": "24M",
+  "role": "nonword",
+  "snr_db": 30.399999618530273,
+  "dur": 11.46
+ },
+ {
+  "split": "train",
+  "id": "24M-Assessment-010B",
+  "speaker": "24M",
+  "role": "nonword",
+  "snr_db": 32.5,
+  "dur": 8.58
+ },
+ {
+  "split": "train",
+  "id": "24M-Assessment-011B",
+  "speaker": "24M",
+  "role": "nonword",
+  "snr_db": 29.299999237060547,
+  "dur": 8.89
+ },
+ {
+  "split": "train",
+  "id": "24M-Assessment-012B",
+  "speaker": "24M",
+  "role": "nonword",
+  "snr_db": 31.100000381469727,
+  "dur": 9.94
+ },
+ {
+  "split": "train",
+  "id": "24M-Assessment-013B",
+  "speaker": "24M",
+  "role": "nonword",
+  "snr_db": 23.0,
+  "dur": 9.8
+ },
+ {
+  "split": "train",
+  "id": "24M-Assessment-014A",
+  "speaker": "24M",
+  "role": "primary",
+  "snr_db": 33.5,
+  "dur": 9.57
+ },
+ {
+  "split": "train",
+  "id": "24M-Assessment-015B",
+  "speaker": "24M",
+  "role": "nonword",
+  "snr_db": 30.200000762939453,
+  "dur": 9.39
+ },
+ {
+  "split": "train",
+  "id": "24M-Assessment-016B",
+  "speaker": "24M",
+  "role": "nonword",
+  "snr_db": 32.599998474121094,
+  "dur": 9.67
+ },
+ {
+  "split": "train",
+  "id": "24M-Assessment-017B",
+  "speaker": "24M",
+  "role": "nonword",
+  "snr_db": 31.200000762939453,
+  "dur": 9.23
+ },
+ {
+  "split": "train",
+  "id": "24M-Assessment-018B",
+  "speaker": "24M",
+  "role": "nonword",
+  "snr_db": 28.299999237060547,
+  "dur": 9.2
+ },
+ {
+  "split": "train",
+  "id": "24M-Assessment-019B",
+  "speaker": "24M",
+  "role": "nonword",
+  "snr_db": 29.799999237060547,
+  "dur": 8.93
+ },
+ {
+  "split": "train",
+  "id": "24M-Assessment-020B",
+  "speaker": "24M",
+  "role": "nonword",
+  "snr_db": 28.700000762939453,
+  "dur": 9.64
+ },
+ {
+  "split": "train",
+  "id": "24M-Assessment-021B",
+  "speaker": "24M",
+  "role": "nonword",
+  "snr_db": 23.200000762939453,
+  "dur": 10.29
+ },
+ {
+  "split": "train",
+  "id": "24M-Assessment-022B",
+  "speaker": "24M",
+  "role": "nonword",
+  "snr_db": 24.700000762939453,
+  "dur": 9.62
+ },
+ {
+  "split": "train",
+  "id": "24M-Assessment-023A",
+  "speaker": "24M",
+  "role": "primary",
+  "snr_db": 25.600000381469727,
+  "dur": 9.96
+ },
+ {
+  "split": "train",
+  "id": "24M-Assessment-024A",
+  "speaker": "24M",
+  "role": "primary",
+  "snr_db": 23.700000762939453,
+  "dur": 11.25
+ },
+ {
+  "split": "train",
+  "id": "24M-Assessment-025A",
+  "speaker": "24M",
+  "role": "primary",
+  "snr_db": 20.0,
+  "dur": 14.2
+ },
+ {
+  "split": "train",
+  "id": "24M-Assessment-026A",
+  "speaker": "24M",
+  "role": "primary",
+  "snr_db": 23.700000762939453,
+  "dur": 11.1
+ },
+ {
+  "split": "train",
+  "id": "24M-Assessment-027A",
+  "speaker": "24M",
+  "role": "primary",
+  "snr_db": 23.700000762939453,
+  "dur": 10.76
+ },
+ {
+  "split": "train",
+  "id": "24M-Assessment-028A",
+  "speaker": "24M",
+  "role": "primary",
+  "snr_db": 20.899999618530273,
+  "dur": 11.12
+ },
+ {
+  "split": "train",
+  "id": "24M-Assessment-029A",
+  "speaker": "24M",
+  "role": "primary",
+  "snr_db": 23.600000381469727,
+  "dur": 11.83
+ },
+ {
+  "split": "train",
+  "id": "24M-Assessment-030A",
+  "speaker": "24M",
+  "role": "primary",
+  "snr_db": 22.0,
+  "dur": 5.46
+ },
+ {
+  "split": "train",
+  "id": "24M-Assessment-031C",
+  "speaker": "24M",
+  "role": "primary",
+  "snr_db": 24.299999237060547,
+  "dur": 8.39
+ },
+ {
+  "split": "train",
+  "id": "24M-Assessment-032C",
+  "speaker": "24M",
+  "role": "primary",
+  "snr_db": 19.700000762939453,
+  "dur": 6.43
+ },
+ {
+  "split": "train",
+  "id": "24M-Assessment-033C",
+  "speaker": "24M",
+  "role": "primary",
+  "snr_db": 24.0,
+  "dur": 5.55
+ },
+ {
+  "split": "train",
+  "id": "24M-Assessment-034C",
+  "speaker": "24M",
+  "role": "primary",
+  "snr_db": 22.100000381469727,
+  "dur": 7.96
+ },
+ {
+  "split": "train",
+  "id": "24M-Assessment-035C",
+  "speaker": "24M",
+  "role": "primary",
+  "snr_db": 22.299999237060547,
+  "dur": 7.33
+ },
+ {
+  "split": "train",
+  "id": "24M-Assessment-036C",
+  "speaker": "24M",
+  "role": "primary",
+  "snr_db": 17.399999618530273,
+  "dur": 7.57
+ },
+ {
+  "split": "train",
+  "id": "24M-Assessment-037C",
+  "speaker": "24M",
+  "role": "primary",
+  "snr_db": 20.5,
+  "dur": 8.56
+ },
+ {
+  "split": "train",
+  "id": "24M-Assessment-038C",
+  "speaker": "24M",
+  "role": "primary",
+  "snr_db": 20.899999618530273,
+  "dur": 6.57
+ },
+ {
+  "split": "train",
+  "id": "24M-Assessment-039C",
+  "speaker": "24M",
+  "role": "primary",
+  "snr_db": 22.0,
+  "dur": 8.37
+ },
+ {
+  "split": "train",
+  "id": "24M-Assessment-040C",
+  "speaker": "24M",
+  "role": "primary",
+  "snr_db": 20.0,
+  "dur": 5.6
+ },
+ {
+  "split": "train",
+  "id": "24M-Assessment-041C",
+  "speaker": "24M",
+  "role": "primary",
+  "snr_db": 18.899999618530273,
+  "dur": 3.52
+ },
+ {
+  "split": "train",
+  "id": "24M-Assessment-042C",
+  "speaker": "24M",
+  "role": "primary",
+  "snr_db": 22.5,
+  "dur": 2.67
+ },
+ {
+  "split": "train",
+  "id": "24M-Assessment-043C",
+  "speaker": "24M",
+  "role": "primary",
+  "snr_db": 21.600000381469727,
+  "dur": 5.26
+ },
+ {
+  "split": "train",
+  "id": "24M-Assessment-044C",
+  "speaker": "24M",
+  "role": "primary",
+  "snr_db": 23.5,
+  "dur": 4.55
+ },
+ {
+  "split": "train",
+  "id": "24M-Assessment-047B",
+  "speaker": "24M",
+  "role": "nonword",
+  "snr_db": 16.200000762939453,
+  "dur": 6.23
+ },
+ {
+  "split": "train",
+  "id": "24M-Assessment-048B",
+  "speaker": "24M",
+  "role": "nonword",
+  "snr_db": 20.200000762939453,
+  "dur": 8.08
+ },
+ {
+  "split": "train",
+  "id": "24M-Assessment-049B",
+  "speaker": "24M",
+  "role": "nonword",
+  "snr_db": 19.299999237060547,
+  "dur": 8.59
+ },
+ {
+  "split": "train",
+  "id": "24M-Assessment-050C",
+  "speaker": "24M",
+  "role": "primary",
+  "snr_db": 19.5,
+  "dur": 8.31
+ },
+ {
+  "split": "train",
+  "id": "24M-Assessment-051C",
+  "speaker": "24M",
+  "role": "primary",
+  "snr_db": 20.600000381469727,
+  "dur": 4.81
+ },
+ {
+  "split": "train",
+  "id": "24M-Assessment-052C",
+  "speaker": "24M",
+  "role": "primary",
+  "snr_db": 24.700000762939453,
+  "dur": 4.86
+ },
+ {
+  "split": "train",
+  "id": "24M-Assessment-053C",
+  "speaker": "24M",
+  "role": "primary",
+  "snr_db": 25.299999237060547,
+  "dur": 3.8
+ },
+ {
+  "split": "train",
+  "id": "24M-Assessment-054C",
+  "speaker": "24M",
+  "role": "primary",
+  "snr_db": 19.100000381469727,
+  "dur": 5.8
+ },
+ {
+  "split": "train",
+  "id": "24M-Assessment-055C",
+  "speaker": "24M",
+  "role": "primary",
+  "snr_db": 23.899999618530273,
+  "dur": 5.43
+ },
+ {
+  "split": "train",
+  "id": "25M-Assessment-002A",
+  "speaker": "25M",
+  "role": "primary",
+  "snr_db": 24.799999237060547,
+  "dur": 15.34
+ },
+ {
+  "split": "train",
+  "id": "25M-Assessment-003B",
+  "speaker": "25M",
+  "role": "nonword",
+  "snr_db": 20.200000762939453,
+  "dur": 37.26
+ },
+ {
+  "split": "train",
+  "id": "25M-Assessment-004B",
+  "speaker": "25M",
+  "role": "nonword",
+  "snr_db": 21.5,
+  "dur": 10.84
+ },
+ {
+  "split": "train",
+  "id": "25M-Assessment-005B",
+  "speaker": "25M",
+  "role": "nonword",
+  "snr_db": 26.799999237060547,
+  "dur": 9.95
+ },
+ {
+  "split": "train",
+  "id": "25M-Assessment-006B",
+  "speaker": "25M",
+  "role": "nonword",
+  "snr_db": 27.399999618530273,
+  "dur": 16.72
+ },
+ {
+  "split": "train",
+  "id": "25M-Assessment-007B",
+  "speaker": "25M",
+  "role": "nonword",
+  "snr_db": 28.100000381469727,
+  "dur": 13.8
+ },
+ {
+  "split": "train",
+  "id": "25M-Assessment-008B",
+  "speaker": "25M",
+  "role": "nonword",
+  "snr_db": 22.5,
+  "dur": 17.35
+ },
+ {
+  "split": "train",
+  "id": "25M-Assessment-009B",
+  "speaker": "25M",
+  "role": "nonword",
+  "snr_db": 28.5,
+  "dur": 9.98
+ },
+ {
+  "split": "train",
+  "id": "25M-Assessment-010B",
+  "speaker": "25M",
+  "role": "nonword",
+  "snr_db": 28.0,
+  "dur": 8.96
+ },
+ {
+  "split": "train",
+  "id": "25M-Assessment-011B",
+  "speaker": "25M",
+  "role": "nonword",
+  "snr_db": 28.799999237060547,
+  "dur": 9.43
+ },
+ {
+  "split": "train",
+  "id": "25M-Assessment-012B",
+  "speaker": "25M",
+  "role": "nonword",
+  "snr_db": 25.600000381469727,
+  "dur": 10.53
+ },
+ {
+  "split": "train",
+  "id": "25M-Assessment-013A",
+  "speaker": "25M",
+  "role": "primary",
+  "snr_db": 20.899999618530273,
+  "dur": 9.51
+ },
+ {
+  "split": "train",
+  "id": "25M-Assessment-014B",
+  "speaker": "25M",
+  "role": "nonword",
+  "snr_db": 25.600000381469727,
+  "dur": 8.07
+ },
+ {
+  "split": "train",
+  "id": "25M-Assessment-015B",
+  "speaker": "25M",
+  "role": "nonword",
+  "snr_db": 17.5,
+  "dur": 8.64
+ },
+ {
+  "split": "train",
+  "id": "25M-Assessment-016B",
+  "speaker": "25M",
+  "role": "nonword",
+  "snr_db": 23.200000762939453,
+  "dur": 10.99
+ },
+ {
+  "split": "train",
+  "id": "25M-Assessment-017B",
+  "speaker": "25M",
+  "role": "nonword",
+  "snr_db": 22.100000381469727,
+  "dur": 8.21
+ },
+ {
+  "split": "train",
+  "id": "25M-Assessment-018B",
+  "speaker": "25M",
+  "role": "nonword",
+  "snr_db": 22.700000762939453,
+  "dur": 9.46
+ },
+ {
+  "split": "train",
+  "id": "25M-Assessment-019B",
+  "speaker": "25M",
+  "role": "nonword",
+  "snr_db": 31.399999618530273,
+  "dur": 10.66
+ },
+ {
+  "split": "train",
+  "id": "25M-Assessment-020B",
+  "speaker": "25M",
+  "role": "nonword",
+  "snr_db": 25.5,
+  "dur": 15.75
+ },
+ {
+  "split": "train",
+  "id": "25M-Assessment-021B",
+  "speaker": "25M",
+  "role": "nonword",
+  "snr_db": 24.899999618530273,
+  "dur": 9.0
+ },
+ {
+  "split": "train",
+  "id": "25M-Assessment-022A",
+  "speaker": "25M",
+  "role": "primary",
+  "snr_db": 21.700000762939453,
+  "dur": 8.65
+ },
+ {
+  "split": "train",
+  "id": "25M-Assessment-023A",
+  "speaker": "25M",
+  "role": "primary",
+  "snr_db": 18.5,
+  "dur": 7.22
+ },
+ {
+  "split": "train",
+  "id": "25M-Assessment-024A",
+  "speaker": "25M",
+  "role": "primary",
+  "snr_db": 21.100000381469727,
+  "dur": 6.9
+ },
+ {
+  "split": "train",
+  "id": "25M-Assessment-025A",
+  "speaker": "25M",
+  "role": "primary",
+  "snr_db": 14.699999809265137,
+  "dur": 6.83
+ },
+ {
+  "split": "train",
+  "id": "25M-Assessment-026A",
+  "speaker": "25M",
+  "role": "primary",
+  "snr_db": 18.100000381469727,
+  "dur": 7.14
+ },
+ {
+  "split": "train",
+  "id": "25M-Assessment-027A",
+  "speaker": "25M",
+  "role": "primary",
+  "snr_db": 18.399999618530273,
+  "dur": 8.71
+ },
+ {
+  "split": "train",
+  "id": "25M-Assessment-028A",
+  "speaker": "25M",
+  "role": "primary",
+  "snr_db": 19.200000762939453,
+  "dur": 13.61
+ },
+ {
+  "split": "train",
+  "id": "25M-Assessment-029A",
+  "speaker": "25M",
+  "role": "primary",
+  "snr_db": 17.200000762939453,
+  "dur": 8.15
+ },
+ {
+  "split": "train",
+  "id": "25M-Assessment-030A",
+  "speaker": "25M",
+  "role": "primary",
+  "snr_db": 18.5,
+  "dur": 3.53
+ },
+ {
+  "split": "train",
+  "id": "25M-Assessment-031C",
+  "speaker": "25M",
+  "role": "primary",
+  "snr_db": 21.399999618530273,
+  "dur": 14.84
+ },
+ {
+  "split": "train",
+  "id": "25M-Assessment-032C",
+  "speaker": "25M",
+  "role": "primary",
+  "snr_db": 19.200000762939453,
+  "dur": 21.97
+ },
+ {
+  "split": "train",
+  "id": "25M-Assessment-033C",
+  "speaker": "25M",
+  "role": "primary",
+  "snr_db": 20.299999237060547,
+  "dur": 8.1
+ },
+ {
+  "split": "train",
+  "id": "25M-Assessment-034C",
+  "speaker": "25M",
+  "role": "primary",
+  "snr_db": 21.0,
+  "dur": 6.37
+ },
+ {
+  "split": "train",
+  "id": "25M-Assessment-035C",
+  "speaker": "25M",
+  "role": "primary",
+  "snr_db": 16.399999618530273,
+  "dur": 4.55
+ },
+ {
+  "split": "train",
+  "id": "25M-Assessment-036C",
+  "speaker": "25M",
+  "role": "primary",
+  "snr_db": 20.5,
+  "dur": 10.98
+ },
+ {
+  "split": "train",
+  "id": "25M-Assessment-037C",
+  "speaker": "25M",
+  "role": "primary",
+  "snr_db": 18.899999618530273,
+  "dur": 5.47
+ },
+ {
+  "split": "train",
+  "id": "25M-Assessment-038C",
+  "speaker": "25M",
+  "role": "primary",
+  "snr_db": 19.600000381469727,
+  "dur": 7.81
+ },
+ {
+  "split": "train",
+  "id": "25M-Assessment-039C",
+  "speaker": "25M",
+  "role": "primary",
+  "snr_db": 16.399999618530273,
+  "dur": 8.72
+ },
+ {
+  "split": "train",
+  "id": "25M-Assessment-040C",
+  "speaker": "25M",
+  "role": "primary",
+  "snr_db": 21.799999237060547,
+  "dur": 19.33
+ },
+ {
+  "split": "train",
+  "id": "25M-Assessment-041C",
+  "speaker": "25M",
+  "role": "primary",
+  "snr_db": 23.899999618530273,
+  "dur": 4.09
+ },
+ {
+  "split": "train",
+  "id": "25M-Assessment-042C",
+  "speaker": "25M",
+  "role": "primary",
+  "snr_db": 21.700000762939453,
+  "dur": 4.03
+ },
+ {
+  "split": "train",
+  "id": "25M-Assessment-043C",
+  "speaker": "25M",
+  "role": "primary",
+  "snr_db": 22.399999618530273,
+  "dur": 4.26
+ },
+ {
+  "split": "train",
+  "id": "25M-Assessment-044C",
+  "speaker": "25M",
+  "role": "primary",
+  "snr_db": 23.600000381469727,
+  "dur": 24.17
+ },
+ {
+  "split": "train",
+  "id": "26M-Assessment-003A",
+  "speaker": "26M",
+  "role": "primary",
+  "snr_db": 37.900001525878906,
+  "dur": 26.95
+ },
+ {
+  "split": "train",
+  "id": "26M-Assessment-004B",
+  "speaker": "26M",
+  "role": "nonword",
+  "snr_db": 25.5,
+  "dur": 31.3
+ },
+ {
+  "split": "train",
+  "id": "26M-Assessment-005B",
+  "speaker": "26M",
+  "role": "nonword",
+  "snr_db": 28.899999618530273,
+  "dur": 33.02
+ },
+ {
+  "split": "train",
+  "id": "26M-Assessment-006B",
+  "speaker": "26M",
+  "role": "nonword",
+  "snr_db": 28.200000762939453,
+  "dur": 25.22
+ },
+ {
+  "split": "train",
+  "id": "26M-Assessment-007B",
+  "speaker": "26M",
+  "role": "nonword",
+  "snr_db": 29.700000762939453,
+  "dur": 21.77
+ },
+ {
+  "split": "train",
+  "id": "26M-Assessment-008B",
+  "speaker": "26M",
+  "role": "nonword",
+  "snr_db": 29.700000762939453,
+  "dur": 21.48
+ },
+ {
+  "split": "train",
+  "id": "26M-Assessment-009B",
+  "speaker": "26M",
+  "role": "nonword",
+  "snr_db": 27.600000381469727,
+  "dur": 22.72
+ },
+ {
+  "split": "train",
+  "id": "26M-Assessment-010B",
+  "speaker": "26M",
+  "role": "nonword",
+  "snr_db": 29.200000762939453,
+  "dur": 20.74
+ },
+ {
+  "split": "train",
+  "id": "26M-Assessment-011B",
+  "speaker": "26M",
+  "role": "nonword",
+  "snr_db": 29.399999618530273,
+  "dur": 24.44
+ },
+ {
+  "split": "train",
+  "id": "26M-Assessment-012B",
+  "speaker": "26M",
+  "role": "nonword",
+  "snr_db": 32.70000076293945,
+  "dur": 23.05
+ },
+ {
+  "split": "train",
+  "id": "26M-Assessment-013B",
+  "speaker": "26M",
+  "role": "nonword",
+  "snr_db": 30.0,
+  "dur": 26.39
+ },
+ {
+  "split": "train",
+  "id": "26M-Assessment-014A",
+  "speaker": "26M",
+  "role": "primary",
+  "snr_db": 32.0,
+  "dur": 18.92
+ },
+ {
+  "split": "train",
+  "id": "26M-Assessment-015B",
+  "speaker": "26M",
+  "role": "nonword",
+  "snr_db": 33.20000076293945,
+  "dur": 24.16
+ },
+ {
+  "split": "train",
+  "id": "26M-Assessment-016B",
+  "speaker": "26M",
+  "role": "nonword",
+  "snr_db": 32.20000076293945,
+  "dur": 22.01
+ },
+ {
+  "split": "train",
+  "id": "26M-Assessment-017B",
+  "speaker": "26M",
+  "role": "nonword",
+  "snr_db": 33.0,
+  "dur": 19.85
+ },
+ {
+  "split": "train",
+  "id": "26M-Assessment-018B",
+  "speaker": "26M",
+  "role": "nonword",
+  "snr_db": 25.399999618530273,
+  "dur": 5.12
+ },
+ {
+  "split": "train",
+  "id": "28F-Assessment-002A",
+  "speaker": "28F",
+  "role": "primary",
+  "snr_db": 24.600000381469727,
+  "dur": 16.44
+ },
+ {
+  "split": "train",
+  "id": "28F-Assessment-003B",
+  "speaker": "28F",
+  "role": "nonword",
+  "snr_db": 23.600000381469727,
+  "dur": 13.84
+ },
+ {
+  "split": "train",
+  "id": "28F-Assessment-004B",
+  "speaker": "28F",
+  "role": "nonword",
+  "snr_db": 22.899999618530273,
+  "dur": 12.06
+ },
+ {
+  "split": "train",
+  "id": "28F-Assessment-005B",
+  "speaker": "28F",
+  "role": "nonword",
+  "snr_db": 22.0,
+  "dur": 11.92
+ },
+ {
+  "split": "train",
+  "id": "28F-Assessment-006B",
+  "speaker": "28F",
+  "role": "nonword",
+  "snr_db": 22.700000762939453,
+  "dur": 11.01
+ },
+ {
+  "split": "train",
+  "id": "28F-Assessment-007B",
+  "speaker": "28F",
+  "role": "nonword",
+  "snr_db": 23.600000381469727,
+  "dur": 11.03
+ },
+ {
+  "split": "train",
+  "id": "28F-Assessment-008B",
+  "speaker": "28F",
+  "role": "nonword",
+  "snr_db": 21.5,
+  "dur": 10.31
+ },
+ {
+  "split": "train",
+  "id": "28F-Assessment-009B",
+  "speaker": "28F",
+  "role": "nonword",
+  "snr_db": 24.5,
+  "dur": 10.5
+ },
+ {
+  "split": "train",
+  "id": "28F-Assessment-010B",
+  "speaker": "28F",
+  "role": "nonword",
+  "snr_db": 26.200000762939453,
+  "dur": 10.83
+ },
+ {
+  "split": "train",
+  "id": "28F-Assessment-011B",
+  "speaker": "28F",
+  "role": "nonword",
+  "snr_db": 23.799999237060547,
+  "dur": 10.89
+ },
+ {
+  "split": "train",
+  "id": "28F-Assessment-012B",
+  "speaker": "28F",
+  "role": "nonword",
+  "snr_db": 22.5,
+  "dur": 9.81
+ },
+ {
+  "split": "train",
+  "id": "28F-Assessment-013A",
+  "speaker": "28F",
+  "role": "primary",
+  "snr_db": 24.600000381469727,
+  "dur": 9.35
+ },
+ {
+  "split": "train",
+  "id": "28F-Assessment-014B",
+  "speaker": "28F",
+  "role": "nonword",
+  "snr_db": 25.700000762939453,
+  "dur": 8.97
+ },
+ {
+  "split": "train",
+  "id": "28F-Assessment-015B",
+  "speaker": "28F",
+  "role": "nonword",
+  "snr_db": 24.5,
+  "dur": 9.45
+ },
+ {
+  "split": "train",
+  "id": "28F-Assessment-016B",
+  "speaker": "28F",
+  "role": "nonword",
+  "snr_db": 23.700000762939453,
+  "dur": 9.8
+ },
+ {
+  "split": "train",
+  "id": "28F-Assessment-017B",
+  "speaker": "28F",
+  "role": "nonword",
+  "snr_db": 25.100000381469727,
+  "dur": 9.13
+ },
+ {
+  "split": "train",
+  "id": "28F-Assessment-018B",
+  "speaker": "28F",
+  "role": "nonword",
+  "snr_db": 20.700000762939453,
+  "dur": 9.74
+ },
+ {
+  "split": "train",
+  "id": "28F-Assessment-019B",
+  "speaker": "28F",
+  "role": "nonword",
+  "snr_db": 24.5,
+  "dur": 9.32
+ },
+ {
+  "split": "train",
+  "id": "28F-Assessment-020B",
+  "speaker": "28F",
+  "role": "nonword",
+  "snr_db": 21.700000762939453,
+  "dur": 11.56
+ },
+ {
+  "split": "train",
+  "id": "28F-Assessment-021B",
+  "speaker": "28F",
+  "role": "nonword",
+  "snr_db": 24.700000762939453,
+  "dur": 9.24
+ },
+ {
+  "split": "train",
+  "id": "28F-Assessment-022A",
+  "speaker": "28F",
+  "role": "primary",
+  "snr_db": 26.600000381469727,
+  "dur": 9.58
+ },
+ {
+  "split": "train",
+  "id": "28F-Assessment-023A",
+  "speaker": "28F",
+  "role": "primary",
+  "snr_db": 23.399999618530273,
+  "dur": 9.3
+ },
+ {
+  "split": "train",
+  "id": "28F-Assessment-024A",
+  "speaker": "28F",
+  "role": "primary",
+  "snr_db": 22.899999618530273,
+  "dur": 10.72
+ },
+ {
+  "split": "train",
+  "id": "28F-Assessment-025A",
+  "speaker": "28F",
+  "role": "primary",
+  "snr_db": 21.700000762939453,
+  "dur": 10.72
+ },
+ {
+  "split": "train",
+  "id": "28F-Assessment-026A",
+  "speaker": "28F",
+  "role": "primary",
+  "snr_db": 23.100000381469727,
+  "dur": 10.19
+ },
+ {
+  "split": "train",
+  "id": "28F-Assessment-027A",
+  "speaker": "28F",
+  "role": "primary",
+  "snr_db": 23.0,
+  "dur": 9.62
+ },
+ {
+  "split": "train",
+  "id": "28F-Assessment-028A",
+  "speaker": "28F",
+  "role": "primary",
+  "snr_db": 22.899999618530273,
+  "dur": 11.17
+ },
+ {
+  "split": "train",
+  "id": "28F-Assessment-029A",
+  "speaker": "28F",
+  "role": "primary",
+  "snr_db": 22.299999237060547,
+  "dur": 6.48
+ },
+ {
+  "split": "train",
+  "id": "28F-Assessment-030C",
+  "speaker": "28F",
+  "role": "primary",
+  "snr_db": 23.0,
+  "dur": 7.92
+ },
+ {
+  "split": "train",
+  "id": "28F-Assessment-031C",
+  "speaker": "28F",
+  "role": "primary",
+  "snr_db": 23.100000381469727,
+  "dur": 7.43
+ },
+ {
+  "split": "train",
+  "id": "28F-Assessment-032C",
+  "speaker": "28F",
+  "role": "primary",
+  "snr_db": 20.600000381469727,
+  "dur": 7.21
+ },
+ {
+  "split": "train",
+  "id": "28F-Assessment-033C",
+  "speaker": "28F",
+  "role": "primary",
+  "snr_db": 19.399999618530273,
+  "dur": 7.44
+ },
+ {
+  "split": "train",
+  "id": "28F-Assessment-034C",
+  "speaker": "28F",
+  "role": "primary",
+  "snr_db": 22.399999618530273,
+  "dur": 8.37
+ },
+ {
+  "split": "train",
+  "id": "28F-Assessment-035C",
+  "speaker": "28F",
+  "role": "primary",
+  "snr_db": 19.799999237060547,
+  "dur": 8.14
+ },
+ {
+  "split": "train",
+  "id": "28F-Assessment-036C",
+  "speaker": "28F",
+  "role": "primary",
+  "snr_db": 24.799999237060547,
+  "dur": 7.5
+ },
+ {
+  "split": "train",
+  "id": "28F-Assessment-037C",
+  "speaker": "28F",
+  "role": "primary",
+  "snr_db": 24.200000762939453,
+  "dur": 7.42
+ },
+ {
+  "split": "train",
+  "id": "28F-Assessment-038C",
+  "speaker": "28F",
+  "role": "primary",
+  "snr_db": 19.299999237060547,
+  "dur": 7.26
+ },
+ {
+  "split": "train",
+  "id": "28F-Assessment-039C",
+  "speaker": "28F",
+  "role": "primary",
+  "snr_db": 18.299999237060547,
+  "dur": 6.84
+ },
+ {
+  "split": "train",
+  "id": "28F-Assessment-040C",
+  "speaker": "28F",
+  "role": "primary",
+  "snr_db": 20.299999237060547,
+  "dur": 6.55
+ },
+ {
+  "split": "train",
+  "id": "28F-Assessment-041C",
+  "speaker": "28F",
+  "role": "primary",
+  "snr_db": 21.799999237060547,
+  "dur": 6.12
+ },
+ {
+  "split": "train",
+  "id": "28F-Assessment-042C",
+  "speaker": "28F",
+  "role": "primary",
+  "snr_db": 19.0,
+  "dur": 8.01
+ },
+ {
+  "split": "train",
+  "id": "28F-Assessment-043C",
+  "speaker": "28F",
+  "role": "primary",
+  "snr_db": 23.700000762939453,
+  "dur": 10.02
+ },
+ {
+  "split": "train",
+  "id": "28F-Assessment-046B",
+  "speaker": "28F",
+  "role": "nonword",
+  "snr_db": 23.700000762939453,
+  "dur": 9.46
+ },
+ {
+  "split": "train",
+  "id": "28F-Assessment-047B",
+  "speaker": "28F",
+  "role": "nonword",
+  "snr_db": 21.5,
+  "dur": 8.7
+ },
+ {
+  "split": "train",
+  "id": "28F-Assessment-048B",
+  "speaker": "28F",
+  "role": "nonword",
+  "snr_db": 22.0,
+  "dur": 8.32
+ },
+ {
+  "split": "train",
+  "id": "28F-Assessment-049C",
+  "speaker": "28F",
+  "role": "primary",
+  "snr_db": 25.0,
+  "dur": 7.57
+ },
+ {
+  "split": "train",
+  "id": "28F-Assessment-050C",
+  "speaker": "28F",
+  "role": "primary",
+  "snr_db": 24.899999618530273,
+  "dur": 7.45
+ },
+ {
+  "split": "train",
+  "id": "28F-Assessment-051C",
+  "speaker": "28F",
+  "role": "primary",
+  "snr_db": 23.0,
+  "dur": 7.33
+ },
+ {
+  "split": "train",
+  "id": "28F-Assessment-052C",
+  "speaker": "28F",
+  "role": "primary",
+  "snr_db": 26.299999237060547,
+  "dur": 6.82
+ },
+ {
+  "split": "train",
+  "id": "28F-Assessment-053C",
+  "speaker": "28F",
+  "role": "primary",
+  "snr_db": 23.399999618530273,
+  "dur": 7.07
+ },
+ {
+  "split": "train",
+  "id": "28F-Assessment-054C",
+  "speaker": "28F",
+  "role": "primary",
+  "snr_db": 25.899999618530273,
+  "dur": 8.22
+ },
+ {
+  "split": "train",
+  "id": "31F-Assessment-002A",
+  "speaker": "31F",
+  "role": "primary",
+  "snr_db": 21.700000762939453,
+  "dur": 18.45
+ },
+ {
+  "split": "train",
+  "id": "31F-Assessment-003B",
+  "speaker": "31F",
+  "role": "nonword",
+  "snr_db": 21.100000381469727,
+  "dur": 17.54
+ },
+ {
+  "split": "train",
+  "id": "31F-Assessment-004B",
+  "speaker": "31F",
+  "role": "nonword",
+  "snr_db": 20.799999237060547,
+  "dur": 17.67
+ },
+ {
+  "split": "train",
+  "id": "31F-Assessment-005B",
+  "speaker": "31F",
+  "role": "nonword",
+  "snr_db": 21.299999237060547,
+  "dur": 14.99
+ },
+ {
+  "split": "train",
+  "id": "31F-Assessment-006B",
+  "speaker": "31F",
+  "role": "nonword",
+  "snr_db": 21.399999618530273,
+  "dur": 14.68
+ },
+ {
+  "split": "train",
+  "id": "31F-Assessment-007B",
+  "speaker": "31F",
+  "role": "nonword",
+  "snr_db": 23.399999618530273,
+  "dur": 16.43
+ },
+ {
+  "split": "train",
+  "id": "31F-Assessment-008B",
+  "speaker": "31F",
+  "role": "nonword",
+  "snr_db": 21.600000381469727,
+  "dur": 14.85
+ },
+ {
+  "split": "train",
+  "id": "31F-Assessment-009B",
+  "speaker": "31F",
+  "role": "nonword",
+  "snr_db": 23.299999237060547,
+  "dur": 17.6
+ },
+ {
+  "split": "train",
+  "id": "31F-Assessment-010B",
+  "speaker": "31F",
+  "role": "nonword",
+  "snr_db": 23.0,
+  "dur": 12.19
+ },
+ {
+  "split": "train",
+  "id": "31F-Assessment-011B",
+  "speaker": "31F",
+  "role": "nonword",
+  "snr_db": 26.5,
+  "dur": 12.2
+ },
+ {
+  "split": "train",
+  "id": "31F-Assessment-012B",
+  "speaker": "31F",
+  "role": "nonword",
+  "snr_db": 23.899999618530273,
+  "dur": 12.54
+ },
+ {
+  "split": "train",
+  "id": "31F-Assessment-013B",
+  "speaker": "31F",
+  "role": "nonword",
+  "snr_db": 25.299999237060547,
+  "dur": 12.11
+ },
+ {
+  "split": "train",
+  "id": "31F-Assessment-014A",
+  "speaker": "31F",
+  "role": "primary",
+  "snr_db": 24.899999618530273,
+  "dur": 11.78
+ },
+ {
+  "split": "train",
+  "id": "31F-Assessment-015B",
+  "speaker": "31F",
+  "role": "nonword",
+  "snr_db": 23.600000381469727,
+  "dur": 11.82
+ },
+ {
+  "split": "train",
+  "id": "31F-Assessment-016B",
+  "speaker": "31F",
+  "role": "nonword",
+  "snr_db": 24.299999237060547,
+  "dur": 10.99
+ },
+ {
+  "split": "train",
+  "id": "31F-Assessment-017B",
+  "speaker": "31F",
+  "role": "nonword",
+  "snr_db": 24.200000762939453,
+  "dur": 12.13
+ },
+ {
+  "split": "train",
+  "id": "31F-Assessment-018B",
+  "speaker": "31F",
+  "role": "nonword",
+  "snr_db": 27.100000381469727,
+  "dur": 11.25
+ },
+ {
+  "split": "train",
+  "id": "31F-Assessment-019B",
+  "speaker": "31F",
+  "role": "nonword",
+  "snr_db": 24.700000762939453,
+  "dur": 11.6
+ },
+ {
+  "split": "train",
+  "id": "31F-Assessment-020B",
+  "speaker": "31F",
+  "role": "nonword",
+  "snr_db": 28.700000762939453,
+  "dur": 10.36
+ },
+ {
+  "split": "train",
+  "id": "31F-Assessment-021B",
+  "speaker": "31F",
+  "role": "nonword",
+  "snr_db": 25.200000762939453,
+  "dur": 10.81
+ },
+ {
+  "split": "train",
+  "id": "31F-Assessment-022B",
+  "speaker": "31F",
+  "role": "nonword",
+  "snr_db": 26.299999237060547,
+  "dur": 10.3
+ },
+ {
+  "split": "train",
+  "id": "31F-Assessment-023A",
+  "speaker": "31F",
+  "role": "primary",
+  "snr_db": 23.899999618530273,
+  "dur": 17.94
+ },
+ {
+  "split": "train",
+  "id": "31F-Assessment-024A",
+  "speaker": "31F",
+  "role": "primary",
+  "snr_db": 20.200000762939453,
+  "dur": 15.15
+ },
+ {
+  "split": "train",
+  "id": "31F-Assessment-025A",
+  "speaker": "31F",
+  "role": "primary",
+  "snr_db": 17.0,
+  "dur": 14.48
+ },
+ {
+  "split": "train",
+  "id": "31F-Assessment-026A",
+  "speaker": "31F",
+  "role": "primary",
+  "snr_db": 18.5,
+  "dur": 14.58
+ },
+ {
+  "split": "train",
+  "id": "31F-Assessment-027A",
+  "speaker": "31F",
+  "role": "primary",
+  "snr_db": 15.100000381469727,
+  "dur": 14.2
+ },
+ {
+  "split": "train",
+  "id": "31F-Assessment-028A",
+  "speaker": "31F",
+  "role": "primary",
+  "snr_db": 17.100000381469727,
+  "dur": 14.4
+ },
+ {
+  "split": "train",
+  "id": "31F-Assessment-029A",
+  "speaker": "31F",
+  "role": "primary",
+  "snr_db": 17.399999618530273,
+  "dur": 13.91
+ },
+ {
+  "split": "train",
+  "id": "31F-Assessment-030A",
+  "speaker": "31F",
+  "role": "primary",
+  "snr_db": 16.700000762939453,
+  "dur": 13.65
+ },
+ {
+  "split": "train",
+  "id": "31F-Assessment-031A",
+  "speaker": "31F",
+  "role": "primary",
+  "snr_db": 17.0,
+  "dur": 9.54
+ },
+ {
+  "split": "train",
+  "id": "31F-Assessment-032C",
+  "speaker": "31F",
+  "role": "primary",
+  "snr_db": 20.799999237060547,
+  "dur": 8.36
+ },
+ {
+  "split": "train",
+  "id": "31F-Assessment-033C",
+  "speaker": "31F",
+  "role": "primary",
+  "snr_db": 21.200000762939453,
+  "dur": 7.86
+ },
+ {
+  "split": "train",
+  "id": "31F-Assessment-034C",
+  "speaker": "31F",
+  "role": "primary",
+  "snr_db": 21.100000381469727,
+  "dur": 6.56
+ },
+ {
+  "split": "train",
+  "id": "31F-Assessment-035C",
+  "speaker": "31F",
+  "role": "primary",
+  "snr_db": 22.299999237060547,
+  "dur": 7.11
+ },
+ {
+  "split": "train",
+  "id": "31F-Assessment-036C",
+  "speaker": "31F",
+  "role": "primary",
+  "snr_db": 21.0,
+  "dur": 7.57
+ },
+ {
+  "split": "train",
+  "id": "31F-Assessment-037C",
+  "speaker": "31F",
+  "role": "primary",
+  "snr_db": 18.899999618530273,
+  "dur": 7.35
+ },
+ {
+  "split": "train",
+  "id": "31F-Assessment-038C",
+  "speaker": "31F",
+  "role": "primary",
+  "snr_db": 19.799999237060547,
+  "dur": 7.2
+ },
+ {
+  "split": "train",
+  "id": "31F-Assessment-039C",
+  "speaker": "31F",
+  "role": "primary",
+  "snr_db": 21.100000381469727,
+  "dur": 7.67
+ },
+ {
+  "split": "train",
+  "id": "31F-Assessment-040C",
+  "speaker": "31F",
+  "role": "primary",
+  "snr_db": 21.700000762939453,
+  "dur": 7.23
+ },
+ {
+  "split": "train",
+  "id": "31F-Assessment-041C",
+  "speaker": "31F",
+  "role": "primary",
+  "snr_db": 18.5,
+  "dur": 5.93
+ },
+ {
+  "split": "train",
+  "id": "31F-Assessment-042C",
+  "speaker": "31F",
+  "role": "primary",
+  "snr_db": 24.100000381469727,
+  "dur": 7.53
+ },
+ {
+  "split": "train",
+  "id": "31F-Assessment-043C",
+  "speaker": "31F",
+  "role": "primary",
+  "snr_db": 23.600000381469727,
+  "dur": 7.0
+ },
+ {
+  "split": "train",
+  "id": "31F-Assessment-044C",
+  "speaker": "31F",
+  "role": "primary",
+  "snr_db": 20.700000762939453,
+  "dur": 7.38
+ },
+ {
+  "split": "train",
+  "id": "31F-Assessment-045C",
+  "speaker": "31F",
+  "role": "primary",
+  "snr_db": 20.299999237060547,
+  "dur": 8.64
+ },
+ {
+  "split": "train",
+  "id": "31F-Assessment-048B",
+  "speaker": "31F",
+  "role": "nonword",
+  "snr_db": 24.200000762939453,
+  "dur": 12.59
+ },
+ {
+  "split": "train",
+  "id": "31F-Assessment-049B",
+  "speaker": "31F",
+  "role": "nonword",
+  "snr_db": 23.299999237060547,
+  "dur": 11.48
+ },
+ {
+  "split": "train",
+  "id": "31F-Assessment-050B",
+  "speaker": "31F",
+  "role": "nonword",
+  "snr_db": 27.100000381469727,
+  "dur": 10.45
+ },
+ {
+  "split": "train",
+  "id": "31F-Assessment-051C",
+  "speaker": "31F",
+  "role": "primary",
+  "snr_db": 25.399999618530273,
+  "dur": 7.42
+ },
+ {
+  "split": "train",
+  "id": "31F-Assessment-052C",
+  "speaker": "31F",
+  "role": "primary",
+  "snr_db": 23.700000762939453,
+  "dur": 7.16
+ },
+ {
+  "split": "train",
+  "id": "31F-Assessment-053C",
+  "speaker": "31F",
+  "role": "primary",
+  "snr_db": 23.700000762939453,
+  "dur": 7.35
+ },
+ {
+  "split": "train",
+  "id": "31F-Assessment-054C",
+  "speaker": "31F",
+  "role": "primary",
+  "snr_db": 21.799999237060547,
+  "dur": 8.03
+ },
+ {
+  "split": "train",
+  "id": "31F-Assessment-055C",
+  "speaker": "31F",
+  "role": "primary",
+  "snr_db": 22.0,
+  "dur": 8.35
+ },
+ {
+  "split": "train",
+  "id": "31F-Assessment-056C",
+  "speaker": "31F",
+  "role": "primary",
+  "snr_db": 20.5,
+  "dur": 8.61
+ },
+ {
+  "split": "train",
+  "id": "32M-Assessment-002A",
+  "speaker": "32M",
+  "role": "primary",
+  "snr_db": 22.100000381469727,
+  "dur": 15.72
+ },
+ {
+  "split": "train",
+  "id": "32M-Assessment-003B",
+  "speaker": "32M",
+  "role": "nonword",
+  "snr_db": 24.299999237060547,
+  "dur": 16.63
+ },
+ {
+  "split": "train",
+  "id": "32M-Assessment-004B",
+  "speaker": "32M",
+  "role": "nonword",
+  "snr_db": 28.0,
+  "dur": 11.67
+ },
+ {
+  "split": "train",
+  "id": "32M-Assessment-005B",
+  "speaker": "32M",
+  "role": "nonword",
+  "snr_db": 30.600000381469727,
+  "dur": 11.84
+ },
+ {
+  "split": "train",
+  "id": "32M-Assessment-006B",
+  "speaker": "32M",
+  "role": "nonword",
+  "snr_db": 29.799999237060547,
+  "dur": 13.68
+ },
+ {
+  "split": "train",
+  "id": "32M-Assessment-007B",
+  "speaker": "32M",
+  "role": "nonword",
+  "snr_db": 28.5,
+  "dur": 11.11
+ },
+ {
+  "split": "train",
+  "id": "32M-Assessment-008B",
+  "speaker": "32M",
+  "role": "nonword",
+  "snr_db": 27.299999237060547,
+  "dur": 9.36
+ },
+ {
+  "split": "train",
+  "id": "32M-Assessment-009B",
+  "speaker": "32M",
+  "role": "nonword",
+  "snr_db": 32.099998474121094,
+  "dur": 9.86
+ },
+ {
+  "split": "train",
+  "id": "32M-Assessment-010B",
+  "speaker": "32M",
+  "role": "nonword",
+  "snr_db": 25.600000381469727,
+  "dur": 10.3
+ },
+ {
+  "split": "train",
+  "id": "32M-Assessment-011B",
+  "speaker": "32M",
+  "role": "nonword",
+  "snr_db": 32.099998474121094,
+  "dur": 10.45
+ },
+ {
+  "split": "train",
+  "id": "32M-Assessment-012B",
+  "speaker": "32M",
+  "role": "nonword",
+  "snr_db": 29.700000762939453,
+  "dur": 10.39
+ },
+ {
+  "split": "train",
+  "id": "32M-Assessment-013A",
+  "speaker": "32M",
+  "role": "primary",
+  "snr_db": 27.799999237060547,
+  "dur": 14.86
+ },
+ {
+  "split": "train",
+  "id": "32M-Assessment-014B",
+  "speaker": "32M",
+  "role": "nonword",
+  "snr_db": 32.70000076293945,
+  "dur": 12.54
+ },
+ {
+  "split": "train",
+  "id": "32M-Assessment-015B",
+  "speaker": "32M",
+  "role": "nonword",
+  "snr_db": 26.799999237060547,
+  "dur": 13.28
+ },
+ {
+  "split": "train",
+  "id": "33M-Assessment-002A",
+  "speaker": "33M",
+  "role": "primary",
+  "snr_db": 31.100000381469727,
+  "dur": 21.92
+ },
+ {
+  "split": "train",
+  "id": "33M-Assessment-003B",
+  "speaker": "33M",
+  "role": "nonword",
+  "snr_db": 22.200000762939453,
+  "dur": 16.44
+ },
+ {
+  "split": "train",
+  "id": "33M-Assessment-004B",
+  "speaker": "33M",
+  "role": "nonword",
+  "snr_db": 24.700000762939453,
+  "dur": 16.76
+ },
+ {
+  "split": "train",
+  "id": "33M-Assessment-005B",
+  "speaker": "33M",
+  "role": "nonword",
+  "snr_db": 24.399999618530273,
+  "dur": 13.82
+ },
+ {
+  "split": "train",
+  "id": "33M-Assessment-006B",
+  "speaker": "33M",
+  "role": "nonword",
+  "snr_db": 27.399999618530273,
+  "dur": 12.84
+ },
+ {
+  "split": "train",
+  "id": "33M-Assessment-007B",
+  "speaker": "33M",
+  "role": "nonword",
+  "snr_db": 24.200000762939453,
+  "dur": 13.63
+ },
+ {
+  "split": "train",
+  "id": "33M-Assessment-008B",
+  "speaker": "33M",
+  "role": "nonword",
+  "snr_db": 27.899999618530273,
+  "dur": 14.29
+ },
+ {
+  "split": "train",
+  "id": "33M-Assessment-009B",
+  "speaker": "33M",
+  "role": "nonword",
+  "snr_db": 24.5,
+  "dur": 13.24
+ },
+ {
+  "split": "train",
+  "id": "33M-Assessment-010B",
+  "speaker": "33M",
+  "role": "nonword",
+  "snr_db": 23.899999618530273,
+  "dur": 12.34
+ },
+ {
+  "split": "train",
+  "id": "33M-Assessment-011B",
+  "speaker": "33M",
+  "role": "nonword",
+  "snr_db": 22.5,
+  "dur": 13.27
+ },
+ {
+  "split": "train",
+  "id": "33M-Assessment-012B",
+  "speaker": "33M",
+  "role": "nonword",
+  "snr_db": 28.5,
+  "dur": 13.36
+ },
+ {
+  "split": "train",
+  "id": "33M-Assessment-013B",
+  "speaker": "33M",
+  "role": "nonword",
+  "snr_db": 27.399999618530273,
+  "dur": 14.11
+ },
+ {
+  "split": "train",
+  "id": "33M-Assessment-014A",
+  "speaker": "33M",
+  "role": "primary",
+  "snr_db": 27.299999237060547,
+  "dur": 11.95
+ },
+ {
+  "split": "train",
+  "id": "33M-Assessment-015B",
+  "speaker": "33M",
+  "role": "nonword",
+  "snr_db": 28.0,
+  "dur": 13.89
+ },
+ {
+  "split": "train",
+  "id": "33M-Assessment-016B",
+  "speaker": "33M",
+  "role": "nonword",
+  "snr_db": 28.899999618530273,
+  "dur": 12.86
+ },
+ {
+  "split": "train",
+  "id": "33M-Assessment-017B",
+  "speaker": "33M",
+  "role": "nonword",
+  "snr_db": 29.100000381469727,
+  "dur": 15.19
+ },
+ {
+  "split": "train",
+  "id": "33M-Assessment-018B",
+  "speaker": "33M",
+  "role": "nonword",
+  "snr_db": 28.399999618530273,
+  "dur": 13.39
+ },
+ {
+  "split": "train",
+  "id": "33M-Assessment-019B",
+  "speaker": "33M",
+  "role": "nonword",
+  "snr_db": 25.0,
+  "dur": 13.03
+ },
+ {
+  "split": "train",
+  "id": "33M-Assessment-020B",
+  "speaker": "33M",
+  "role": "nonword",
+  "snr_db": 25.200000762939453,
+  "dur": 12.92
+ },
+ {
+  "split": "train",
+  "id": "33M-Assessment-021B",
+  "speaker": "33M",
+  "role": "nonword",
+  "snr_db": 23.799999237060547,
+  "dur": 13.04
+ },
+ {
+  "split": "train",
+  "id": "33M-Assessment-022B",
+  "speaker": "33M",
+  "role": "nonword",
+  "snr_db": 28.0,
+  "dur": 14.87
+ },
+ {
+  "split": "train",
+  "id": "33M-Assessment-023A",
+  "speaker": "33M",
+  "role": "primary",
+  "snr_db": 26.5,
+  "dur": 17.62
+ },
+ {
+  "split": "train",
+  "id": "33M-Assessment-024A",
+  "speaker": "33M",
+  "role": "primary",
+  "snr_db": 24.799999237060547,
+  "dur": 8.65
+ },
+ {
+  "split": "train",
+  "id": "33M-Assessment-025A",
+  "speaker": "33M",
+  "role": "primary",
+  "snr_db": 23.0,
+  "dur": 8.8
+ },
+ {
+  "split": "train",
+  "id": "33M-Assessment-026A",
+  "speaker": "33M",
+  "role": "primary",
+  "snr_db": 21.399999618530273,
+  "dur": 8.43
+ },
+ {
+  "split": "train",
+  "id": "33M-Assessment-027A",
+  "speaker": "33M",
+  "role": "primary",
+  "snr_db": 22.5,
+  "dur": 7.5
+ },
+ {
+  "split": "train",
+  "id": "33M-Assessment-028A",
+  "speaker": "33M",
+  "role": "primary",
+  "snr_db": 20.5,
+  "dur": 10.48
+ },
+ {
+  "split": "train",
+  "id": "33M-Assessment-029A",
+  "speaker": "33M",
+  "role": "primary",
+  "snr_db": 22.299999237060547,
+  "dur": 8.48
+ },
+ {
+  "split": "train",
+  "id": "33M-Assessment-030A",
+  "speaker": "33M",
+  "role": "primary",
+  "snr_db": 21.5,
+  "dur": 10.01
+ },
+ {
+  "split": "train",
+  "id": "33M-Assessment-031C",
+  "speaker": "33M",
+  "role": "primary",
+  "snr_db": 23.700000762939453,
+  "dur": 19.64
+ },
+ {
+  "split": "train",
+  "id": "33M-Assessment-032C",
+  "speaker": "33M",
+  "role": "primary",
+  "snr_db": 28.299999237060547,
+  "dur": 7.56
+ },
+ {
+  "split": "train",
+  "id": "33M-Assessment-033C",
+  "speaker": "33M",
+  "role": "primary",
+  "snr_db": 25.299999237060547,
+  "dur": 7.34
+ },
+ {
+  "split": "train",
+  "id": "33M-Assessment-034C",
+  "speaker": "33M",
+  "role": "primary",
+  "snr_db": 28.5,
+  "dur": 8.36
+ },
+ {
+  "split": "train",
+  "id": "33M-Assessment-035C",
+  "speaker": "33M",
+  "role": "primary",
+  "snr_db": 29.299999237060547,
+  "dur": 7.96
+ },
+ {
+  "split": "train",
+  "id": "33M-Assessment-036C",
+  "speaker": "33M",
+  "role": "primary",
+  "snr_db": 24.299999237060547,
+  "dur": 12.59
+ },
+ {
+  "split": "train",
+  "id": "33M-Assessment-037C",
+  "speaker": "33M",
+  "role": "primary",
+  "snr_db": 27.299999237060547,
+  "dur": 8.57
+ },
+ {
+  "split": "train",
+  "id": "33M-Assessment-038C",
+  "speaker": "33M",
+  "role": "primary",
+  "snr_db": 28.899999618530273,
+  "dur": 6.92
+ },
+ {
+  "split": "train",
+  "id": "33M-Assessment-039C",
+  "speaker": "33M",
+  "role": "primary",
+  "snr_db": 27.700000762939453,
+  "dur": 9.18
+ },
+ {
+  "split": "train",
+  "id": "33M-Assessment-040C",
+  "speaker": "33M",
+  "role": "primary",
+  "snr_db": 27.899999618530273,
+  "dur": 6.34
+ },
+ {
+  "split": "train",
+  "id": "33M-Assessment-041C",
+  "speaker": "33M",
+  "role": "primary",
+  "snr_db": 32.599998474121094,
+  "dur": 6.69
+ },
+ {
+  "split": "train",
+  "id": "33M-Assessment-042C",
+  "speaker": "33M",
+  "role": "primary",
+  "snr_db": 29.0,
+  "dur": 6.23
+ },
+ {
+  "split": "train",
+  "id": "33M-Assessment-043C",
+  "speaker": "33M",
+  "role": "primary",
+  "snr_db": 31.899999618530273,
+  "dur": 10.03
+ },
+ {
+  "split": "train",
+  "id": "33M-Assessment-044C",
+  "speaker": "33M",
+  "role": "primary",
+  "snr_db": 29.600000381469727,
+  "dur": 15.74
+ },
+ {
+  "split": "train",
+  "id": "33M-Assessment-047B",
+  "speaker": "33M",
+  "role": "nonword",
+  "snr_db": 30.700000762939453,
+  "dur": 14.2
+ },
+ {
+  "split": "train",
+  "id": "34M-Assessment-002A",
+  "speaker": "34M",
+  "role": "primary",
+  "snr_db": 20.100000381469727,
+  "dur": 18.24
+ },
+ {
+  "split": "train",
+  "id": "34M-Assessment-003A",
+  "speaker": "34M",
+  "role": "primary",
+  "snr_db": 23.899999618530273,
+  "dur": 18.99
+ },
+ {
+  "split": "train",
+  "id": "34M-Assessment-004B",
+  "speaker": "34M",
+  "role": "nonword",
+  "snr_db": 21.0,
+  "dur": 15.0
+ },
+ {
+  "split": "train",
+  "id": "34M-Assessment-005B",
+  "speaker": "34M",
+  "role": "nonword",
+  "snr_db": 23.799999237060547,
+  "dur": 10.59
+ },
+ {
+  "split": "train",
+  "id": "34M-Assessment-006B",
+  "speaker": "34M",
+  "role": "nonword",
+  "snr_db": 22.399999618530273,
+  "dur": 9.25
+ },
+ {
+  "split": "train",
+  "id": "34M-Assessment-007B",
+  "speaker": "34M",
+  "role": "nonword",
+  "snr_db": 22.0,
+  "dur": 9.65
+ },
+ {
+  "split": "train",
+  "id": "34M-Assessment-008B",
+  "speaker": "34M",
+  "role": "nonword",
+  "snr_db": 20.399999618530273,
+  "dur": 9.22
+ },
+ {
+  "split": "train",
+  "id": "34M-Assessment-009B",
+  "speaker": "34M",
+  "role": "nonword",
+  "snr_db": 18.899999618530273,
+  "dur": 18.45
+ },
+ {
+  "split": "train",
+  "id": "34M-Assessment-010B",
+  "speaker": "34M",
+  "role": "nonword",
+  "snr_db": 23.399999618530273,
+  "dur": 22.71
+ },
+ {
+  "split": "train",
+  "id": "34M-Assessment-011B",
+  "speaker": "34M",
+  "role": "nonword",
+  "snr_db": 25.600000381469727,
+  "dur": 8.25
+ },
+ {
+  "split": "train",
+  "id": "34M-Assessment-012B",
+  "speaker": "34M",
+  "role": "nonword",
+  "snr_db": 25.0,
+  "dur": 8.43
+ },
+ {
+  "split": "train",
+  "id": "34M-Assessment-013B",
+  "speaker": "34M",
+  "role": "nonword",
+  "snr_db": 23.799999237060547,
+  "dur": 8.86
+ },
+ {
+  "split": "train",
+  "id": "34M-Assessment-014A",
+  "speaker": "34M",
+  "role": "primary",
+  "snr_db": 23.700000762939453,
+  "dur": 7.8
+ },
+ {
+  "split": "train",
+  "id": "34M-Assessment-015B",
+  "speaker": "34M",
+  "role": "nonword",
+  "snr_db": 24.899999618530273,
+  "dur": 6.98
+ },
+ {
+  "split": "train",
+  "id": "34M-Assessment-016B",
+  "speaker": "34M",
+  "role": "nonword",
+  "snr_db": 24.299999237060547,
+  "dur": 5.56
+ },
+ {
+  "split": "train",
+  "id": "34M-Assessment-017B",
+  "speaker": "34M",
+  "role": "nonword",
+  "snr_db": 29.600000381469727,
+  "dur": 6.36
+ },
+ {
+  "split": "train",
+  "id": "34M-Assessment-018B",
+  "speaker": "34M",
+  "role": "nonword",
+  "snr_db": 24.0,
+  "dur": 6.82
+ },
+ {
+  "split": "train",
+  "id": "34M-Assessment-019B",
+  "speaker": "34M",
+  "role": "nonword",
+  "snr_db": 25.899999618530273,
+  "dur": 21.7
+ },
+ {
+  "split": "train",
+  "id": "34M-Assessment-020B",
+  "speaker": "34M",
+  "role": "nonword",
+  "snr_db": 25.299999237060547,
+  "dur": 7.0
+ },
+ {
+  "split": "train",
+  "id": "34M-Assessment-021B",
+  "speaker": "34M",
+  "role": "nonword",
+  "snr_db": 25.100000381469727,
+  "dur": 6.63
+ },
+ {
+  "split": "train",
+  "id": "34M-Assessment-022B",
+  "speaker": "34M",
+  "role": "nonword",
+  "snr_db": 29.0,
+  "dur": 9.2
+ },
+ {
+  "split": "train",
+  "id": "34M-Assessment-023B",
+  "speaker": "34M",
+  "role": "nonword",
+  "snr_db": 26.5,
+  "dur": 9.93
+ },
+ {
+  "split": "train",
+  "id": "34M-Assessment-024A",
+  "speaker": "34M",
+  "role": "primary",
+  "snr_db": 20.5,
+  "dur": 15.14
+ },
+ {
+  "split": "train",
+  "id": "34M-Assessment-025A",
+  "speaker": "34M",
+  "role": "primary",
+  "snr_db": 26.299999237060547,
+  "dur": 5.27
+ },
+ {
+  "split": "train",
+  "id": "35M-Assessment-002A",
+  "speaker": "35M",
+  "role": "primary",
+  "snr_db": 22.200000762939453,
+  "dur": 25.12
+ },
+ {
+  "split": "train",
+  "id": "35M-Assessment-003B",
+  "speaker": "35M",
+  "role": "nonword",
+  "snr_db": 27.299999237060547,
+  "dur": 15.38
+ },
+ {
+  "split": "train",
+  "id": "35M-Assessment-004B",
+  "speaker": "35M",
+  "role": "nonword",
+  "snr_db": 21.5,
+  "dur": 18.31
+ },
+ {
+  "split": "train",
+  "id": "35M-Assessment-005B",
+  "speaker": "35M",
+  "role": "nonword",
+  "snr_db": 19.399999618530273,
+  "dur": 14.68
+ },
+ {
+  "split": "train",
+  "id": "35M-Assessment-006B",
+  "speaker": "35M",
+  "role": "nonword",
+  "snr_db": 18.700000762939453,
+  "dur": 16.87
+ },
+ {
+  "split": "train",
+  "id": "35M-Assessment-007B",
+  "speaker": "35M",
+  "role": "nonword",
+  "snr_db": 15.699999809265137,
+  "dur": 10.67
+ },
+ {
+  "split": "train",
+  "id": "35M-Assessment-008B",
+  "speaker": "35M",
+  "role": "nonword",
+  "snr_db": 21.399999618530273,
+  "dur": 9.93
+ },
+ {
+  "split": "train",
+  "id": "35M-Assessment-009B",
+  "speaker": "35M",
+  "role": "nonword",
+  "snr_db": 28.299999237060547,
+  "dur": 10.32
+ },
+ {
+  "split": "train",
+  "id": "35M-Assessment-010B",
+  "speaker": "35M",
+  "role": "nonword",
+  "snr_db": 22.200000762939453,
+  "dur": 10.59
+ },
+ {
+  "split": "train",
+  "id": "35M-Assessment-011B",
+  "speaker": "35M",
+  "role": "nonword",
+  "snr_db": 27.299999237060547,
+  "dur": 8.71
+ },
+ {
+  "split": "train",
+  "id": "35M-Assessment-012B",
+  "speaker": "35M",
+  "role": "nonword",
+  "snr_db": 28.5,
+  "dur": 8.3
+ },
+ {
+  "split": "train",
+  "id": "35M-Assessment-013A",
+  "speaker": "35M",
+  "role": "primary",
+  "snr_db": 23.399999618530273,
+  "dur": 9.6
+ },
+ {
+  "split": "train",
+  "id": "35M-Assessment-014B",
+  "speaker": "35M",
+  "role": "nonword",
+  "snr_db": 26.600000381469727,
+  "dur": 8.49
+ },
+ {
+  "split": "train",
+  "id": "35M-Assessment-015B",
+  "speaker": "35M",
+  "role": "nonword",
+  "snr_db": 32.900001525878906,
+  "dur": 8.21
+ },
+ {
+  "split": "train",
+  "id": "35M-Assessment-016B",
+  "speaker": "35M",
+  "role": "nonword",
+  "snr_db": 28.5,
+  "dur": 8.54
+ },
+ {
+  "split": "train",
+  "id": "35M-Assessment-017B",
+  "speaker": "35M",
+  "role": "nonword",
+  "snr_db": 32.0,
+  "dur": 8.54
+ },
+ {
+  "split": "train",
+  "id": "35M-Assessment-018B",
+  "speaker": "35M",
+  "role": "nonword",
+  "snr_db": 27.600000381469727,
+  "dur": 10.39
+ },
+ {
+  "split": "train",
+  "id": "35M-Assessment-019B",
+  "speaker": "35M",
+  "role": "nonword",
+  "snr_db": 25.399999618530273,
+  "dur": 10.29
+ },
+ {
+  "split": "train",
+  "id": "35M-Assessment-020B",
+  "speaker": "35M",
+  "role": "nonword",
+  "snr_db": 24.899999618530273,
+  "dur": 9.36
+ },
+ {
+  "split": "train",
+  "id": "35M-Assessment-021B",
+  "speaker": "35M",
+  "role": "nonword",
+  "snr_db": 21.399999618530273,
+  "dur": 12.45
+ },
+ {
+  "split": "train",
+  "id": "35M-Assessment-022A",
+  "speaker": "35M",
+  "role": "primary",
+  "snr_db": 19.299999237060547,
+  "dur": 9.01
+ },
+ {
+  "split": "train",
+  "id": "35M-Assessment-023A",
+  "speaker": "35M",
+  "role": "primary",
+  "snr_db": 16.799999237060547,
+  "dur": 9.86
+ },
+ {
+  "split": "train",
+  "id": "35M-Assessment-024A",
+  "speaker": "35M",
+  "role": "primary",
+  "snr_db": 18.0,
+  "dur": 8.71
+ },
+ {
+  "split": "train",
+  "id": "35M-Assessment-025A",
+  "speaker": "35M",
+  "role": "primary",
+  "snr_db": 13.5,
+  "dur": 11.45
+ },
+ {
+  "split": "train",
+  "id": "35M-Assessment-026A",
+  "speaker": "35M",
+  "role": "primary",
+  "snr_db": 19.0,
+  "dur": 8.56
+ },
+ {
+  "split": "train",
+  "id": "35M-Assessment-027A",
+  "speaker": "35M",
+  "role": "primary",
+  "snr_db": 17.700000762939453,
+  "dur": 7.71
+ },
+ {
+  "split": "train",
+  "id": "35M-Assessment-028A",
+  "speaker": "35M",
+  "role": "primary",
+  "snr_db": 17.399999618530273,
+  "dur": 8.65
+ },
+ {
+  "split": "train",
+  "id": "35M-Assessment-029A",
+  "speaker": "35M",
+  "role": "primary",
+  "snr_db": 20.299999237060547,
+  "dur": 4.93
+ },
+ {
+  "split": "train",
+  "id": "35M-Assessment-030C",
+  "speaker": "35M",
+  "role": "primary",
+  "snr_db": 21.100000381469727,
+  "dur": 18.13
+ },
+ {
+  "split": "train",
+  "id": "35M-Assessment-031C",
+  "speaker": "35M",
+  "role": "primary",
+  "snr_db": 23.200000762939453,
+  "dur": 22.08
+ },
+ {
+  "split": "train",
+  "id": "35M-Assessment-032C",
+  "speaker": "35M",
+  "role": "primary",
+  "snr_db": 26.700000762939453,
+  "dur": 9.3
+ },
+ {
+  "split": "train",
+  "id": "35M-Assessment-033C",
+  "speaker": "35M",
+  "role": "primary",
+  "snr_db": 26.899999618530273,
+  "dur": 13.11
+ },
+ {
+  "split": "train",
+  "id": "35M-Assessment-034C",
+  "speaker": "35M",
+  "role": "primary",
+  "snr_db": 25.200000762939453,
+  "dur": 24.81
+ },
+ {
+  "split": "train",
+  "id": "35M-Assessment-037B",
+  "speaker": "35M",
+  "role": "nonword",
+  "snr_db": 26.299999237060547,
+  "dur": 7.48
+ },
+ {
+  "split": "train",
+  "id": "35M-Assessment-038B",
+  "speaker": "35M",
+  "role": "nonword",
+  "snr_db": 21.700000762939453,
+  "dur": 6.97
+ },
+ {
+  "split": "train",
+  "id": "35M-Assessment-039B",
+  "speaker": "35M",
+  "role": "nonword",
+  "snr_db": 31.299999237060547,
+  "dur": 6.61
+ },
+ {
+  "split": "train",
+  "id": "36M-Assessment-002A",
+  "speaker": "36M",
+  "role": "primary",
+  "snr_db": 19.700000762939453,
+  "dur": 15.6
+ },
+ {
+  "split": "train",
+  "id": "36M-Assessment-003B",
+  "speaker": "36M",
+  "role": "nonword",
+  "snr_db": 15.899999618530273,
+  "dur": 11.25
+ },
+ {
+  "split": "train",
+  "id": "36M-Assessment-004B",
+  "speaker": "36M",
+  "role": "nonword",
+  "snr_db": 14.300000190734863,
+  "dur": 9.87
+ },
+ {
+  "split": "train",
+  "id": "36M-Assessment-005B",
+  "speaker": "36M",
+  "role": "nonword",
+  "snr_db": 14.699999809265137,
+  "dur": 11.46
+ },
+ {
+  "split": "train",
+  "id": "36M-Assessment-006B",
+  "speaker": "36M",
+  "role": "nonword",
+  "snr_db": 14.600000381469727,
+  "dur": 11.46
+ },
+ {
+  "split": "train",
+  "id": "36M-Assessment-007B",
+  "speaker": "36M",
+  "role": "nonword",
+  "snr_db": 13.100000381469727,
+  "dur": 11.49
+ },
+ {
+  "split": "train",
+  "id": "36M-Assessment-008B",
+  "speaker": "36M",
+  "role": "nonword",
+  "snr_db": 13.600000381469727,
+  "dur": 10.61
+ },
+ {
+  "split": "train",
+  "id": "36M-Assessment-009B",
+  "speaker": "36M",
+  "role": "nonword",
+  "snr_db": 15.800000190734863,
+  "dur": 10.67
+ },
+ {
+  "split": "train",
+  "id": "36M-Assessment-010B",
+  "speaker": "36M",
+  "role": "nonword",
+  "snr_db": 12.800000190734863,
+  "dur": 10.33
+ },
+ {
+  "split": "train",
+  "id": "36M-Assessment-011B",
+  "speaker": "36M",
+  "role": "nonword",
+  "snr_db": 13.600000381469727,
+  "dur": 11.52
+ },
+ {
+  "split": "train",
+  "id": "36M-Assessment-012B",
+  "speaker": "36M",
+  "role": "nonword",
+  "snr_db": 14.800000190734863,
+  "dur": 10.79
+ },
+ {
+  "split": "train",
+  "id": "36M-Assessment-013A",
+  "speaker": "36M",
+  "role": "primary",
+  "snr_db": 15.0,
+  "dur": 10.14
+ },
+ {
+  "split": "train",
+  "id": "36M-Assessment-014B",
+  "speaker": "36M",
+  "role": "nonword",
+  "snr_db": 15.300000190734863,
+  "dur": 11.99
+ },
+ {
+  "split": "train",
+  "id": "36M-Assessment-015B",
+  "speaker": "36M",
+  "role": "nonword",
+  "snr_db": 17.299999237060547,
+  "dur": 11.66
+ },
+ {
+  "split": "train",
+  "id": "36M-Assessment-016B",
+  "speaker": "36M",
+  "role": "nonword",
+  "snr_db": 14.800000190734863,
+  "dur": 13.78
+ },
+ {
+  "split": "train",
+  "id": "36M-Assessment-017B",
+  "speaker": "36M",
+  "role": "nonword",
+  "snr_db": 12.5,
+  "dur": 11.51
+ },
+ {
+  "split": "train",
+  "id": "36M-Assessment-018B",
+  "speaker": "36M",
+  "role": "nonword",
+  "snr_db": 17.700000762939453,
+  "dur": 12.31
+ },
+ {
+  "split": "train",
+  "id": "36M-Assessment-019B",
+  "speaker": "36M",
+  "role": "nonword",
+  "snr_db": 18.100000381469727,
+  "dur": 10.88
+ },
+ {
+  "split": "train",
+  "id": "36M-Assessment-020B",
+  "speaker": "36M",
+  "role": "nonword",
+  "snr_db": 19.899999618530273,
+  "dur": 11.94
+ },
+ {
+  "split": "train",
+  "id": "36M-Assessment-021B",
+  "speaker": "36M",
+  "role": "nonword",
+  "snr_db": 19.299999237060547,
+  "dur": 14.47
+ },
+ {
+  "split": "train",
+  "id": "36M-Assessment-022A",
+  "speaker": "36M",
+  "role": "primary",
+  "snr_db": 19.399999618530273,
+  "dur": 14.43
+ },
+ {
+  "split": "train",
+  "id": "36M-Assessment-023A",
+  "speaker": "36M",
+  "role": "primary",
+  "snr_db": 15.399999618530273,
+  "dur": 15.85
+ },
+ {
+  "split": "train",
+  "id": "36M-Assessment-024A",
+  "speaker": "36M",
+  "role": "primary",
+  "snr_db": 16.899999618530273,
+  "dur": 16.44
+ },
+ {
+  "split": "train",
+  "id": "36M-Assessment-025A",
+  "speaker": "36M",
+  "role": "primary",
+  "snr_db": 15.100000381469727,
+  "dur": 9.89
+ },
+ {
+  "split": "train",
+  "id": "36M-Assessment-026A",
+  "speaker": "36M",
+  "role": "primary",
+  "snr_db": 18.5,
+  "dur": 7.49
+ },
+ {
+  "split": "train",
+  "id": "36M-Assessment-027A",
+  "speaker": "36M",
+  "role": "primary",
+  "snr_db": 15.600000381469727,
+  "dur": 7.98
+ },
+ {
+  "split": "train",
+  "id": "36M-Assessment-028A",
+  "speaker": "36M",
+  "role": "primary",
+  "snr_db": 20.200000762939453,
+  "dur": 10.63
+ },
+ {
+  "split": "train",
+  "id": "36M-Assessment-029A",
+  "speaker": "36M",
+  "role": "primary",
+  "snr_db": 17.399999618530273,
+  "dur": 10.66
+ },
+ {
+  "split": "train",
+  "id": "36M-Assessment-030A",
+  "speaker": "36M",
+  "role": "primary",
+  "snr_db": 18.5,
+  "dur": 5.21
+ },
+ {
+  "split": "train",
+  "id": "36M-Assessment-031C",
+  "speaker": "36M",
+  "role": "primary",
+  "snr_db": 20.299999237060547,
+  "dur": 13.91
+ },
+ {
+  "split": "train",
+  "id": "36M-Assessment-032C",
+  "speaker": "36M",
+  "role": "primary",
+  "snr_db": 19.700000762939453,
+  "dur": 7.96
+ },
+ {
+  "split": "train",
+  "id": "36M-Assessment-033C",
+  "speaker": "36M",
+  "role": "primary",
+  "snr_db": 20.5,
+  "dur": 7.8
+ },
+ {
+  "split": "train",
+  "id": "36M-Assessment-034C",
+  "speaker": "36M",
+  "role": "primary",
+  "snr_db": 17.100000381469727,
+  "dur": 6.35
+ },
+ {
+  "split": "train",
+  "id": "36M-Assessment-035C",
+  "speaker": "36M",
+  "role": "primary",
+  "snr_db": 19.200000762939453,
+  "dur": 15.3
+ },
+ {
+  "split": "train",
+  "id": "36M-Assessment-036C",
+  "speaker": "36M",
+  "role": "primary",
+  "snr_db": 23.600000381469727,
+  "dur": 8.32
+ },
+ {
+  "split": "train",
+  "id": "36M-Assessment-037C",
+  "speaker": "36M",
+  "role": "primary",
+  "snr_db": 22.100000381469727,
+  "dur": 8.54
+ },
+ {
+  "split": "train",
+  "id": "36M-Assessment-038C",
+  "speaker": "36M",
+  "role": "primary",
+  "snr_db": 22.299999237060547,
+  "dur": 9.59
+ },
+ {
+  "split": "train",
+  "id": "36M-Assessment-039C",
+  "speaker": "36M",
+  "role": "primary",
+  "snr_db": 23.5,
+  "dur": 7.04
+ },
+ {
+  "split": "train",
+  "id": "36M-Assessment-040C",
+  "speaker": "36M",
+  "role": "primary",
+  "snr_db": 16.600000381469727,
+  "dur": 7.79
+ },
+ {
+  "split": "train",
+  "id": "36M-Assessment-041C",
+  "speaker": "36M",
+  "role": "primary",
+  "snr_db": 20.5,
+  "dur": 6.55
+ },
+ {
+  "split": "train",
+  "id": "36M-Assessment-042C",
+  "speaker": "36M",
+  "role": "primary",
+  "snr_db": 21.899999618530273,
+  "dur": 6.61
+ },
+ {
+  "split": "train",
+  "id": "36M-Assessment-043C",
+  "speaker": "36M",
+  "role": "primary",
+  "snr_db": 24.100000381469727,
+  "dur": 6.12
+ },
+ {
+  "split": "train",
+  "id": "36M-Assessment-044C",
+  "speaker": "36M",
+  "role": "primary",
+  "snr_db": 22.100000381469727,
+  "dur": 9.4
+ },
+ {
+  "split": "train",
+  "id": "36M-Assessment-045C",
+  "speaker": "36M",
+  "role": "primary",
+  "snr_db": 23.100000381469727,
+  "dur": 21.97
+ },
+ {
+  "split": "train",
+  "id": "36M-Assessment-048B",
+  "speaker": "36M",
+  "role": "nonword",
+  "snr_db": 15.5,
+  "dur": 9.51
+ },
+ {
+  "split": "train",
+  "id": "36M-Assessment-049B",
+  "speaker": "36M",
+  "role": "nonword",
+  "snr_db": 15.0,
+  "dur": 10.45
+ },
+ {
+  "split": "train",
+  "id": "36M-Assessment-050B",
+  "speaker": "36M",
+  "role": "nonword",
+  "snr_db": 18.799999237060547,
+  "dur": 10.21
+ },
+ {
+  "split": "train",
+  "id": "36M-Assessment-051C",
+  "speaker": "36M",
+  "role": "primary",
+  "snr_db": 20.0,
+  "dur": 7.53
+ },
+ {
+  "split": "train",
+  "id": "36M-Assessment-052C",
+  "speaker": "36M",
+  "role": "primary",
+  "snr_db": 22.600000381469727,
+  "dur": 8.09
+ },
+ {
+  "split": "train",
+  "id": "36M-Assessment-053C",
+  "speaker": "36M",
+  "role": "primary",
+  "snr_db": 20.200000762939453,
+  "dur": 9.44
+ },
+ {
+  "split": "train",
+  "id": "36M-Assessment-054C",
+  "speaker": "36M",
+  "role": "primary",
+  "snr_db": 19.5,
+  "dur": 10.32
+ },
+ {
+  "split": "train",
+  "id": "36M-Assessment-055C",
+  "speaker": "36M",
+  "role": "primary",
+  "snr_db": 17.600000381469727,
+  "dur": 8.45
+ },
+ {
+  "split": "train",
+  "id": "36M-Assessment-056C",
+  "speaker": "36M",
+  "role": "primary",
+  "snr_db": 21.100000381469727,
+  "dur": 9.46
+ },
+ {
+  "split": "train",
+  "id": "37M-Assessment-002A",
+  "speaker": "37M",
+  "role": "primary",
+  "snr_db": 23.600000381469727,
+  "dur": 18.1
+ },
+ {
+  "split": "train",
+  "id": "37M-Assessment-003B",
+  "speaker": "37M",
+  "role": "nonword",
+  "snr_db": 27.600000381469727,
+  "dur": 13.49
+ },
+ {
+  "split": "train",
+  "id": "37M-Assessment-004B",
+  "speaker": "37M",
+  "role": "nonword",
+  "snr_db": 33.0,
+  "dur": 11.91
+ },
+ {
+  "split": "train",
+  "id": "37M-Assessment-005B",
+  "speaker": "37M",
+  "role": "nonword",
+  "snr_db": 26.5,
+  "dur": 13.33
+ },
+ {
+  "split": "train",
+  "id": "37M-Assessment-006B",
+  "speaker": "37M",
+  "role": "nonword",
+  "snr_db": 30.0,
+  "dur": 13.46
+ },
+ {
+  "split": "train",
+  "id": "37M-Assessment-007B",
+  "speaker": "37M",
+  "role": "nonword",
+  "snr_db": 21.899999618530273,
+  "dur": 12.35
+ },
+ {
+  "split": "train",
+  "id": "37M-Assessment-008B",
+  "speaker": "37M",
+  "role": "nonword",
+  "snr_db": 25.799999237060547,
+  "dur": 13.98
+ },
+ {
+  "split": "train",
+  "id": "37M-Assessment-009B",
+  "speaker": "37M",
+  "role": "nonword",
+  "snr_db": 27.200000762939453,
+  "dur": 12.78
+ },
+ {
+  "split": "train",
+  "id": "37M-Assessment-010B",
+  "speaker": "37M",
+  "role": "nonword",
+  "snr_db": 33.20000076293945,
+  "dur": 13.18
+ },
+ {
+  "split": "train",
+  "id": "37M-Assessment-011B",
+  "speaker": "37M",
+  "role": "nonword",
+  "snr_db": 29.799999237060547,
+  "dur": 12.89
+ },
+ {
+  "split": "train",
+  "id": "37M-Assessment-012B",
+  "speaker": "37M",
+  "role": "nonword",
+  "snr_db": 30.799999237060547,
+  "dur": 12.34
+ },
+ {
+  "split": "train",
+  "id": "37M-Assessment-013A",
+  "speaker": "37M",
+  "role": "primary",
+  "snr_db": 35.099998474121094,
+  "dur": 12.77
+ },
+ {
+  "split": "train",
+  "id": "37M-Assessment-014B",
+  "speaker": "37M",
+  "role": "nonword",
+  "snr_db": 27.899999618530273,
+  "dur": 11.05
+ },
+ {
+  "split": "train",
+  "id": "37M-Assessment-015B",
+  "speaker": "37M",
+  "role": "nonword",
+  "snr_db": 25.100000381469727,
+  "dur": 12.59
+ },
+ {
+  "split": "train",
+  "id": "37M-Assessment-016B",
+  "speaker": "37M",
+  "role": "nonword",
+  "snr_db": 28.0,
+  "dur": 11.31
+ },
+ {
+  "split": "train",
+  "id": "37M-Assessment-017B",
+  "speaker": "37M",
+  "role": "nonword",
+  "snr_db": 35.599998474121094,
+  "dur": 13.27
+ },
+ {
+  "split": "train",
+  "id": "37M-Assessment-018B",
+  "speaker": "37M",
+  "role": "nonword",
+  "snr_db": 37.900001525878906,
+  "dur": 13.12
+ },
+ {
+  "split": "train",
+  "id": "37M-Assessment-019B",
+  "speaker": "37M",
+  "role": "nonword",
+  "snr_db": 30.0,
+  "dur": 8.21
+ },
+ {
+  "split": "train",
+  "id": "37M-Assessment-020B",
+  "speaker": "37M",
+  "role": "nonword",
+  "snr_db": 26.100000381469727,
+  "dur": 9.73
+ },
+ {
+  "split": "train",
+  "id": "37M-Assessment-021B",
+  "speaker": "37M",
+  "role": "nonword",
+  "snr_db": 28.700000762939453,
+  "dur": 10.96
+ },
+ {
+  "split": "train",
+  "id": "37M-Assessment-022A",
+  "speaker": "37M",
+  "role": "primary",
+  "snr_db": 25.299999237060547,
+  "dur": 10.3
+ },
+ {
+  "split": "train",
+  "id": "37M-Assessment-023A",
+  "speaker": "37M",
+  "role": "primary",
+  "snr_db": 22.600000381469727,
+  "dur": 10.54
+ },
+ {
+  "split": "train",
+  "id": "37M-Assessment-024A",
+  "speaker": "37M",
+  "role": "primary",
+  "snr_db": 21.399999618530273,
+  "dur": 10.6
+ },
+ {
+  "split": "train",
+  "id": "37M-Assessment-025A",
+  "speaker": "37M",
+  "role": "primary",
+  "snr_db": 16.600000381469727,
+  "dur": 11.56
+ },
+ {
+  "split": "train",
+  "id": "37M-Assessment-026A",
+  "speaker": "37M",
+  "role": "primary",
+  "snr_db": 24.899999618530273,
+  "dur": 11.48
+ },
+ {
+  "split": "train",
+  "id": "37M-Assessment-027A",
+  "speaker": "37M",
+  "role": "primary",
+  "snr_db": 24.299999237060547,
+  "dur": 10.52
+ },
+ {
+  "split": "train",
+  "id": "37M-Assessment-028A",
+  "speaker": "37M",
+  "role": "primary",
+  "snr_db": 23.399999618530273,
+  "dur": 10.96
+ },
+ {
+  "split": "train",
+  "id": "37M-Assessment-029A",
+  "speaker": "37M",
+  "role": "primary",
+  "snr_db": 24.5,
+  "dur": 6.08
+ },
+ {
+  "split": "train",
+  "id": "37M-Assessment-030C",
+  "speaker": "37M",
+  "role": "primary",
+  "snr_db": 24.700000762939453,
+  "dur": 9.28
+ },
+ {
+  "split": "train",
+  "id": "37M-Assessment-031C",
+  "speaker": "37M",
+  "role": "primary",
+  "snr_db": 21.399999618530273,
+  "dur": 7.55
+ },
+ {
+  "split": "train",
+  "id": "37M-Assessment-032C",
+  "speaker": "37M",
+  "role": "primary",
+  "snr_db": 27.700000762939453,
+  "dur": 6.65
+ },
+ {
+  "split": "train",
+  "id": "37M-Assessment-033C",
+  "speaker": "37M",
+  "role": "primary",
+  "snr_db": 28.0,
+  "dur": 7.48
+ },
+ {
+  "split": "train",
+  "id": "37M-Assessment-034C",
+  "speaker": "37M",
+  "role": "primary",
+  "snr_db": 22.600000381469727,
+  "dur": 9.02
+ },
+ {
+  "split": "train",
+  "id": "37M-Assessment-035C",
+  "speaker": "37M",
+  "role": "primary",
+  "snr_db": 21.0,
+  "dur": 8.7
+ },
+ {
+  "split": "train",
+  "id": "37M-Assessment-036C",
+  "speaker": "37M",
+  "role": "primary",
+  "snr_db": 22.299999237060547,
+  "dur": 9.03
+ },
+ {
+  "split": "train",
+  "id": "37M-Assessment-037C",
+  "speaker": "37M",
+  "role": "primary",
+  "snr_db": 24.200000762939453,
+  "dur": 7.21
+ },
+ {
+  "split": "train",
+  "id": "37M-Assessment-038C",
+  "speaker": "37M",
+  "role": "primary",
+  "snr_db": 25.799999237060547,
+  "dur": 9.22
+ },
+ {
+  "split": "train",
+  "id": "37M-Assessment-039C",
+  "speaker": "37M",
+  "role": "primary",
+  "snr_db": 24.799999237060547,
+  "dur": 5.69
+ },
+ {
+  "split": "train",
+  "id": "37M-Assessment-040C",
+  "speaker": "37M",
+  "role": "primary",
+  "snr_db": 25.200000762939453,
+  "dur": 6.84
+ },
+ {
+  "split": "train",
+  "id": "37M-Assessment-041C",
+  "speaker": "37M",
+  "role": "primary",
+  "snr_db": 27.100000381469727,
+  "dur": 6.03
+ },
+ {
+  "split": "train",
+  "id": "37M-Assessment-042C",
+  "speaker": "37M",
+  "role": "primary",
+  "snr_db": 23.799999237060547,
+  "dur": 8.19
+ },
+ {
+  "split": "train",
+  "id": "37M-Assessment-043C",
+  "speaker": "37M",
+  "role": "primary",
+  "snr_db": 21.600000381469727,
+  "dur": 8.84
+ },
+ {
+  "split": "train",
+  "id": "39M-Assessment-003A",
+  "speaker": "39M",
+  "role": "primary",
+  "snr_db": 30.100000381469727,
+  "dur": 19.92
+ },
+ {
+  "split": "train",
+  "id": "39M-Assessment-004B",
+  "speaker": "39M",
+  "role": "nonword",
+  "snr_db": 28.200000762939453,
+  "dur": 12.06
+ },
+ {
+  "split": "train",
+  "id": "39M-Assessment-005B",
+  "speaker": "39M",
+  "role": "nonword",
+  "snr_db": 24.399999618530273,
+  "dur": 12.04
+ },
+ {
+  "split": "train",
+  "id": "39M-Assessment-006B",
+  "speaker": "39M",
+  "role": "nonword",
+  "snr_db": 34.400001525878906,
+  "dur": 15.22
+ },
+ {
+  "split": "train",
+  "id": "39M-Assessment-007B",
+  "speaker": "39M",
+  "role": "nonword",
+  "snr_db": 29.299999237060547,
+  "dur": 12.12
+ },
+ {
+  "split": "train",
+  "id": "39M-Assessment-008B",
+  "speaker": "39M",
+  "role": "nonword",
+  "snr_db": 28.299999237060547,
+  "dur": 15.34
+ },
+ {
+  "split": "train",
+  "id": "39M-Assessment-009B",
+  "speaker": "39M",
+  "role": "nonword",
+  "snr_db": 26.299999237060547,
+  "dur": 12.14
+ },
+ {
+  "split": "train",
+  "id": "39M-Assessment-010B",
+  "speaker": "39M",
+  "role": "nonword",
+  "snr_db": 33.79999923706055,
+  "dur": 12.28
+ },
+ {
+  "split": "train",
+  "id": "39M-Assessment-011B",
+  "speaker": "39M",
+  "role": "nonword",
+  "snr_db": 34.0,
+  "dur": 11.45
+ },
+ {
+  "split": "train",
+  "id": "39M-Assessment-012B",
+  "speaker": "39M",
+  "role": "nonword",
+  "snr_db": 27.100000381469727,
+  "dur": 12.61
+ },
+ {
+  "split": "train",
+  "id": "39M-Assessment-013B",
+  "speaker": "39M",
+  "role": "nonword",
+  "snr_db": 27.299999237060547,
+  "dur": 13.06
+ },
+ {
+  "split": "train",
+  "id": "39M-Assessment-014A",
+  "speaker": "39M",
+  "role": "primary",
+  "snr_db": 28.600000381469727,
+  "dur": 11.22
+ },
+ {
+  "split": "train",
+  "id": "39M-Assessment-015B",
+  "speaker": "39M",
+  "role": "nonword",
+  "snr_db": 28.600000381469727,
+  "dur": 12.6
+ },
+ {
+  "split": "train",
+  "id": "39M-Assessment-016B",
+  "speaker": "39M",
+  "role": "nonword",
+  "snr_db": 33.0,
+  "dur": 10.94
+ },
+ {
+  "split": "train",
+  "id": "39M-Assessment-017B",
+  "speaker": "39M",
+  "role": "nonword",
+  "snr_db": 27.5,
+  "dur": 11.49
+ },
+ {
+  "split": "train",
+  "id": "39M-Assessment-018B",
+  "speaker": "39M",
+  "role": "nonword",
+  "snr_db": 35.70000076293945,
+  "dur": 9.83
+ },
+ {
+  "split": "train",
+  "id": "39M-Assessment-019B",
+  "speaker": "39M",
+  "role": "nonword",
+  "snr_db": 31.899999618530273,
+  "dur": 10.5
+ },
+ {
+  "split": "train",
+  "id": "39M-Assessment-020B",
+  "speaker": "39M",
+  "role": "nonword",
+  "snr_db": 28.700000762939453,
+  "dur": 10.89
+ },
+ {
+  "split": "train",
+  "id": "39M-Assessment-021B",
+  "speaker": "39M",
+  "role": "nonword",
+  "snr_db": 34.20000076293945,
+  "dur": 11.17
+ },
+ {
+  "split": "train",
+  "id": "39M-Assessment-022B",
+  "speaker": "39M",
+  "role": "nonword",
+  "snr_db": 29.200000762939453,
+  "dur": 10.99
+ },
+ {
+  "split": "train",
+  "id": "39M-Assessment-023A",
+  "speaker": "39M",
+  "role": "primary",
+  "snr_db": 31.700000762939453,
+  "dur": 10.38
+ },
+ {
+  "split": "train",
+  "id": "39M-Assessment-024A",
+  "speaker": "39M",
+  "role": "primary",
+  "snr_db": 24.799999237060547,
+  "dur": 11.15
+ },
+ {
+  "split": "train",
+  "id": "39M-Assessment-025A",
+  "speaker": "39M",
+  "role": "primary",
+  "snr_db": 27.0,
+  "dur": 11.25
+ },
+ {
+  "split": "train",
+  "id": "39M-Assessment-026A",
+  "speaker": "39M",
+  "role": "primary",
+  "snr_db": 24.600000381469727,
+  "dur": 12.18
+ },
+ {
+  "split": "train",
+  "id": "39M-Assessment-027A",
+  "speaker": "39M",
+  "role": "primary",
+  "snr_db": 27.799999237060547,
+  "dur": 11.61
+ },
+ {
+  "split": "train",
+  "id": "39M-Assessment-028A",
+  "speaker": "39M",
+  "role": "primary",
+  "snr_db": 30.399999618530273,
+  "dur": 11.42
+ },
+ {
+  "split": "train",
+  "id": "39M-Assessment-029A",
+  "speaker": "39M",
+  "role": "primary",
+  "snr_db": 30.700000762939453,
+  "dur": 11.9
+ },
+ {
+  "split": "train",
+  "id": "39M-Assessment-030A",
+  "speaker": "39M",
+  "role": "primary",
+  "snr_db": 25.700000762939453,
+  "dur": 7.4
+ },
+ {
+  "split": "train",
+  "id": "39M-Assessment-031C",
+  "speaker": "39M",
+  "role": "primary",
+  "snr_db": 28.200000762939453,
+  "dur": 9.14
+ },
+ {
+  "split": "train",
+  "id": "39M-Assessment-032C",
+  "speaker": "39M",
+  "role": "primary",
+  "snr_db": 29.200000762939453,
+  "dur": 10.47
+ },
+ {
+  "split": "train",
+  "id": "39M-Assessment-033C",
+  "speaker": "39M",
+  "role": "primary",
+  "snr_db": 29.899999618530273,
+  "dur": 6.57
+ },
+ {
+  "split": "train",
+  "id": "39M-Assessment-034C",
+  "speaker": "39M",
+  "role": "primary",
+  "snr_db": 28.600000381469727,
+  "dur": 7.51
+ },
+ {
+  "split": "train",
+  "id": "39M-Assessment-035C",
+  "speaker": "39M",
+  "role": "primary",
+  "snr_db": 26.600000381469727,
+  "dur": 7.87
+ },
+ {
+  "split": "train",
+  "id": "39M-Assessment-036C",
+  "speaker": "39M",
+  "role": "primary",
+  "snr_db": 27.399999618530273,
+  "dur": 9.72
+ },
+ {
+  "split": "train",
+  "id": "39M-Assessment-037C",
+  "speaker": "39M",
+  "role": "primary",
+  "snr_db": 31.299999237060547,
+  "dur": 8.13
+ },
+ {
+  "split": "train",
+  "id": "39M-Assessment-038C",
+  "speaker": "39M",
+  "role": "primary",
+  "snr_db": 25.799999237060547,
+  "dur": 7.65
+ },
+ {
+  "split": "train",
+  "id": "39M-Assessment-039C",
+  "speaker": "39M",
+  "role": "primary",
+  "snr_db": 27.399999618530273,
+  "dur": 9.71
+ },
+ {
+  "split": "train",
+  "id": "39M-Assessment-040C",
+  "speaker": "39M",
+  "role": "primary",
+  "snr_db": 29.299999237060547,
+  "dur": 6.65
+ },
+ {
+  "split": "train",
+  "id": "39M-Assessment-041C",
+  "speaker": "39M",
+  "role": "primary",
+  "snr_db": 27.0,
+  "dur": 7.78
+ },
+ {
+  "split": "train",
+  "id": "39M-Assessment-042C",
+  "speaker": "39M",
+  "role": "primary",
+  "snr_db": 22.799999237060547,
+  "dur": 6.39
+ },
+ {
+  "split": "train",
+  "id": "39M-Assessment-043C",
+  "speaker": "39M",
+  "role": "primary",
+  "snr_db": 28.100000381469727,
+  "dur": 8.07
+ },
+ {
+  "split": "train",
+  "id": "39M-Assessment-044C",
+  "speaker": "39M",
+  "role": "primary",
+  "snr_db": 25.899999618530273,
+  "dur": 10.05
+ },
+ {
+  "split": "train",
+  "id": "39M-Assessment-047B",
+  "speaker": "39M",
+  "role": "nonword",
+  "snr_db": 24.799999237060547,
+  "dur": 13.28
+ },
+ {
+  "split": "train",
+  "id": "39M-Assessment-048B",
+  "speaker": "39M",
+  "role": "nonword",
+  "snr_db": 28.399999618530273,
+  "dur": 10.9
+ },
+ {
+  "split": "train",
+  "id": "39M-Assessment-049B",
+  "speaker": "39M",
+  "role": "nonword",
+  "snr_db": 27.299999237060547,
+  "dur": 11.13
+ },
+ {
+  "split": "train",
+  "id": "39M-Assessment-050B",
+  "speaker": "39M",
+  "role": "nonword",
+  "snr_db": 28.899999618530273,
+  "dur": 9.38
+ },
+ {
+  "split": "train",
+  "id": "39M-Assessment-051C",
+  "speaker": "39M",
+  "role": "primary",
+  "snr_db": 28.600000381469727,
+  "dur": 7.62
+ },
+ {
+  "split": "train",
+  "id": "39M-Assessment-052C",
+  "speaker": "39M",
+  "role": "primary",
+  "snr_db": 30.0,
+  "dur": 8.13
+ },
+ {
+  "split": "train",
+  "id": "39M-Assessment-053C",
+  "speaker": "39M",
+  "role": "primary",
+  "snr_db": 31.5,
+  "dur": 7.52
+ },
+ {
+  "split": "train",
+  "id": "39M-Assessment-054C",
+  "speaker": "39M",
+  "role": "primary",
+  "snr_db": 27.799999237060547,
+  "dur": 8.37
+ },
+ {
+  "split": "train",
+  "id": "39M-Assessment-055C",
+  "speaker": "39M",
+  "role": "primary",
+  "snr_db": 29.0,
+  "dur": 10.03
+ },
+ {
+  "split": "train",
+  "id": "39M-Assessment-056C",
+  "speaker": "39M",
+  "role": "primary",
+  "snr_db": 32.099998474121094,
+  "dur": 8.94
+ },
+ {
+  "split": "val",
+  "id": "09M-Assessment-001C",
+  "speaker": "09M",
+  "role": "primary",
+  "snr_db": 25.200000762939453,
+  "dur": 7.57
+ },
+ {
+  "split": "val",
+  "id": "09M-Assessment-002C",
+  "speaker": "09M",
+  "role": "primary",
+  "snr_db": 24.299999237060547,
+  "dur": 7.72
+ },
+ {
+  "split": "val",
+  "id": "09M-Assessment-003C",
+  "speaker": "09M",
+  "role": "primary",
+  "snr_db": 26.700000762939453,
+  "dur": 6.87
+ },
+ {
+  "split": "val",
+  "id": "09M-Assessment-004C",
+  "speaker": "09M",
+  "role": "primary",
+  "snr_db": 23.399999618530273,
+  "dur": 6.72
+ },
+ {
+  "split": "val",
+  "id": "09M-Assessment-005C",
+  "speaker": "09M",
+  "role": "primary",
+  "snr_db": 26.899999618530273,
+  "dur": 6.47
+ },
+ {
+  "split": "val",
+  "id": "09M-Assessment-006C",
+  "speaker": "09M",
+  "role": "primary",
+  "snr_db": 25.5,
+  "dur": 6.56
+ },
+ {
+  "split": "val",
+  "id": "09M-Assessment-007C",
+  "speaker": "09M",
+  "role": "primary",
+  "snr_db": 27.100000381469727,
+  "dur": 7.09
+ },
+ {
+  "split": "val",
+  "id": "09M-Assessment-008C",
+  "speaker": "09M",
+  "role": "primary",
+  "snr_db": 24.399999618530273,
+  "dur": 6.37
+ },
+ {
+  "split": "val",
+  "id": "09M-Assessment-009C",
+  "speaker": "09M",
+  "role": "primary",
+  "snr_db": 23.600000381469727,
+  "dur": 8.64
+ },
+ {
+  "split": "val",
+  "id": "09M-Assessment-010C",
+  "speaker": "09M",
+  "role": "primary",
+  "snr_db": 25.100000381469727,
+  "dur": 10.59
+ },
+ {
+  "split": "val",
+  "id": "09M-Assessment-013B",
+  "speaker": "09M",
+  "role": "nonword",
+  "snr_db": 24.0,
+  "dur": 3.96
+ },
+ {
+  "split": "val",
+  "id": "09M-Assessment-014B",
+  "speaker": "09M",
+  "role": "nonword",
+  "snr_db": 0.800000011920929,
+  "dur": 11.68
+ },
+ {
+  "split": "val",
+  "id": "09M-Assessment-015B",
+  "speaker": "09M",
+  "role": "nonword",
+  "snr_db": 0.699999988079071,
+  "dur": 11.92
+ },
+ {
+  "split": "val",
+  "id": "09M-Assessment-016B",
+  "speaker": "09M",
+  "role": "nonword",
+  "snr_db": 0.699999988079071,
+  "dur": 12.42
+ },
+ {
+  "split": "val",
+  "id": "09M-Assessment-017C",
+  "speaker": "09M",
+  "role": "primary",
+  "snr_db": 26.399999618530273,
+  "dur": 7.35
+ },
+ {
+  "split": "val",
+  "id": "09M-Assessment-018C",
+  "speaker": "09M",
+  "role": "primary",
+  "snr_db": 24.5,
+  "dur": 8.45
+ },
+ {
+  "split": "val",
+  "id": "09M-Assessment-019C",
+  "speaker": "09M",
+  "role": "primary",
+  "snr_db": 23.200000762939453,
+  "dur": 6.94
+ },
+ {
+  "split": "val",
+  "id": "09M-Assessment-020C",
+  "speaker": "09M",
+  "role": "primary",
+  "snr_db": 25.600000381469727,
+  "dur": 6.76
+ },
+ {
+  "split": "val",
+  "id": "09M-Assessment-021C",
+  "speaker": "09M",
+  "role": "primary",
+  "snr_db": 22.399999618530273,
+  "dur": 7.85
+ },
+ {
+  "split": "val",
+  "id": "09M-Assessment-022C",
+  "speaker": "09M",
+  "role": "primary",
+  "snr_db": 25.0,
+  "dur": 10.53
+ },
+ {
+  "split": "val",
+  "id": "09M-Assessment-025A",
+  "speaker": "09M",
+  "role": "primary",
+  "snr_db": 0.800000011920929,
+  "dur": 12.62
+ },
+ {
+  "split": "val",
+  "id": "09M-Assessment-026B",
+  "speaker": "09M",
+  "role": "nonword",
+  "snr_db": 24.799999237060547,
+  "dur": 11.74
+ },
+ {
+  "split": "val",
+  "id": "09M-Assessment-027B",
+  "speaker": "09M",
+  "role": "nonword",
+  "snr_db": 25.200000762939453,
+  "dur": 7.78
+ },
+ {
+  "split": "val",
+  "id": "09M-Assessment-028B",
+  "speaker": "09M",
+  "role": "nonword",
+  "snr_db": 28.299999237060547,
+  "dur": 8.05
+ },
+ {
+  "split": "val",
+  "id": "09M-Assessment-029B",
+  "speaker": "09M",
+  "role": "nonword",
+  "snr_db": 21.100000381469727,
+  "dur": 10.84
+ },
+ {
+  "split": "val",
+  "id": "09M-Assessment-030B",
+  "speaker": "09M",
+  "role": "nonword",
+  "snr_db": 23.600000381469727,
+  "dur": 10.4
+ },
+ {
+  "split": "val",
+  "id": "09M-Assessment-031B",
+  "speaker": "09M",
+  "role": "nonword",
+  "snr_db": 17.899999618530273,
+  "dur": 10.08
+ },
+ {
+  "split": "val",
+  "id": "09M-Assessment-032B",
+  "speaker": "09M",
+  "role": "nonword",
+  "snr_db": 25.200000762939453,
+  "dur": 9.3
+ },
+ {
+  "split": "val",
+  "id": "09M-Assessment-033B",
+  "speaker": "09M",
+  "role": "nonword",
+  "snr_db": 23.899999618530273,
+  "dur": 8.22
+ },
+ {
+  "split": "val",
+  "id": "09M-Assessment-034B",
+  "speaker": "09M",
+  "role": "nonword",
+  "snr_db": 26.0,
+  "dur": 8.88
+ },
+ {
+  "split": "val",
+  "id": "09M-Assessment-035B",
+  "speaker": "09M",
+  "role": "nonword",
+  "snr_db": 25.299999237060547,
+  "dur": 8.01
+ },
+ {
+  "split": "val",
+  "id": "09M-Assessment-036A",
+  "speaker": "09M",
+  "role": "primary",
+  "snr_db": 33.099998474121094,
+  "dur": 7.17
+ },
+ {
+  "split": "val",
+  "id": "09M-Assessment-037B",
+  "speaker": "09M",
+  "role": "nonword",
+  "snr_db": 29.799999237060547,
+  "dur": 8.41
+ },
+ {
+  "split": "val",
+  "id": "09M-Assessment-038B",
+  "speaker": "09M",
+  "role": "nonword",
+  "snr_db": 23.899999618530273,
+  "dur": 8.72
+ },
+ {
+  "split": "val",
+  "id": "09M-Assessment-039B",
+  "speaker": "09M",
+  "role": "nonword",
+  "snr_db": 28.799999237060547,
+  "dur": 8.81
+ },
+ {
+  "split": "val",
+  "id": "09M-Assessment-040B",
+  "speaker": "09M",
+  "role": "nonword",
+  "snr_db": 29.0,
+  "dur": 10.84
+ },
+ {
+  "split": "val",
+  "id": "09M-Assessment-041B",
+  "speaker": "09M",
+  "role": "nonword",
+  "snr_db": 25.0,
+  "dur": 9.21
+ },
+ {
+  "split": "val",
+  "id": "09M-Assessment-042B",
+  "speaker": "09M",
+  "role": "nonword",
+  "snr_db": 31.600000381469727,
+  "dur": 9.64
+ },
+ {
+  "split": "val",
+  "id": "09M-Assessment-043B",
+  "speaker": "09M",
+  "role": "nonword",
+  "snr_db": 24.600000381469727,
+  "dur": 9.37
+ },
+ {
+  "split": "val",
+  "id": "09M-Assessment-044B",
+  "speaker": "09M",
+  "role": "nonword",
+  "snr_db": 28.299999237060547,
+  "dur": 10.31
+ },
+ {
+  "split": "val",
+  "id": "09M-Assessment-045B",
+  "speaker": "09M",
+  "role": "nonword",
+  "snr_db": 30.399999618530273,
+  "dur": 8.79
+ },
+ {
+  "split": "val",
+  "id": "09M-Assessment-046A",
+  "speaker": "09M",
+  "role": "primary",
+  "snr_db": 28.100000381469727,
+  "dur": 10.92
+ },
+ {
+  "split": "val",
+  "id": "09M-Assessment-047A",
+  "speaker": "09M",
+  "role": "primary",
+  "snr_db": 27.700000762939453,
+  "dur": 10.36
+ },
+ {
+  "split": "val",
+  "id": "09M-Assessment-048A",
+  "speaker": "09M",
+  "role": "primary",
+  "snr_db": 28.299999237060547,
+  "dur": 12.54
+ },
+ {
+  "split": "val",
+  "id": "09M-Assessment-049A",
+  "speaker": "09M",
+  "role": "primary",
+  "snr_db": 22.899999618530273,
+  "dur": 10.9
+ },
+ {
+  "split": "val",
+  "id": "09M-Assessment-050A",
+  "speaker": "09M",
+  "role": "primary",
+  "snr_db": 26.399999618530273,
+  "dur": 24.76
+ },
+ {
+  "split": "val",
+  "id": "09M-Assessment-051A",
+  "speaker": "09M",
+  "role": "primary",
+  "snr_db": 25.600000381469727,
+  "dur": 11.03
+ },
+ {
+  "split": "val",
+  "id": "09M-Assessment-052A",
+  "speaker": "09M",
+  "role": "primary",
+  "snr_db": 23.0,
+  "dur": 16.34
+ },
+ {
+  "split": "val",
+  "id": "09M-Assessment-053A",
+  "speaker": "09M",
+  "role": "primary",
+  "snr_db": 19.0,
+  "dur": 5.92
+ },
+ {
+  "split": "val",
+  "id": "09M-Assessment-054C",
+  "speaker": "09M",
+  "role": "primary",
+  "snr_db": 24.200000762939453,
+  "dur": 7.99
+ },
+ {
+  "split": "val",
+  "id": "09M-Assessment-055C",
+  "speaker": "09M",
+  "role": "primary",
+  "snr_db": 20.700000762939453,
+  "dur": 7.41
+ },
+ {
+  "split": "val",
+  "id": "09M-Assessment-056C",
+  "speaker": "09M",
+  "role": "primary",
+  "snr_db": 22.700000762939453,
+  "dur": 6.43
+ },
+ {
+  "split": "val",
+  "id": "09M-Assessment-057C",
+  "speaker": "09M",
+  "role": "primary",
+  "snr_db": 22.899999618530273,
+  "dur": 7.09
+ },
+ {
+  "split": "val",
+  "id": "09M-Assessment-058C",
+  "speaker": "09M",
+  "role": "primary",
+  "snr_db": 26.899999618530273,
+  "dur": 8.48
+ },
+ {
+  "split": "val",
+  "id": "12F-Assessment-002A",
+  "speaker": "12F",
+  "role": "primary",
+  "snr_db": 21.299999237060547,
+  "dur": 8.31
+ },
+ {
+  "split": "val",
+  "id": "12F-Assessment-003B",
+  "speaker": "12F",
+  "role": "nonword",
+  "snr_db": 24.0,
+  "dur": 13.72
+ },
+ {
+  "split": "val",
+  "id": "12F-Assessment-004B",
+  "speaker": "12F",
+  "role": "nonword",
+  "snr_db": 21.200000762939453,
+  "dur": 11.84
+ },
+ {
+  "split": "val",
+  "id": "12F-Assessment-005B",
+  "speaker": "12F",
+  "role": "nonword",
+  "snr_db": 21.799999237060547,
+  "dur": 11.23
+ },
+ {
+  "split": "val",
+  "id": "12F-Assessment-006B",
+  "speaker": "12F",
+  "role": "nonword",
+  "snr_db": 32.20000076293945,
+  "dur": 9.66
+ },
+ {
+  "split": "val",
+  "id": "12F-Assessment-007B",
+  "speaker": "12F",
+  "role": "nonword",
+  "snr_db": 31.399999618530273,
+  "dur": 7.17
+ },
+ {
+  "split": "val",
+  "id": "12F-Assessment-008B",
+  "speaker": "12F",
+  "role": "nonword",
+  "snr_db": 30.200000762939453,
+  "dur": 23.22
+ },
+ {
+  "split": "val",
+  "id": "12F-Assessment-009B",
+  "speaker": "12F",
+  "role": "nonword",
+  "snr_db": 25.899999618530273,
+  "dur": 13.47
+ },
+ {
+  "split": "val",
+  "id": "12F-Assessment-010B",
+  "speaker": "12F",
+  "role": "nonword",
+  "snr_db": 17.899999618530273,
+  "dur": 9.44
+ },
+ {
+  "split": "val",
+  "id": "12F-Assessment-011B",
+  "speaker": "12F",
+  "role": "nonword",
+  "snr_db": 14.5,
+  "dur": 6.35
+ },
+ {
+  "split": "val",
+  "id": "12F-Assessment-012B",
+  "speaker": "12F",
+  "role": "nonword",
+  "snr_db": 18.899999618530273,
+  "dur": 21.57
+ },
+ {
+  "split": "val",
+  "id": "12F-Assessment-013B",
+  "speaker": "12F",
+  "role": "nonword",
+  "snr_db": 26.799999237060547,
+  "dur": 8.36
+ },
+ {
+  "split": "val",
+  "id": "12F-Assessment-014B",
+  "speaker": "12F",
+  "role": "nonword",
+  "snr_db": 27.600000381469727,
+  "dur": 8.3
+ },
+ {
+  "split": "val",
+  "id": "12F-Assessment-015A",
+  "speaker": "12F",
+  "role": "primary",
+  "snr_db": 37.400001525878906,
+  "dur": 13.2
+ },
+ {
+  "split": "val",
+  "id": "12F-Assessment-016B",
+  "speaker": "12F",
+  "role": "nonword",
+  "snr_db": 38.599998474121094,
+  "dur": 28.49
+ },
+ {
+  "split": "val",
+  "id": "12F-Assessment-017B",
+  "speaker": "12F",
+  "role": "nonword",
+  "snr_db": 29.100000381469727,
+  "dur": 14.5
+ },
+ {
+  "split": "val",
+  "id": "12F-Assessment-018B",
+  "speaker": "12F",
+  "role": "nonword",
+  "snr_db": 31.399999618530273,
+  "dur": 4.77
+ },
+ {
+  "split": "val",
+  "id": "12F-Assessment-019B",
+  "speaker": "12F",
+  "role": "nonword",
+  "snr_db": 34.900001525878906,
+  "dur": 19.4
+ },
+ {
+  "split": "val",
+  "id": "12F-Assessment-020B",
+  "speaker": "12F",
+  "role": "nonword",
+  "snr_db": 20.799999237060547,
+  "dur": 9.57
+ },
+ {
+  "split": "val",
+  "id": "12F-Assessment-021B",
+  "speaker": "12F",
+  "role": "nonword",
+  "snr_db": 30.200000762939453,
+  "dur": 8.52
+ },
+ {
+  "split": "val",
+  "id": "12F-Assessment-022B",
+  "speaker": "12F",
+  "role": "nonword",
+  "snr_db": 26.100000381469727,
+  "dur": 17.52
+ },
+ {
+  "split": "val",
+  "id": "12F-Assessment-023B",
+  "speaker": "12F",
+  "role": "nonword",
+  "snr_db": 28.100000381469727,
+  "dur": 22.35
+ },
+ {
+  "split": "val",
+  "id": "12F-Assessment-024A",
+  "speaker": "12F",
+  "role": "primary",
+  "snr_db": 25.5,
+  "dur": 21.92
+ },
+ {
+  "split": "val",
+  "id": "12F-Assessment-025A",
+  "speaker": "12F",
+  "role": "primary",
+  "snr_db": 27.100000381469727,
+  "dur": 10.79
+ },
+ {
+  "split": "val",
+  "id": "12F-Assessment-026A",
+  "speaker": "12F",
+  "role": "primary",
+  "snr_db": 27.600000381469727,
+  "dur": 34.82
+ },
+ {
+  "split": "val",
+  "id": "12F-Assessment-027A",
+  "speaker": "12F",
+  "role": "primary",
+  "snr_db": 25.0,
+  "dur": 12.99
+ },
+ {
+  "split": "val",
+  "id": "12F-Assessment-028A",
+  "speaker": "12F",
+  "role": "primary",
+  "snr_db": 36.5,
+  "dur": 9.66
+ },
+ {
+  "split": "val",
+  "id": "12F-Assessment-029A",
+  "speaker": "12F",
+  "role": "primary",
+  "snr_db": 26.0,
+  "dur": 15.19
+ },
+ {
+  "split": "val",
+  "id": "12F-Assessment-030A",
+  "speaker": "12F",
+  "role": "primary",
+  "snr_db": 23.899999618530273,
+  "dur": 11.09
+ },
+ {
+  "split": "val",
+  "id": "12F-Assessment-031A",
+  "speaker": "12F",
+  "role": "primary",
+  "snr_db": 31.399999618530273,
+  "dur": 11.24
+ },
+ {
+  "split": "val",
+  "id": "12F-Assessment-032A",
+  "speaker": "12F",
+  "role": "primary",
+  "snr_db": 25.700000762939453,
+  "dur": 9.22
+ },
+ {
+  "split": "val",
+  "id": "12F-Assessment-033C",
+  "speaker": "12F",
+  "role": "primary",
+  "snr_db": 25.0,
+  "dur": 9.93
+ },
+ {
+  "split": "val",
+  "id": "12F-Assessment-034C",
+  "speaker": "12F",
+  "role": "primary",
+  "snr_db": 23.799999237060547,
+  "dur": 5.27
+ },
+ {
+  "split": "val",
+  "id": "12F-Assessment-035C",
+  "speaker": "12F",
+  "role": "primary",
+  "snr_db": 22.700000762939453,
+  "dur": 5.15
+ },
+ {
+  "split": "val",
+  "id": "12F-Assessment-036C",
+  "speaker": "12F",
+  "role": "primary",
+  "snr_db": 25.799999237060547,
+  "dur": 5.07
+ },
+ {
+  "split": "val",
+  "id": "12F-Assessment-037C",
+  "speaker": "12F",
+  "role": "primary",
+  "snr_db": 26.600000381469727,
+  "dur": 5.22
+ },
+ {
+  "split": "val",
+  "id": "12F-Assessment-038C",
+  "speaker": "12F",
+  "role": "primary",
+  "snr_db": 29.600000381469727,
+  "dur": 13.61
+ },
+ {
+  "split": "val",
+  "id": "12F-Assessment-039C",
+  "speaker": "12F",
+  "role": "primary",
+  "snr_db": 31.700000762939453,
+  "dur": 6.49
+ },
+ {
+  "split": "val",
+  "id": "12F-Assessment-040C",
+  "speaker": "12F",
+  "role": "primary",
+  "snr_db": 31.799999237060547,
+  "dur": 8.54
+ },
+ {
+  "split": "val",
+  "id": "12F-Assessment-041C",
+  "speaker": "12F",
+  "role": "primary",
+  "snr_db": 30.799999237060547,
+  "dur": 15.06
+ },
+ {
+  "split": "val",
+  "id": "12F-Assessment-042C",
+  "speaker": "12F",
+  "role": "primary",
+  "snr_db": 31.799999237060547,
+  "dur": 5.94
+ },
+ {
+  "split": "val",
+  "id": "12F-Assessment-043C",
+  "speaker": "12F",
+  "role": "primary",
+  "snr_db": 31.799999237060547,
+  "dur": 7.53
+ },
+ {
+  "split": "val",
+  "id": "12F-Assessment-044C",
+  "speaker": "12F",
+  "role": "primary",
+  "snr_db": 31.299999237060547,
+  "dur": 6.42
+ },
+ {
+  "split": "val",
+  "id": "12F-Assessment-045C",
+  "speaker": "12F",
+  "role": "primary",
+  "snr_db": 23.100000381469727,
+  "dur": 2.6
+ },
+ {
+  "split": "val",
+  "id": "12F-Assessment-046C",
+  "speaker": "12F",
+  "role": "primary",
+  "snr_db": 28.700000762939453,
+  "dur": 10.3
+ },
+ {
+  "split": "val",
+  "id": "12F-Assessment-049B",
+  "speaker": "12F",
+  "role": "nonword",
+  "snr_db": 29.899999618530273,
+  "dur": 25.04
+ },
+ {
+  "split": "val",
+  "id": "12F-Assessment-050B",
+  "speaker": "12F",
+  "role": "nonword",
+  "snr_db": 36.20000076293945,
+  "dur": 14.71
+ },
+ {
+  "split": "val",
+  "id": "12F-Assessment-051B",
+  "speaker": "12F",
+  "role": "nonword",
+  "snr_db": 22.5,
+  "dur": 16.47
+ },
+ {
+  "split": "val",
+  "id": "12F-Assessment-052C",
+  "speaker": "12F",
+  "role": "primary",
+  "snr_db": 34.79999923706055,
+  "dur": 10.8
+ },
+ {
+  "split": "val",
+  "id": "12F-Assessment-053C",
+  "speaker": "12F",
+  "role": "primary",
+  "snr_db": 27.5,
+  "dur": 6.11
+ },
+ {
+  "split": "val",
+  "id": "12F-Assessment-054C",
+  "speaker": "12F",
+  "role": "primary",
+  "snr_db": 29.899999618530273,
+  "dur": 6.68
+ },
+ {
+  "split": "val",
+  "id": "12F-Assessment-055C",
+  "speaker": "12F",
+  "role": "primary",
+  "snr_db": 27.799999237060547,
+  "dur": 5.54
+ },
+ {
+  "split": "val",
+  "id": "12F-Assessment-056C",
+  "speaker": "12F",
+  "role": "primary",
+  "snr_db": 27.0,
+  "dur": 5.58
+ },
+ {
+  "split": "val",
+  "id": "12F-Assessment-057C",
+  "speaker": "12F",
+  "role": "primary",
+  "snr_db": 24.299999237060547,
+  "dur": 8.02
+ },
+ {
+  "split": "val",
+  "id": "12F-Assessment-058C",
+  "speaker": "12F",
+  "role": "primary",
+  "snr_db": 28.100000381469727,
+  "dur": 8.9
+ },
+ {
+  "split": "val",
+  "id": "14F-Assessment-001A",
+  "speaker": "14F",
+  "role": "primary",
+  "snr_db": 0.800000011920929,
+  "dur": 11.04
+ },
+ {
+  "split": "val",
+  "id": "14F-Assessment-002B",
+  "speaker": "14F",
+  "role": "nonword",
+  "snr_db": 24.299999237060547,
+  "dur": 8.88
+ },
+ {
+  "split": "val",
+  "id": "14F-Assessment-003B",
+  "speaker": "14F",
+  "role": "nonword",
+  "snr_db": 26.399999618530273,
+  "dur": 7.73
+ },
+ {
+  "split": "val",
+  "id": "14F-Assessment-004B",
+  "speaker": "14F",
+  "role": "nonword",
+  "snr_db": 26.399999618530273,
+  "dur": 7.73
+ },
+ {
+  "split": "val",
+  "id": "14F-Assessment-005B",
+  "speaker": "14F",
+  "role": "nonword",
+  "snr_db": 24.600000381469727,
+  "dur": 9.06
+ },
+ {
+  "split": "val",
+  "id": "14F-Assessment-006B",
+  "speaker": "14F",
+  "role": "nonword",
+  "snr_db": 28.0,
+  "dur": 8.36
+ },
+ {
+  "split": "val",
+  "id": "14F-Assessment-007B",
+  "speaker": "14F",
+  "role": "nonword",
+  "snr_db": 25.700000762939453,
+  "dur": 9.2
+ },
+ {
+  "split": "val",
+  "id": "14F-Assessment-008B",
+  "speaker": "14F",
+  "role": "nonword",
+  "snr_db": 27.899999618530273,
+  "dur": 9.39
+ },
+ {
+  "split": "val",
+  "id": "14F-Assessment-009B",
+  "speaker": "14F",
+  "role": "nonword",
+  "snr_db": 25.100000381469727,
+  "dur": 8.66
+ },
+ {
+  "split": "val",
+  "id": "14F-Assessment-010B",
+  "speaker": "14F",
+  "role": "nonword",
+  "snr_db": 25.0,
+  "dur": 8.82
+ },
+ {
+  "split": "val",
+  "id": "14F-Assessment-011B",
+  "speaker": "14F",
+  "role": "nonword",
+  "snr_db": 25.700000762939453,
+  "dur": 8.24
+ },
+ {
+  "split": "val",
+  "id": "14F-Assessment-012A",
+  "speaker": "14F",
+  "role": "primary",
+  "snr_db": 29.700000762939453,
+  "dur": 8.1
+ },
+ {
+  "split": "val",
+  "id": "14F-Assessment-013B",
+  "speaker": "14F",
+  "role": "nonword",
+  "snr_db": 28.299999237060547,
+  "dur": 7.92
+ },
+ {
+  "split": "val",
+  "id": "14F-Assessment-014B",
+  "speaker": "14F",
+  "role": "nonword",
+  "snr_db": 28.299999237060547,
+  "dur": 7.92
+ },
+ {
+  "split": "val",
+  "id": "14F-Assessment-015B",
+  "speaker": "14F",
+  "role": "nonword",
+  "snr_db": 23.0,
+  "dur": 8.2
+ },
+ {
+  "split": "val",
+  "id": "14F-Assessment-016B",
+  "speaker": "14F",
+  "role": "nonword",
+  "snr_db": 29.5,
+  "dur": 8.37
+ },
+ {
+  "split": "val",
+  "id": "14F-Assessment-017B",
+  "speaker": "14F",
+  "role": "nonword",
+  "snr_db": 28.100000381469727,
+  "dur": 8.77
+ },
+ {
+  "split": "val",
+  "id": "14F-Assessment-018B",
+  "speaker": "14F",
+  "role": "nonword",
+  "snr_db": 23.899999618530273,
+  "dur": 7.01
+ },
+ {
+  "split": "val",
+  "id": "14F-Assessment-019B",
+  "speaker": "14F",
+  "role": "nonword",
+  "snr_db": 26.200000762939453,
+  "dur": 7.91
+ },
+ {
+  "split": "val",
+  "id": "14F-Assessment-020B",
+  "speaker": "14F",
+  "role": "nonword",
+  "snr_db": 22.799999237060547,
+  "dur": 8.07
+ },
+ {
+  "split": "val",
+  "id": "14F-Assessment-021A",
+  "speaker": "14F",
+  "role": "primary",
+  "snr_db": 19.700000762939453,
+  "dur": 5.22
+ },
+ {
+  "split": "val",
+  "id": "14F-Assessment-022A",
+  "speaker": "14F",
+  "role": "primary",
+  "snr_db": 19.700000762939453,
+  "dur": 5.22
+ },
+ {
+  "split": "val",
+  "id": "14F-Assessment-023A",
+  "speaker": "14F",
+  "role": "primary",
+  "snr_db": 15.899999618530273,
+  "dur": 12.36
+ },
+ {
+  "split": "val",
+  "id": "14F-Assessment-024A",
+  "speaker": "14F",
+  "role": "primary",
+  "snr_db": 17.600000381469727,
+  "dur": 7.64
+ },
+ {
+  "split": "val",
+  "id": "14F-Assessment-025A",
+  "speaker": "14F",
+  "role": "primary",
+  "snr_db": 18.399999618530273,
+  "dur": 7.89
+ },
+ {
+  "split": "val",
+  "id": "14F-Assessment-026A",
+  "speaker": "14F",
+  "role": "primary",
+  "snr_db": 19.600000381469727,
+  "dur": 6.69
+ },
+ {
+  "split": "val",
+  "id": "14F-Assessment-027A",
+  "speaker": "14F",
+  "role": "primary",
+  "snr_db": 18.5,
+  "dur": 9.93
+ },
+ {
+  "split": "val",
+  "id": "14F-Assessment-028A",
+  "speaker": "14F",
+  "role": "primary",
+  "snr_db": 20.299999237060547,
+  "dur": 6.63
+ },
+ {
+  "split": "val",
+  "id": "14F-Assessment-029A",
+  "speaker": "14F",
+  "role": "primary",
+  "snr_db": 20.100000381469727,
+  "dur": 7.65
+ },
+ {
+  "split": "val",
+  "id": "14F-Assessment-030C",
+  "speaker": "14F",
+  "role": "primary",
+  "snr_db": 21.799999237060547,
+  "dur": 4.44
+ },
+ {
+  "split": "val",
+  "id": "14F-Assessment-031C",
+  "speaker": "14F",
+  "role": "primary",
+  "snr_db": 21.799999237060547,
+  "dur": 4.44
+ },
+ {
+  "split": "val",
+  "id": "14F-Assessment-032C",
+  "speaker": "14F",
+  "role": "primary",
+  "snr_db": 21.299999237060547,
+  "dur": 4.39
+ },
+ {
+  "split": "val",
+  "id": "14F-Assessment-033C",
+  "speaker": "14F",
+  "role": "primary",
+  "snr_db": 21.799999237060547,
+  "dur": 3.84
+ },
+ {
+  "split": "val",
+  "id": "14F-Assessment-034C",
+  "speaker": "14F",
+  "role": "primary",
+  "snr_db": 25.600000381469727,
+  "dur": 2.54
+ },
+ {
+  "split": "val",
+  "id": "14F-Assessment-035C",
+  "speaker": "14F",
+  "role": "primary",
+  "snr_db": 20.299999237060547,
+  "dur": 4.83
+ },
+ {
+  "split": "val",
+  "id": "14F-Assessment-036C",
+  "speaker": "14F",
+  "role": "primary",
+  "snr_db": 22.299999237060547,
+  "dur": 6.49
+ },
+ {
+  "split": "val",
+  "id": "14F-Assessment-037C",
+  "speaker": "14F",
+  "role": "primary",
+  "snr_db": 24.299999237060547,
+  "dur": 5.51
+ },
+ {
+  "split": "val",
+  "id": "14F-Assessment-038C",
+  "speaker": "14F",
+  "role": "primary",
+  "snr_db": 25.399999618530273,
+  "dur": 4.01
+ },
+ {
+  "split": "val",
+  "id": "14F-Assessment-039C",
+  "speaker": "14F",
+  "role": "primary",
+  "snr_db": 19.399999618530273,
+  "dur": 4.54
+ },
+ {
+  "split": "val",
+  "id": "14F-Assessment-040C",
+  "speaker": "14F",
+  "role": "primary",
+  "snr_db": 18.899999618530273,
+  "dur": 4.38
+ },
+ {
+  "split": "val",
+  "id": "14F-Assessment-041C",
+  "speaker": "14F",
+  "role": "primary",
+  "snr_db": 18.899999618530273,
+  "dur": 4.1
+ },
+ {
+  "split": "val",
+  "id": "14F-Assessment-042C",
+  "speaker": "14F",
+  "role": "primary",
+  "snr_db": 20.799999237060547,
+  "dur": 3.99
+ },
+ {
+  "split": "val",
+  "id": "14F-Assessment-043C",
+  "speaker": "14F",
+  "role": "primary",
+  "snr_db": 21.700000762939453,
+  "dur": 2.9
+ },
+ {
+  "split": "val",
+  "id": "14F-Assessment-044C",
+  "speaker": "14F",
+  "role": "primary",
+  "snr_db": 21.200000762939453,
+  "dur": 5.31
+ },
+ {
+  "split": "val",
+  "id": "14F-Assessment-047B",
+  "speaker": "14F",
+  "role": "nonword",
+  "snr_db": 22.100000381469727,
+  "dur": 8.37
+ },
+ {
+  "split": "val",
+  "id": "14F-Assessment-048B",
+  "speaker": "14F",
+  "role": "nonword",
+  "snr_db": 22.100000381469727,
+  "dur": 8.37
+ },
+ {
+  "split": "val",
+  "id": "14F-Assessment-049B",
+  "speaker": "14F",
+  "role": "nonword",
+  "snr_db": 23.200000762939453,
+  "dur": 8.39
+ },
+ {
+  "split": "val",
+  "id": "14F-Assessment-050C",
+  "speaker": "14F",
+  "role": "primary",
+  "snr_db": 24.0,
+  "dur": 3.16
+ },
+ {
+  "split": "val",
+  "id": "14F-Assessment-051C",
+  "speaker": "14F",
+  "role": "primary",
+  "snr_db": 24.0,
+  "dur": 3.16
+ },
+ {
+  "split": "val",
+  "id": "14F-Assessment-052C",
+  "speaker": "14F",
+  "role": "primary",
+  "snr_db": 22.399999618530273,
+  "dur": 5.05
+ },
+ {
+  "split": "val",
+  "id": "14F-Assessment-053C",
+  "speaker": "14F",
+  "role": "primary",
+  "snr_db": 22.200000762939453,
+  "dur": 4.75
+ },
+ {
+  "split": "val",
+  "id": "14F-Assessment-054C",
+  "speaker": "14F",
+  "role": "primary",
+  "snr_db": 24.100000381469727,
+  "dur": 4.45
+ },
+ {
+  "split": "val",
+  "id": "14F-Assessment-055C",
+  "speaker": "14F",
+  "role": "primary",
+  "snr_db": 23.5,
+  "dur": 5.4
+ },
+ {
+  "split": "test",
+  "id": "01M-Assessment-002A",
+  "speaker": "01M",
+  "role": "primary",
+  "snr_db": 27.100000381469727,
+  "dur": 6.42
+ },
+ {
+  "split": "test",
+  "id": "01M-Assessment-003A",
+  "speaker": "01M",
+  "role": "primary",
+  "snr_db": 27.5,
+  "dur": 9.33
+ },
+ {
+  "split": "test",
+  "id": "01M-Assessment-004B",
+  "speaker": "01M",
+  "role": "nonword",
+  "snr_db": 21.299999237060547,
+  "dur": 8.52
+ },
+ {
+  "split": "test",
+  "id": "01M-Assessment-005B",
+  "speaker": "01M",
+  "role": "nonword",
+  "snr_db": 25.200000762939453,
+  "dur": 7.35
+ },
+ {
+  "split": "test",
+  "id": "01M-Assessment-006B",
+  "speaker": "01M",
+  "role": "nonword",
+  "snr_db": 21.0,
+  "dur": 8.6
+ },
+ {
+  "split": "test",
+  "id": "01M-Assessment-007B",
+  "speaker": "01M",
+  "role": "nonword",
+  "snr_db": 21.600000381469727,
+  "dur": 8.42
+ },
+ {
+  "split": "test",
+  "id": "01M-Assessment-008B",
+  "speaker": "01M",
+  "role": "nonword",
+  "snr_db": 22.299999237060547,
+  "dur": 8.5
+ },
+ {
+  "split": "test",
+  "id": "01M-Assessment-009B",
+  "speaker": "01M",
+  "role": "nonword",
+  "snr_db": 24.0,
+  "dur": 7.98
+ },
+ {
+  "split": "test",
+  "id": "01M-Assessment-010B",
+  "speaker": "01M",
+  "role": "nonword",
+  "snr_db": 22.799999237060547,
+  "dur": 7.58
+ },
+ {
+  "split": "test",
+  "id": "01M-Assessment-011B",
+  "speaker": "01M",
+  "role": "nonword",
+  "snr_db": 20.799999237060547,
+  "dur": 7.76
+ },
+ {
+  "split": "test",
+  "id": "01M-Assessment-012B",
+  "speaker": "01M",
+  "role": "nonword",
+  "snr_db": 21.399999618530273,
+  "dur": 7.7
+ },
+ {
+  "split": "test",
+  "id": "01M-Assessment-013B",
+  "speaker": "01M",
+  "role": "nonword",
+  "snr_db": 21.200000762939453,
+  "dur": 7.67
+ },
+ {
+  "split": "test",
+  "id": "01M-Assessment-014B",
+  "speaker": "01M",
+  "role": "nonword",
+  "snr_db": 23.5,
+  "dur": 8.75
+ },
+ {
+  "split": "test",
+  "id": "01M-Assessment-015B",
+  "speaker": "01M",
+  "role": "nonword",
+  "snr_db": 19.600000381469727,
+  "dur": 8.34
+ },
+ {
+  "split": "test",
+  "id": "01M-Assessment-016B",
+  "speaker": "01M",
+  "role": "nonword",
+  "snr_db": 21.600000381469727,
+  "dur": 7.8
+ },
+ {
+  "split": "test",
+  "id": "01M-Assessment-017B",
+  "speaker": "01M",
+  "role": "nonword",
+  "snr_db": 21.899999618530273,
+  "dur": 8.41
+ },
+ {
+  "split": "test",
+  "id": "01M-Assessment-018B",
+  "speaker": "01M",
+  "role": "nonword",
+  "snr_db": 24.5,
+  "dur": 7.74
+ },
+ {
+  "split": "test",
+  "id": "01M-Assessment-019B",
+  "speaker": "01M",
+  "role": "nonword",
+  "snr_db": 21.899999618530273,
+  "dur": 8.5
+ },
+ {
+  "split": "test",
+  "id": "01M-Assessment-020B",
+  "speaker": "01M",
+  "role": "nonword",
+  "snr_db": 23.299999237060547,
+  "dur": 7.63
+ },
+ {
+  "split": "test",
+  "id": "01M-Assessment-021A",
+  "speaker": "01M",
+  "role": "primary",
+  "snr_db": 23.5,
+  "dur": 5.55
+ },
+ {
+  "split": "test",
+  "id": "01M-Assessment-022A",
+  "speaker": "01M",
+  "role": "primary",
+  "snr_db": 25.200000762939453,
+  "dur": 4.13
+ },
+ {
+  "split": "test",
+  "id": "01M-Assessment-023A",
+  "speaker": "01M",
+  "role": "primary",
+  "snr_db": 25.100000381469727,
+  "dur": 3.87
+ },
+ {
+  "split": "test",
+  "id": "01M-Assessment-024A",
+  "speaker": "01M",
+  "role": "primary",
+  "snr_db": 26.100000381469727,
+  "dur": 4.05
+ },
+ {
+  "split": "test",
+  "id": "01M-Assessment-025A",
+  "speaker": "01M",
+  "role": "primary",
+  "snr_db": 23.799999237060547,
+  "dur": 3.36
+ },
+ {
+  "split": "test",
+  "id": "01M-Assessment-026A",
+  "speaker": "01M",
+  "role": "primary",
+  "snr_db": 27.100000381469727,
+  "dur": 3.62
+ },
+ {
+  "split": "test",
+  "id": "01M-Assessment-027A",
+  "speaker": "01M",
+  "role": "primary",
+  "snr_db": 22.899999618530273,
+  "dur": 3.8
+ },
+ {
+  "split": "test",
+  "id": "01M-Assessment-028A",
+  "speaker": "01M",
+  "role": "primary",
+  "snr_db": 24.200000762939453,
+  "dur": 3.53
+ },
+ {
+  "split": "test",
+  "id": "01M-Assessment-029A",
+  "speaker": "01M",
+  "role": "primary",
+  "snr_db": 25.700000762939453,
+  "dur": 2.57
+ },
+ {
+  "split": "test",
+  "id": "01M-Assessment-030C",
+  "speaker": "01M",
+  "role": "primary",
+  "snr_db": 27.100000381469727,
+  "dur": 4.59
+ },
+ {
+  "split": "test",
+  "id": "01M-Assessment-031C",
+  "speaker": "01M",
+  "role": "primary",
+  "snr_db": 25.700000762939453,
+  "dur": 3.74
+ },
+ {
+  "split": "test",
+  "id": "01M-Assessment-032C",
+  "speaker": "01M",
+  "role": "primary",
+  "snr_db": 25.299999237060547,
+  "dur": 3.12
+ },
+ {
+  "split": "test",
+  "id": "01M-Assessment-033C",
+  "speaker": "01M",
+  "role": "primary",
+  "snr_db": 25.799999237060547,
+  "dur": 3.72
+ },
+ {
+  "split": "test",
+  "id": "01M-Assessment-034C",
+  "speaker": "01M",
+  "role": "primary",
+  "snr_db": 26.899999618530273,
+  "dur": 4.06
+ },
+ {
+  "split": "test",
+  "id": "01M-Assessment-035C",
+  "speaker": "01M",
+  "role": "primary",
+  "snr_db": 25.0,
+  "dur": 4.46
+ },
+ {
+  "split": "test",
+  "id": "01M-Assessment-036C",
+  "speaker": "01M",
+  "role": "primary",
+  "snr_db": 27.799999237060547,
+  "dur": 3.65
+ },
+ {
+  "split": "test",
+  "id": "01M-Assessment-037C",
+  "speaker": "01M",
+  "role": "primary",
+  "snr_db": 25.299999237060547,
+  "dur": 3.77
+ },
+ {
+  "split": "test",
+  "id": "01M-Assessment-038C",
+  "speaker": "01M",
+  "role": "primary",
+  "snr_db": 26.399999618530273,
+  "dur": 3.4
+ },
+ {
+  "split": "test",
+  "id": "01M-Assessment-039C",
+  "speaker": "01M",
+  "role": "primary",
+  "snr_db": 24.700000762939453,
+  "dur": 2.93
+ },
+ {
+  "split": "test",
+  "id": "01M-Assessment-040C",
+  "speaker": "01M",
+  "role": "primary",
+  "snr_db": 27.299999237060547,
+  "dur": 3.49
+ },
+ {
+  "split": "test",
+  "id": "01M-Assessment-041C",
+  "speaker": "01M",
+  "role": "primary",
+  "snr_db": 27.5,
+  "dur": 3.01
+ },
+ {
+  "split": "test",
+  "id": "01M-Assessment-042C",
+  "speaker": "01M",
+  "role": "primary",
+  "snr_db": 27.299999237060547,
+  "dur": 4.11
+ },
+ {
+  "split": "test",
+  "id": "01M-Assessment-043C",
+  "speaker": "01M",
+  "role": "primary",
+  "snr_db": 27.0,
+  "dur": 4.37
+ },
+ {
+  "split": "test",
+  "id": "01M-Assessment-045B",
+  "speaker": "01M",
+  "role": "nonword",
+  "snr_db": 22.399999618530273,
+  "dur": 7.4
+ },
+ {
+  "split": "test",
+  "id": "01M-Assessment-046B",
+  "speaker": "01M",
+  "role": "nonword",
+  "snr_db": 22.399999618530273,
+  "dur": 7.4
+ },
+ {
+  "split": "test",
+  "id": "01M-Assessment-047B",
+  "speaker": "01M",
+  "role": "nonword",
+  "snr_db": 22.700000762939453,
+  "dur": 8.34
+ },
+ {
+  "split": "test",
+  "id": "01M-Assessment-048C",
+  "speaker": "01M",
+  "role": "primary",
+  "snr_db": 25.200000762939453,
+  "dur": 3.32
+ },
+ {
+  "split": "test",
+  "id": "01M-Assessment-049C",
+  "speaker": "01M",
+  "role": "primary",
+  "snr_db": 25.200000762939453,
+  "dur": 3.32
+ },
+ {
+  "split": "test",
+  "id": "01M-Assessment-050C",
+  "speaker": "01M",
+  "role": "primary",
+  "snr_db": 25.299999237060547,
+  "dur": 4.25
+ },
+ {
+  "split": "test",
+  "id": "01M-Assessment-051C",
+  "speaker": "01M",
+  "role": "primary",
+  "snr_db": 24.700000762939453,
+  "dur": 3.61
+ },
+ {
+  "split": "test",
+  "id": "01M-Assessment-052C",
+  "speaker": "01M",
+  "role": "primary",
+  "snr_db": 26.799999237060547,
+  "dur": 3.39
+ },
+ {
+  "split": "test",
+  "id": "01M-Assessment-053C",
+  "speaker": "01M",
+  "role": "primary",
+  "snr_db": 25.0,
+  "dur": 4.35
+ },
+ {
+  "split": "test",
+  "id": "03F-Assessment-002A",
+  "speaker": "03F",
+  "role": "primary",
+  "snr_db": 9.5,
+  "dur": 9.08
+ },
+ {
+  "split": "test",
+  "id": "03F-Assessment-003B",
+  "speaker": "03F",
+  "role": "nonword",
+  "snr_db": 8.899999618530273,
+  "dur": 14.09
+ },
+ {
+  "split": "test",
+  "id": "03F-Assessment-004B",
+  "speaker": "03F",
+  "role": "nonword",
+  "snr_db": 9.600000381469727,
+  "dur": 14.71
+ },
+ {
+  "split": "test",
+  "id": "03F-Assessment-005B",
+  "speaker": "03F",
+  "role": "nonword",
+  "snr_db": 7.800000190734863,
+  "dur": 14.25
+ },
+ {
+  "split": "test",
+  "id": "03F-Assessment-006B",
+  "speaker": "03F",
+  "role": "nonword",
+  "snr_db": 9.800000190734863,
+  "dur": 14.16
+ },
+ {
+  "split": "test",
+  "id": "03F-Assessment-007B",
+  "speaker": "03F",
+  "role": "nonword",
+  "snr_db": 10.899999618530273,
+  "dur": 15.84
+ },
+ {
+  "split": "test",
+  "id": "03F-Assessment-008B",
+  "speaker": "03F",
+  "role": "nonword",
+  "snr_db": 9.199999809265137,
+  "dur": 15.16
+ },
+ {
+  "split": "test",
+  "id": "03F-Assessment-009B",
+  "speaker": "03F",
+  "role": "nonword",
+  "snr_db": 7.300000190734863,
+  "dur": 14.51
+ },
+ {
+  "split": "test",
+  "id": "03F-Assessment-010B",
+  "speaker": "03F",
+  "role": "nonword",
+  "snr_db": 8.399999618530273,
+  "dur": 15.41
+ },
+ {
+  "split": "test",
+  "id": "03F-Assessment-011B",
+  "speaker": "03F",
+  "role": "nonword",
+  "snr_db": 17.5,
+  "dur": 18.74
+ },
+ {
+  "split": "test",
+  "id": "03F-Assessment-012A",
+  "speaker": "03F",
+  "role": "primary",
+  "snr_db": 13.199999809265137,
+  "dur": 13.97
+ },
+ {
+  "split": "test",
+  "id": "03F-Assessment-013B",
+  "speaker": "03F",
+  "role": "nonword",
+  "snr_db": 6.599999904632568,
+  "dur": 12.86
+ },
+ {
+  "split": "test",
+  "id": "03F-Assessment-014B",
+  "speaker": "03F",
+  "role": "nonword",
+  "snr_db": 9.399999618530273,
+  "dur": 14.09
+ },
+ {
+  "split": "test",
+  "id": "03F-Assessment-015B",
+  "speaker": "03F",
+  "role": "nonword",
+  "snr_db": 8.0,
+  "dur": 12.24
+ },
+ {
+  "split": "test",
+  "id": "03F-Assessment-016B",
+  "speaker": "03F",
+  "role": "nonword",
+  "snr_db": 7.599999904632568,
+  "dur": 11.55
+ },
+ {
+  "split": "test",
+  "id": "03F-Assessment-017B",
+  "speaker": "03F",
+  "role": "nonword",
+  "snr_db": 9.300000190734863,
+  "dur": 11.76
+ },
+ {
+  "split": "test",
+  "id": "03F-Assessment-018B",
+  "speaker": "03F",
+  "role": "nonword",
+  "snr_db": 10.899999618530273,
+  "dur": 13.79
+ },
+ {
+  "split": "test",
+  "id": "03F-Assessment-019B",
+  "speaker": "03F",
+  "role": "nonword",
+  "snr_db": 9.100000381469727,
+  "dur": 16.32
+ },
+ {
+  "split": "test",
+  "id": "03F-Assessment-020B",
+  "speaker": "03F",
+  "role": "nonword",
+  "snr_db": 8.899999618530273,
+  "dur": 12.86
+ },
+ {
+  "split": "test",
+  "id": "03F-Assessment-021A",
+  "speaker": "03F",
+  "role": "primary",
+  "snr_db": 14.300000190734863,
+  "dur": 8.89
+ },
+ {
+  "split": "test",
+  "id": "03F-Assessment-022A",
+  "speaker": "03F",
+  "role": "primary",
+  "snr_db": 14.0,
+  "dur": 8.0
+ },
+ {
+  "split": "test",
+  "id": "03F-Assessment-023A",
+  "speaker": "03F",
+  "role": "primary",
+  "snr_db": 15.300000190734863,
+  "dur": 7.78
+ },
+ {
+  "split": "test",
+  "id": "03F-Assessment-024A",
+  "speaker": "03F",
+  "role": "primary",
+  "snr_db": 12.899999618530273,
+  "dur": 7.95
+ },
+ {
+  "split": "test",
+  "id": "03F-Assessment-025A",
+  "speaker": "03F",
+  "role": "primary",
+  "snr_db": 14.399999618530273,
+  "dur": 8.32
+ },
+ {
+  "split": "test",
+  "id": "03F-Assessment-026A",
+  "speaker": "03F",
+  "role": "primary",
+  "snr_db": 10.899999618530273,
+  "dur": 8.35
+ },
+ {
+  "split": "test",
+  "id": "03F-Assessment-027A",
+  "speaker": "03F",
+  "role": "primary",
+  "snr_db": 15.600000381469727,
+  "dur": 7.59
+ },
+ {
+  "split": "test",
+  "id": "03F-Assessment-028A",
+  "speaker": "03F",
+  "role": "primary",
+  "snr_db": 15.899999618530273,
+  "dur": 4.39
+ },
+ {
+  "split": "test",
+  "id": "03F-Assessment-029C",
+  "speaker": "03F",
+  "role": "primary",
+  "snr_db": 19.399999618530273,
+  "dur": 6.92
+ },
+ {
+  "split": "test",
+  "id": "03F-Assessment-030C",
+  "speaker": "03F",
+  "role": "primary",
+  "snr_db": 14.600000381469727,
+  "dur": 6.12
+ },
+ {
+  "split": "test",
+  "id": "03F-Assessment-031C",
+  "speaker": "03F",
+  "role": "primary",
+  "snr_db": 15.399999618530273,
+  "dur": 5.25
+ },
+ {
+  "split": "test",
+  "id": "03F-Assessment-032C",
+  "speaker": "03F",
+  "role": "primary",
+  "snr_db": 14.899999618530273,
+  "dur": 3.08
+ },
+ {
+  "split": "test",
+  "id": "03F-Assessment-033C",
+  "speaker": "03F",
+  "role": "primary",
+  "snr_db": 18.600000381469727,
+  "dur": 7.29
+ },
+ {
+  "split": "test",
+  "id": "03F-Assessment-034C",
+  "speaker": "03F",
+  "role": "primary",
+  "snr_db": 25.299999237060547,
+  "dur": 12.18
+ },
+ {
+  "split": "test",
+  "id": "03F-Assessment-035C",
+  "speaker": "03F",
+  "role": "primary",
+  "snr_db": 21.0,
+  "dur": 11.67
+ },
+ {
+  "split": "test",
+  "id": "03F-Assessment-036C",
+  "speaker": "03F",
+  "role": "primary",
+  "snr_db": 16.5,
+  "dur": 9.01
+ },
+ {
+  "split": "test",
+  "id": "03F-Assessment-037C",
+  "speaker": "03F",
+  "role": "primary",
+  "snr_db": 17.200000762939453,
+  "dur": 5.34
+ },
+ {
+  "split": "test",
+  "id": "03F-Assessment-038C",
+  "speaker": "03F",
+  "role": "primary",
+  "snr_db": 13.399999618530273,
+  "dur": 9.66
+ },
+ {
+  "split": "test",
+  "id": "03F-Assessment-039C",
+  "speaker": "03F",
+  "role": "primary",
+  "snr_db": 21.5,
+  "dur": 5.34
+ },
+ {
+  "split": "test",
+  "id": "03F-Assessment-040C",
+  "speaker": "03F",
+  "role": "primary",
+  "snr_db": 22.0,
+  "dur": 8.46
+ },
+ {
+  "split": "test",
+  "id": "03F-Assessment-041C",
+  "speaker": "03F",
+  "role": "primary",
+  "snr_db": 16.200000762939453,
+  "dur": 5.43
+ },
+ {
+  "split": "test",
+  "id": "03F-Assessment-042C",
+  "speaker": "03F",
+  "role": "primary",
+  "snr_db": 14.699999809265137,
+  "dur": 9.79
+ },
+ {
+  "split": "test",
+  "id": "03F-Assessment-043C",
+  "speaker": "03F",
+  "role": "primary",
+  "snr_db": 12.300000190734863,
+  "dur": 18.07
+ },
+ {
+  "split": "test",
+  "id": "03F-Assessment-044B",
+  "speaker": "03F",
+  "role": "nonword",
+  "snr_db": 11.899999618530273,
+  "dur": 17.54
+ },
+ {
+  "split": "test",
+  "id": "03F-Assessment-045B",
+  "speaker": "03F",
+  "role": "nonword",
+  "snr_db": 7.900000095367432,
+  "dur": 17.55
+ },
+ {
+  "split": "test",
+  "id": "03F-Assessment-046B",
+  "speaker": "03F",
+  "role": "nonword",
+  "snr_db": 9.0,
+  "dur": 21.1
+ },
+ {
+  "split": "test",
+  "id": "03F-Assessment-047B",
+  "speaker": "03F",
+  "role": "nonword",
+  "snr_db": 9.100000381469727,
+  "dur": 20.83
+ },
+ {
+  "split": "test",
+  "id": "03F-Assessment-048C",
+  "speaker": "03F",
+  "role": "primary",
+  "snr_db": 18.100000381469727,
+  "dur": 5.65
+ },
+ {
+  "split": "test",
+  "id": "03F-Assessment-049C",
+  "speaker": "03F",
+  "role": "primary",
+  "snr_db": 18.200000762939453,
+  "dur": 6.25
+ },
+ {
+  "split": "test",
+  "id": "03F-Assessment-050C",
+  "speaker": "03F",
+  "role": "primary",
+  "snr_db": 16.0,
+  "dur": 7.3
+ },
+ {
+  "split": "test",
+  "id": "03F-Assessment-051C",
+  "speaker": "03F",
+  "role": "primary",
+  "snr_db": 19.5,
+  "dur": 4.9
+ },
+ {
+  "split": "test",
+  "id": "03F-Assessment-052C",
+  "speaker": "03F",
+  "role": "primary",
+  "snr_db": 16.5,
+  "dur": 6.43
+ },
+ {
+  "split": "test",
+  "id": "03F-Assessment-053C",
+  "speaker": "03F",
+  "role": "primary",
+  "snr_db": 15.399999618530273,
+  "dur": 8.25
+ },
+ {
+  "split": "test",
+  "id": "11M-Assessment-002A",
+  "speaker": "11M",
+  "role": "primary",
+  "snr_db": 26.600000381469727,
+  "dur": 10.32
+ },
+ {
+  "split": "test",
+  "id": "11M-Assessment-004A",
+  "speaker": "11M",
+  "role": "primary",
+  "snr_db": 24.899999618530273,
+  "dur": 10.19
+ },
+ {
+  "split": "test",
+  "id": "11M-Assessment-005B",
+  "speaker": "11M",
+  "role": "nonword",
+  "snr_db": 24.5,
+  "dur": 11.23
+ },
+ {
+  "split": "test",
+  "id": "11M-Assessment-006B",
+  "speaker": "11M",
+  "role": "nonword",
+  "snr_db": 27.5,
+  "dur": 12.59
+ },
+ {
+  "split": "test",
+  "id": "11M-Assessment-007B",
+  "speaker": "11M",
+  "role": "nonword",
+  "snr_db": 28.399999618530273,
+  "dur": 10.6
+ },
+ {
+  "split": "test",
+  "id": "11M-Assessment-008B",
+  "speaker": "11M",
+  "role": "nonword",
+  "snr_db": 27.299999237060547,
+  "dur": 8.7
+ },
+ {
+  "split": "test",
+  "id": "11M-Assessment-009B",
+  "speaker": "11M",
+  "role": "nonword",
+  "snr_db": 25.799999237060547,
+  "dur": 10.67
+ },
+ {
+  "split": "test",
+  "id": "11M-Assessment-010B",
+  "speaker": "11M",
+  "role": "nonword",
+  "snr_db": 30.299999237060547,
+  "dur": 11.82
+ },
+ {
+  "split": "test",
+  "id": "11M-Assessment-011B",
+  "speaker": "11M",
+  "role": "nonword",
+  "snr_db": 33.20000076293945,
+  "dur": 16.37
+ },
+ {
+  "split": "test",
+  "id": "11M-Assessment-012B",
+  "speaker": "11M",
+  "role": "nonword",
+  "snr_db": 29.700000762939453,
+  "dur": 14.0
+ },
+ {
+  "split": "test",
+  "id": "11M-Assessment-013B",
+  "speaker": "11M",
+  "role": "nonword",
+  "snr_db": 26.899999618530273,
+  "dur": 13.39
+ },
+ {
+  "split": "test",
+  "id": "11M-Assessment-014B",
+  "speaker": "11M",
+  "role": "nonword",
+  "snr_db": 30.299999237060547,
+  "dur": 11.6
+ },
+ {
+  "split": "test",
+  "id": "11M-Assessment-015A",
+  "speaker": "11M",
+  "role": "primary",
+  "snr_db": 35.0,
+  "dur": 11.15
+ },
+ {
+  "split": "test",
+  "id": "11M-Assessment-016B",
+  "speaker": "11M",
+  "role": "nonword",
+  "snr_db": 30.799999237060547,
+  "dur": 6.43
+ },
+ {
+  "split": "test",
+  "id": "11M-Assessment-017B",
+  "speaker": "11M",
+  "role": "nonword",
+  "snr_db": 33.0,
+  "dur": 13.06
+ },
+ {
+  "split": "test",
+  "id": "11M-Assessment-018B",
+  "speaker": "11M",
+  "role": "nonword",
+  "snr_db": 28.200000762939453,
+  "dur": 12.86
+ },
+ {
+  "split": "test",
+  "id": "11M-Assessment-019B",
+  "speaker": "11M",
+  "role": "nonword",
+  "snr_db": 29.700000762939453,
+  "dur": 12.82
+ },
+ {
+  "split": "test",
+  "id": "11M-Assessment-020B",
+  "speaker": "11M",
+  "role": "nonword",
+  "snr_db": 36.400001525878906,
+  "dur": 12.52
+ },
+ {
+  "split": "test",
+  "id": "11M-Assessment-021B",
+  "speaker": "11M",
+  "role": "nonword",
+  "snr_db": 31.700000762939453,
+  "dur": 14.55
+ },
+ {
+  "split": "test",
+  "id": "11M-Assessment-022B",
+  "speaker": "11M",
+  "role": "nonword",
+  "snr_db": 24.399999618530273,
+  "dur": 11.56
+ },
+ {
+  "split": "test",
+  "id": "11M-Assessment-023B",
+  "speaker": "11M",
+  "role": "nonword",
+  "snr_db": 32.5,
+  "dur": 10.45
+ },
+ {
+  "split": "test",
+  "id": "11M-Assessment-024B",
+  "speaker": "11M",
+  "role": "nonword",
+  "snr_db": 26.600000381469727,
+  "dur": 12.02
+ },
+ {
+  "split": "test",
+  "id": "11M-Assessment-025B",
+  "speaker": "11M",
+  "role": "nonword",
+  "snr_db": 28.600000381469727,
+  "dur": 10.29
+ },
+ {
+  "split": "test",
+  "id": "11M-Assessment-026A",
+  "speaker": "11M",
+  "role": "primary",
+  "snr_db": 22.5,
+  "dur": 14.72
+ },
+ {
+  "split": "test",
+  "id": "11M-Assessment-027A",
+  "speaker": "11M",
+  "role": "primary",
+  "snr_db": 22.399999618530273,
+  "dur": 10.03
+ },
+ {
+  "split": "test",
+  "id": "11M-Assessment-028A",
+  "speaker": "11M",
+  "role": "primary",
+  "snr_db": 19.700000762939453,
+  "dur": 10.14
+ },
+ {
+  "split": "test",
+  "id": "11M-Assessment-029A",
+  "speaker": "11M",
+  "role": "primary",
+  "snr_db": 22.299999237060547,
+  "dur": 9.94
+ },
+ {
+  "split": "test",
+  "id": "11M-Assessment-030A",
+  "speaker": "11M",
+  "role": "primary",
+  "snr_db": 25.899999618530273,
+  "dur": 9.52
+ },
+ {
+  "split": "test",
+  "id": "11M-Assessment-031A",
+  "speaker": "11M",
+  "role": "primary",
+  "snr_db": 23.899999618530273,
+  "dur": 9.36
+ },
+ {
+  "split": "test",
+  "id": "11M-Assessment-032A",
+  "speaker": "11M",
+  "role": "primary",
+  "snr_db": 24.899999618530273,
+  "dur": 10.65
+ },
+ {
+  "split": "test",
+  "id": "11M-Assessment-033A",
+  "speaker": "11M",
+  "role": "primary",
+  "snr_db": 24.600000381469727,
+  "dur": 5.27
+ },
+ {
+  "split": "test",
+  "id": "11M-Assessment-034C",
+  "speaker": "11M",
+  "role": "primary",
+  "snr_db": 26.600000381469727,
+  "dur": 19.8
+ },
+ {
+  "split": "test",
+  "id": "11M-Assessment-035C",
+  "speaker": "11M",
+  "role": "primary",
+  "snr_db": 23.100000381469727,
+  "dur": 6.59
+ },
+ {
+  "split": "test",
+  "id": "11M-Assessment-036C",
+  "speaker": "11M",
+  "role": "primary",
+  "snr_db": 21.899999618530273,
+  "dur": 6.44
+ },
+ {
+  "split": "test",
+  "id": "11M-Assessment-037C",
+  "speaker": "11M",
+  "role": "primary",
+  "snr_db": 25.600000381469727,
+  "dur": 4.68
+ },
+ {
+  "split": "test",
+  "id": "11M-Assessment-038C",
+  "speaker": "11M",
+  "role": "primary",
+  "snr_db": 20.5,
+  "dur": 7.34
+ },
+ {
+  "split": "test",
+  "id": "11M-Assessment-039C",
+  "speaker": "11M",
+  "role": "primary",
+  "snr_db": 21.100000381469727,
+  "dur": 10.08
+ },
+ {
+  "split": "test",
+  "id": "11M-Assessment-040C",
+  "speaker": "11M",
+  "role": "primary",
+  "snr_db": 24.0,
+  "dur": 7.2
+ },
+ {
+  "split": "test",
+  "id": "11M-Assessment-041C",
+  "speaker": "11M",
+  "role": "primary",
+  "snr_db": 18.799999237060547,
+  "dur": 5.61
+ },
+ {
+  "split": "test",
+  "id": "11M-Assessment-042C",
+  "speaker": "11M",
+  "role": "primary",
+  "snr_db": 20.399999618530273,
+  "dur": 18.43
+ },
+ {
+  "split": "test",
+  "id": "11M-Assessment-043C",
+  "speaker": "11M",
+  "role": "primary",
+  "snr_db": 24.399999618530273,
+  "dur": 5.47
+ },
+ {
+  "split": "test",
+  "id": "11M-Assessment-044C",
+  "speaker": "11M",
+  "role": "primary",
+  "snr_db": 25.100000381469727,
+  "dur": 6.78
+ },
+ {
+  "split": "test",
+  "id": "11M-Assessment-045C",
+  "speaker": "11M",
+  "role": "primary",
+  "snr_db": 26.100000381469727,
+  "dur": 5.55
+ },
+ {
+  "split": "test",
+  "id": "11M-Assessment-046C",
+  "speaker": "11M",
+  "role": "primary",
+  "snr_db": 25.0,
+  "dur": 17.53
+ },
+ {
+  "split": "test",
+  "id": "11M-Assessment-047C",
+  "speaker": "11M",
+  "role": "primary",
+  "snr_db": 20.299999237060547,
+  "dur": 19.18
+ },
+ {
+  "split": "test",
+  "id": "11M-Assessment-050B",
+  "speaker": "11M",
+  "role": "nonword",
+  "snr_db": 25.299999237060547,
+  "dur": 13.14
+ },
+ {
+  "split": "test",
+  "id": "11M-Assessment-051B",
+  "speaker": "11M",
+  "role": "nonword",
+  "snr_db": 25.399999618530273,
+  "dur": 12.54
+ },
+ {
+  "split": "test",
+  "id": "11M-Assessment-052B",
+  "speaker": "11M",
+  "role": "nonword",
+  "snr_db": 28.200000762939453,
+  "dur": 17.25
+ },
+ {
+  "split": "test",
+  "id": "11M-Assessment-053C",
+  "speaker": "11M",
+  "role": "primary",
+  "snr_db": 20.0,
+  "dur": 4.61
+ },
+ {
+  "split": "test",
+  "id": "11M-Assessment-054C",
+  "speaker": "11M",
+  "role": "primary",
+  "snr_db": 24.0,
+  "dur": 6.71
+ },
+ {
+  "split": "test",
+  "id": "11M-Assessment-055C",
+  "speaker": "11M",
+  "role": "primary",
+  "snr_db": 15.5,
+  "dur": 6.69
+ },
+ {
+  "split": "test",
+  "id": "11M-Assessment-056C",
+  "speaker": "11M",
+  "role": "primary",
+  "snr_db": 21.200000762939453,
+  "dur": 6.62
+ },
+ {
+  "split": "test",
+  "id": "11M-Assessment-057C",
+  "speaker": "11M",
+  "role": "primary",
+  "snr_db": 20.0,
+  "dur": 21.3
+ },
+ {
+  "split": "test",
+  "id": "11M-Assessment-058C",
+  "speaker": "11M",
+  "role": "primary",
+  "snr_db": 20.100000381469727,
+  "dur": 10.22
+ },
+ {
+  "split": "test",
+  "id": "16M-Assessment-002A",
+  "speaker": "16M",
+  "role": "primary",
+  "snr_db": 26.200000762939453,
+  "dur": 16.15
+ },
+ {
+  "split": "test",
+  "id": "16M-Assessment-003B",
+  "speaker": "16M",
+  "role": "nonword",
+  "snr_db": 26.700000762939453,
+  "dur": 14.97
+ },
+ {
+  "split": "test",
+  "id": "16M-Assessment-004B",
+  "speaker": "16M",
+  "role": "nonword",
+  "snr_db": 26.200000762939453,
+  "dur": 12.47
+ },
+ {
+  "split": "test",
+  "id": "16M-Assessment-005B",
+  "speaker": "16M",
+  "role": "nonword",
+  "snr_db": 30.600000381469727,
+  "dur": 12.53
+ },
+ {
+  "split": "test",
+  "id": "16M-Assessment-006B",
+  "speaker": "16M",
+  "role": "nonword",
+  "snr_db": 29.700000762939453,
+  "dur": 13.7
+ },
+ {
+  "split": "test",
+  "id": "16M-Assessment-007B",
+  "speaker": "16M",
+  "role": "nonword",
+  "snr_db": 26.399999618530273,
+  "dur": 13.26
+ },
+ {
+  "split": "test",
+  "id": "16M-Assessment-008B",
+  "speaker": "16M",
+  "role": "nonword",
+  "snr_db": 29.299999237060547,
+  "dur": 12.54
+ },
+ {
+  "split": "test",
+  "id": "16M-Assessment-009B",
+  "speaker": "16M",
+  "role": "nonword",
+  "snr_db": 30.799999237060547,
+  "dur": 12.64
+ },
+ {
+  "split": "test",
+  "id": "16M-Assessment-010B",
+  "speaker": "16M",
+  "role": "nonword",
+  "snr_db": 28.700000762939453,
+  "dur": 12.27
+ },
+ {
+  "split": "test",
+  "id": "16M-Assessment-011B",
+  "speaker": "16M",
+  "role": "nonword",
+  "snr_db": 30.0,
+  "dur": 12.45
+ },
+ {
+  "split": "test",
+  "id": "16M-Assessment-012B",
+  "speaker": "16M",
+  "role": "nonword",
+  "snr_db": 29.0,
+  "dur": 12.17
+ },
+ {
+  "split": "test",
+  "id": "16M-Assessment-013A",
+  "speaker": "16M",
+  "role": "primary",
+  "snr_db": 25.899999618530273,
+  "dur": 11.38
+ },
+ {
+  "split": "test",
+  "id": "16M-Assessment-014B",
+  "speaker": "16M",
+  "role": "nonword",
+  "snr_db": 30.600000381469727,
+  "dur": 13.05
+ },
+ {
+  "split": "test",
+  "id": "16M-Assessment-015B",
+  "speaker": "16M",
+  "role": "nonword",
+  "snr_db": 29.200000762939453,
+  "dur": 11.06
+ },
+ {
+  "split": "test",
+  "id": "16M-Assessment-016B",
+  "speaker": "16M",
+  "role": "nonword",
+  "snr_db": 29.100000381469727,
+  "dur": 11.74
+ },
+ {
+  "split": "test",
+  "id": "16M-Assessment-017B",
+  "speaker": "16M",
+  "role": "nonword",
+  "snr_db": 25.899999618530273,
+  "dur": 10.84
+ },
+ {
+  "split": "test",
+  "id": "16M-Assessment-018B",
+  "speaker": "16M",
+  "role": "nonword",
+  "snr_db": 27.299999237060547,
+  "dur": 12.23
+ },
+ {
+  "split": "test",
+  "id": "16M-Assessment-019B",
+  "speaker": "16M",
+  "role": "nonword",
+  "snr_db": 30.100000381469727,
+  "dur": 12.33
+ },
+ {
+  "split": "test",
+  "id": "16M-Assessment-020B",
+  "speaker": "16M",
+  "role": "nonword",
+  "snr_db": 27.600000381469727,
+  "dur": 12.62
+ },
+ {
+  "split": "test",
+  "id": "16M-Assessment-021B",
+  "speaker": "16M",
+  "role": "nonword",
+  "snr_db": 29.399999618530273,
+  "dur": 12.0
+ },
+ {
+  "split": "test",
+  "id": "16M-Assessment-022A",
+  "speaker": "16M",
+  "role": "primary",
+  "snr_db": 27.700000762939453,
+  "dur": 11.71
+ },
+ {
+  "split": "test",
+  "id": "16M-Assessment-023A",
+  "speaker": "16M",
+  "role": "primary",
+  "snr_db": 24.200000762939453,
+  "dur": 13.84
+ },
+ {
+  "split": "test",
+  "id": "16M-Assessment-024A",
+  "speaker": "16M",
+  "role": "primary",
+  "snr_db": 24.700000762939453,
+  "dur": 12.69
+ },
+ {
+  "split": "test",
+  "id": "16M-Assessment-025A",
+  "speaker": "16M",
+  "role": "primary",
+  "snr_db": 21.200000762939453,
+  "dur": 12.11
+ },
+ {
+  "split": "test",
+  "id": "16M-Assessment-026A",
+  "speaker": "16M",
+  "role": "primary",
+  "snr_db": 24.200000762939453,
+  "dur": 12.18
+ },
+ {
+  "split": "test",
+  "id": "16M-Assessment-027A",
+  "speaker": "16M",
+  "role": "primary",
+  "snr_db": 25.299999237060547,
+  "dur": 11.24
+ },
+ {
+  "split": "test",
+  "id": "16M-Assessment-028A",
+  "speaker": "16M",
+  "role": "primary",
+  "snr_db": 25.100000381469727,
+  "dur": 10.8
+ },
+ {
+  "split": "test",
+  "id": "16M-Assessment-029A",
+  "speaker": "16M",
+  "role": "primary",
+  "snr_db": 20.899999618530273,
+  "dur": 13.56
+ },
+ {
+  "split": "test",
+  "id": "16M-Assessment-030A",
+  "speaker": "16M",
+  "role": "primary",
+  "snr_db": 16.5,
+  "dur": 8.97
+ },
+ {
+  "split": "test",
+  "id": "16M-Assessment-031C",
+  "speaker": "16M",
+  "role": "primary",
+  "snr_db": 25.899999618530273,
+  "dur": 8.17
+ },
+ {
+  "split": "test",
+  "id": "16M-Assessment-032C",
+  "speaker": "16M",
+  "role": "primary",
+  "snr_db": 23.0,
+  "dur": 6.59
+ },
+ {
+  "split": "test",
+  "id": "16M-Assessment-033C",
+  "speaker": "16M",
+  "role": "primary",
+  "snr_db": 27.100000381469727,
+  "dur": 6.25
+ },
+ {
+  "split": "test",
+  "id": "16M-Assessment-034C",
+  "speaker": "16M",
+  "role": "primary",
+  "snr_db": 25.0,
+  "dur": 7.0
+ },
+ {
+  "split": "test",
+  "id": "16M-Assessment-035C",
+  "speaker": "16M",
+  "role": "primary",
+  "snr_db": 25.799999237060547,
+  "dur": 7.44
+ },
+ {
+  "split": "test",
+  "id": "16M-Assessment-036C",
+  "speaker": "16M",
+  "role": "primary",
+  "snr_db": 24.899999618530273,
+  "dur": 7.29
+ },
+ {
+  "split": "test",
+  "id": "16M-Assessment-037C",
+  "speaker": "16M",
+  "role": "primary",
+  "snr_db": 26.100000381469727,
+  "dur": 7.5
+ },
+ {
+  "split": "test",
+  "id": "16M-Assessment-038C",
+  "speaker": "16M",
+  "role": "primary",
+  "snr_db": 22.899999618530273,
+  "dur": 6.73
+ },
+ {
+  "split": "test",
+  "id": "16M-Assessment-039C",
+  "speaker": "16M",
+  "role": "primary",
+  "snr_db": 24.299999237060547,
+  "dur": 6.76
+ },
+ {
+  "split": "test",
+  "id": "16M-Assessment-040C",
+  "speaker": "16M",
+  "role": "primary",
+  "snr_db": 23.799999237060547,
+  "dur": 6.27
+ },
+ {
+  "split": "test",
+  "id": "16M-Assessment-041C",
+  "speaker": "16M",
+  "role": "primary",
+  "snr_db": 26.200000762939453,
+  "dur": 6.27
+ },
+ {
+  "split": "test",
+  "id": "16M-Assessment-042C",
+  "speaker": "16M",
+  "role": "primary",
+  "snr_db": 21.100000381469727,
+  "dur": 7.85
+ },
+ {
+  "split": "test",
+  "id": "16M-Assessment-043C",
+  "speaker": "16M",
+  "role": "primary",
+  "snr_db": 25.299999237060547,
+  "dur": 10.86
+ },
+ {
+  "split": "test",
+  "id": "16M-Assessment-046B",
+  "speaker": "16M",
+  "role": "nonword",
+  "snr_db": 11.100000381469727,
+  "dur": 5.2
+ },
+ {
+  "split": "test",
+  "id": "16M-Assessment-047B",
+  "speaker": "16M",
+  "role": "nonword",
+  "snr_db": 22.799999237060547,
+  "dur": 12.04
+ },
+ {
+  "split": "test",
+  "id": "16M-Assessment-048B",
+  "speaker": "16M",
+  "role": "nonword",
+  "snr_db": 23.299999237060547,
+  "dur": 11.47
+ },
+ {
+  "split": "test",
+  "id": "16M-Assessment-049B",
+  "speaker": "16M",
+  "role": "nonword",
+  "snr_db": 24.600000381469727,
+  "dur": 11.25
+ },
+ {
+  "split": "test",
+  "id": "16M-Assessment-050C",
+  "speaker": "16M",
+  "role": "primary",
+  "snr_db": 23.700000762939453,
+  "dur": 7.13
+ },
+ {
+  "split": "test",
+  "id": "16M-Assessment-051C",
+  "speaker": "16M",
+  "role": "primary",
+  "snr_db": 22.399999618530273,
+  "dur": 7.87
+ },
+ {
+  "split": "test",
+  "id": "16M-Assessment-052C",
+  "speaker": "16M",
+  "role": "primary",
+  "snr_db": 23.200000762939453,
+  "dur": 7.21
+ },
+ {
+  "split": "test",
+  "id": "16M-Assessment-053C",
+  "speaker": "16M",
+  "role": "primary",
+  "snr_db": 24.299999237060547,
+  "dur": 7.21
+ },
+ {
+  "split": "test",
+  "id": "16M-Assessment-054C",
+  "speaker": "16M",
+  "role": "primary",
+  "snr_db": 21.799999237060547,
+  "dur": 7.58
+ },
+ {
+  "split": "test",
+  "id": "16M-Assessment-055C",
+  "speaker": "16M",
+  "role": "primary",
+  "snr_db": 23.100000381469727,
+  "dur": 8.65
+ },
+ {
+  "split": "test",
+  "id": "30F-Assessment-001A",
+  "speaker": "30F",
+  "role": "primary",
+  "snr_db": 1.2000000476837158,
+  "dur": 8.54
+ },
+ {
+  "split": "test",
+  "id": "30F-Assessment-002B",
+  "speaker": "30F",
+  "role": "nonword",
+  "snr_db": 31.799999237060547,
+  "dur": 17.32
+ },
+ {
+  "split": "test",
+  "id": "30F-Assessment-003B",
+  "speaker": "30F",
+  "role": "nonword",
+  "snr_db": 31.799999237060547,
+  "dur": 17.32
+ },
+ {
+  "split": "test",
+  "id": "30F-Assessment-004B",
+  "speaker": "30F",
+  "role": "nonword",
+  "snr_db": 31.799999237060547,
+  "dur": 14.84
+ },
+ {
+  "split": "test",
+  "id": "30F-Assessment-005B",
+  "speaker": "30F",
+  "role": "nonword",
+  "snr_db": 32.400001525878906,
+  "dur": 14.51
+ },
+ {
+  "split": "test",
+  "id": "30F-Assessment-006B",
+  "speaker": "30F",
+  "role": "nonword",
+  "snr_db": 30.100000381469727,
+  "dur": 15.06
+ },
+ {
+  "split": "test",
+  "id": "30F-Assessment-007B",
+  "speaker": "30F",
+  "role": "nonword",
+  "snr_db": 30.799999237060547,
+  "dur": 15.08
+ },
+ {
+  "split": "test",
+  "id": "30F-Assessment-008B",
+  "speaker": "30F",
+  "role": "nonword",
+  "snr_db": 27.200000762939453,
+  "dur": 14.23
+ },
+ {
+  "split": "test",
+  "id": "30F-Assessment-009B",
+  "speaker": "30F",
+  "role": "nonword",
+  "snr_db": 32.29999923706055,
+  "dur": 14.38
+ },
+ {
+  "split": "test",
+  "id": "30F-Assessment-010B",
+  "speaker": "30F",
+  "role": "nonword",
+  "snr_db": 33.70000076293945,
+  "dur": 15.36
+ },
+ {
+  "split": "test",
+  "id": "30F-Assessment-011B",
+  "speaker": "30F",
+  "role": "nonword",
+  "snr_db": 31.799999237060547,
+  "dur": 14.63
+ },
+ {
+  "split": "test",
+  "id": "30F-Assessment-012A",
+  "speaker": "30F",
+  "role": "primary",
+  "snr_db": 35.70000076293945,
+  "dur": 12.77
+ },
+ {
+  "split": "test",
+  "id": "30F-Assessment-013B",
+  "speaker": "30F",
+  "role": "nonword",
+  "snr_db": 29.700000762939453,
+  "dur": 14.63
+ },
+ {
+  "split": "test",
+  "id": "30F-Assessment-014B",
+  "speaker": "30F",
+  "role": "nonword",
+  "snr_db": 29.700000762939453,
+  "dur": 14.63
+ },
+ {
+  "split": "test",
+  "id": "30F-Assessment-015B",
+  "speaker": "30F",
+  "role": "nonword",
+  "snr_db": 33.0,
+  "dur": 15.14
+ },
+ {
+  "split": "test",
+  "id": "30F-Assessment-016B",
+  "speaker": "30F",
+  "role": "nonword",
+  "snr_db": 32.400001525878906,
+  "dur": 14.06
+ },
+ {
+  "split": "test",
+  "id": "30F-Assessment-017B",
+  "speaker": "30F",
+  "role": "nonword",
+  "snr_db": 32.29999923706055,
+  "dur": 14.16
+ },
+ {
+  "split": "test",
+  "id": "30F-Assessment-018B",
+  "speaker": "30F",
+  "role": "nonword",
+  "snr_db": 30.600000381469727,
+  "dur": 14.5
+ },
+ {
+  "split": "test",
+  "id": "30F-Assessment-019B",
+  "speaker": "30F",
+  "role": "nonword",
+  "snr_db": 32.5,
+  "dur": 14.34
+ },
+ {
+  "split": "test",
+  "id": "30F-Assessment-020B",
+  "speaker": "30F",
+  "role": "nonword",
+  "snr_db": 30.899999618530273,
+  "dur": 15.06
+ },
+ {
+  "split": "test",
+  "id": "30F-Assessment-021A",
+  "speaker": "30F",
+  "role": "primary",
+  "snr_db": 31.299999237060547,
+  "dur": 10.82
+ },
+ {
+  "split": "test",
+  "id": "30F-Assessment-022A",
+  "speaker": "30F",
+  "role": "primary",
+  "snr_db": 31.299999237060547,
+  "dur": 10.82
+ },
+ {
+  "split": "test",
+  "id": "30F-Assessment-023A",
+  "speaker": "30F",
+  "role": "primary",
+  "snr_db": 31.399999618530273,
+  "dur": 10.92
+ },
+ {
+  "split": "test",
+  "id": "30F-Assessment-024A",
+  "speaker": "30F",
+  "role": "primary",
+  "snr_db": 29.0,
+  "dur": 10.96
+ },
+ {
+  "split": "test",
+  "id": "30F-Assessment-025A",
+  "speaker": "30F",
+  "role": "primary",
+  "snr_db": 22.5,
+  "dur": 11.92
+ },
+ {
+  "split": "test",
+  "id": "30F-Assessment-026A",
+  "speaker": "30F",
+  "role": "primary",
+  "snr_db": 28.200000762939453,
+  "dur": 10.87
+ },
+ {
+  "split": "test",
+  "id": "30F-Assessment-027A",
+  "speaker": "30F",
+  "role": "primary",
+  "snr_db": 27.899999618530273,
+  "dur": 9.03
+ },
+ {
+  "split": "test",
+  "id": "30F-Assessment-028A",
+  "speaker": "30F",
+  "role": "primary",
+  "snr_db": 29.700000762939453,
+  "dur": 12.04
+ },
+ {
+  "split": "test",
+  "id": "30F-Assessment-029A",
+  "speaker": "30F",
+  "role": "primary",
+  "snr_db": 26.899999618530273,
+  "dur": 15.08
+ },
+ {
+  "split": "test",
+  "id": "30F-Assessment-030C",
+  "speaker": "30F",
+  "role": "primary",
+  "snr_db": 30.399999618530273,
+  "dur": 8.09
+ },
+ {
+  "split": "test",
+  "id": "30F-Assessment-031C",
+  "speaker": "30F",
+  "role": "primary",
+  "snr_db": 30.399999618530273,
+  "dur": 8.09
+ },
+ {
+  "split": "test",
+  "id": "30F-Assessment-032C",
+  "speaker": "30F",
+  "role": "primary",
+  "snr_db": 27.700000762939453,
+  "dur": 6.92
+ },
+ {
+  "split": "test",
+  "id": "30F-Assessment-033C",
+  "speaker": "30F",
+  "role": "primary",
+  "snr_db": 29.799999237060547,
+  "dur": 6.88
+ },
+ {
+  "split": "test",
+  "id": "30F-Assessment-034C",
+  "speaker": "30F",
+  "role": "primary",
+  "snr_db": 30.5,
+  "dur": 7.49
+ },
+ {
+  "split": "test",
+  "id": "30F-Assessment-035C",
+  "speaker": "30F",
+  "role": "primary",
+  "snr_db": 30.100000381469727,
+  "dur": 8.3
+ },
+ {
+  "split": "test",
+  "id": "30F-Assessment-036C",
+  "speaker": "30F",
+  "role": "primary",
+  "snr_db": 27.299999237060547,
+  "dur": 8.6
+ },
+ {
+  "split": "test",
+  "id": "30F-Assessment-037C",
+  "speaker": "30F",
+  "role": "primary",
+  "snr_db": 30.799999237060547,
+  "dur": 7.56
+ },
+ {
+  "split": "test",
+  "id": "30F-Assessment-038C",
+  "speaker": "30F",
+  "role": "primary",
+  "snr_db": 29.600000381469727,
+  "dur": 7.28
+ },
+ {
+  "split": "test",
+  "id": "30F-Assessment-039C",
+  "speaker": "30F",
+  "role": "primary",
+  "snr_db": 30.799999237060547,
+  "dur": 7.26
+ },
+ {
+  "split": "test",
+  "id": "30F-Assessment-040C",
+  "speaker": "30F",
+  "role": "primary",
+  "snr_db": 28.600000381469727,
+  "dur": 6.83
+ },
+ {
+  "split": "test",
+  "id": "30F-Assessment-041C",
+  "speaker": "30F",
+  "role": "primary",
+  "snr_db": 30.5,
+  "dur": 6.84
+ },
+ {
+  "split": "test",
+  "id": "30F-Assessment-042C",
+  "speaker": "30F",
+  "role": "primary",
+  "snr_db": 29.299999237060547,
+  "dur": 6.5
+ },
+ {
+  "split": "test",
+  "id": "30F-Assessment-043C",
+  "speaker": "30F",
+  "role": "primary",
+  "snr_db": 26.899999618530273,
+  "dur": 8.45
+ },
+ {
+  "split": "test",
+  "id": "30F-Assessment-046B",
+  "speaker": "30F",
+  "role": "nonword",
+  "snr_db": 31.700000762939453,
+  "dur": 13.47
+ },
+ {
+  "split": "test",
+  "id": "30F-Assessment-047B",
+  "speaker": "30F",
+  "role": "nonword",
+  "snr_db": 31.700000762939453,
+  "dur": 13.47
+ },
+ {
+  "split": "test",
+  "id": "30F-Assessment-048B",
+  "speaker": "30F",
+  "role": "nonword",
+  "snr_db": 32.099998474121094,
+  "dur": 14.36
+ },
+ {
+  "split": "test",
+  "id": "30F-Assessment-049B",
+  "speaker": "30F",
+  "role": "nonword",
+  "snr_db": 31.0,
+  "dur": 14.32
+ },
+ {
+  "split": "test",
+  "id": "30F-Assessment-050C",
+  "speaker": "30F",
+  "role": "primary",
+  "snr_db": 30.299999237060547,
+  "dur": 7.24
+ },
+ {
+  "split": "test",
+  "id": "30F-Assessment-051C",
+  "speaker": "30F",
+  "role": "primary",
+  "snr_db": 30.299999237060547,
+  "dur": 7.24
+ },
+ {
+  "split": "test",
+  "id": "30F-Assessment-052C",
+  "speaker": "30F",
+  "role": "primary",
+  "snr_db": 31.100000381469727,
+  "dur": 7.53
+ },
+ {
+  "split": "test",
+  "id": "30F-Assessment-053C",
+  "speaker": "30F",
+  "role": "primary",
+  "snr_db": 27.799999237060547,
+  "dur": 8.88
+ },
+ {
+  "split": "test",
+  "id": "30F-Assessment-054C",
+  "speaker": "30F",
+  "role": "primary",
+  "snr_db": 29.200000762939453,
+  "dur": 8.09
+ },
+ {
+  "split": "test",
+  "id": "30F-Assessment-055C",
+  "speaker": "30F",
+  "role": "primary",
+  "snr_db": 27.600000381469727,
+  "dur": 7.71
+ }
+]

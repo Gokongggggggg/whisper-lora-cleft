@@ -1,0 +1,41 @@
+{
+ "log": [
+  {
+   "epoch": 1,
+   "train_loss": 3.1709,
+   "val_wer": 83.12,
+   "epoch_sec": 217.6
+  },
+  {
+   "epoch": 2,
+   "train_loss": 1.5707,
+   "val_wer": 51.75,
+   "epoch_sec": 155.4
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.3382,
+   "val_wer": 48.25,
+   "epoch_sec": 158.8
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.199,
+   "val_wer": 35.99,
+   "epoch_sec": 153.5
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.1492,
+   "val_wer": 32.8,
+   "epoch_sec": 149.1
+  },
+  {
+   "epoch": 6,
+   "train_loss": 0.13,
+   "val_wer": 35.99,
+   "epoch_sec": 160.8
+  }
+ ],
+ "best_val_wer": 32.8
+}

@@ -1,0 +1,103 @@
+{
+ "version": "1.0",
+ "rule": "exclude from primary metrics if estimated SNR < 8 dB (frame-RMS p90-p10, 23ms frames); sensitivity analysis reports all-utts WER; identical rule for B0/E1/E2",
+ "threshold_db": 8,
+ "flagged_count": 15,
+ "flagged_ids": [
+  {
+   "id": "09M-Assessment-015B",
+   "split": "val",
+   "snr_db": 0.699999988079071,
+   "role": "nonword"
+  },
+  {
+   "id": "09M-Assessment-016B",
+   "split": "val",
+   "snr_db": 0.699999988079071,
+   "role": "nonword"
+  },
+  {
+   "id": "09M-Assessment-014B",
+   "split": "val",
+   "snr_db": 0.800000011920929,
+   "role": "nonword"
+  },
+  {
+   "id": "09M-Assessment-025A",
+   "split": "val",
+   "snr_db": 0.800000011920929,
+   "role": "primary"
+  },
+  {
+   "id": "14F-Assessment-001A",
+   "split": "val",
+   "snr_db": 0.800000011920929,
+   "role": "primary"
+  },
+  {
+   "id": "30F-Assessment-001A",
+   "split": "test",
+   "snr_db": 1.2000000476837158,
+   "role": "primary"
+  },
+  {
+   "id": "03F-Assessment-013B",
+   "split": "test",
+   "snr_db": 6.599999904632568,
+   "role": "nonword"
+  },
+  {
+   "id": "05M-Assessment-011B",
+   "split": "train",
+   "snr_db": 7.0,
+   "role": "nonword"
+  },
+  {
+   "id": "05M-Assessment-005C",
+   "split": "train",
+   "snr_db": 7.199999809265137,
+   "role": "primary"
+  },
+  {
+   "id": "03F-Assessment-009B",
+   "split": "test",
+   "snr_db": 7.300000190734863,
+   "role": "nonword"
+  },
+  {
+   "id": "03F-Assessment-016B",
+   "split": "test",
+   "snr_db": 7.599999904632568,
+   "role": "nonword"
+  },
+  {
+   "id": "03F-Assessment-005B",
+   "split": "test",
+   "snr_db": 7.800000190734863,
+   "role": "nonword"
+  },
+  {
+   "id": "05M-Assessment-002C",
+   "split": "train",
+   "snr_db": 7.900000095367432,
+   "role": "primary"
+  },
+  {
+   "id": "05M-Assessment-014C",
+   "split": "train",
+   "snr_db": 7.900000095367432,
+   "role": "primary"
+  },
+  {
+   "id": "03F-Assessment-045B",
+   "split": "test",
+   "snr_db": 7.900000095367432,
+   "role": "nonword"
+  }
+ ],
+ "speaker_notes": {
+  "03F": "consistently noisy (median 13.7 dB); kept in test for UCLP/age coverage; 5 worst utts are nonwords",
+  "05M": "noisy (median 9.4 dB); train-only, natural noise augmentation",
+  "36M": "median 18.1 dB p10 14.4 \u2014 borderline, watch per-speaker WER breakdown"
+ }
+}
