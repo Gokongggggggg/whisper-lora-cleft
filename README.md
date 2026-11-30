@@ -1,85 +1,287 @@
-# LoRA Adaptation of Whisper for Cleft Speech — Model Track
+# LoRA Adaptation of Whisper for Cleft Speech
 
-Eksperimen **model-track only** (bukan aplikasi): mengukur gap WER Whisper pretrained antara clean speech dan cleft speech anak (UPX/UltraSuite), lalu menutup gap itu dengan LoRA fine-tuning. UI/streaming/deployment = PRD terpisah.
+Studi **model-track** (bukan aplikasi): mengukur seberapa besar gap akurasi ASR umum pada suara anak dengan *cleft lip and palate* (CLP), dan seberapa banyak gap itu bisa ditutup dengan LoRA fine-tuning pada data klinis kecil (~80 menit, 29 anak). UI/streaming/deployment berada di luar scope (PRD terpisah).
 
-**Hasil headline** (frozen test set identik, 5 speaker / 1061 kata):
+---
 
-| Kondisi | Model | WER | CER |
+## 1. Hasil utama (TL;DR)
+
+Test set frozen yang **identik** untuk semua kondisi (5 speaker tak terlihat saat training, 1061 kata):
+
+| Kondisi | Model | Audio | WER | CER |
+|---|---|---|---|---|
+| **B0** | Whisper `small.en` pretrained | LibriSpeech test-clean (dewasa, bersih) | **3.89%** | 2.17% |
+| **E1** | Whisper `small.en` pretrained | UPX cleft test (anak CLP) | **49.25%** | 37.69% |
+| **E2** | Whisper `small.en` + **LoRA r16** | UPX cleft test (identik E1) | **13.25%** | 9.69% |
+
+- **Gap B0→E1 = 45.4 poin absolut (12.7×)** — ASR umum yang nyaris sempurna di clean speech jatuh ke ~50% WER di cleft speech.
+- **LoRA menutup 79.4% gap tersebut** (E1→E2: −36.0 poin, −73% relative) dengan hanya **1.77M parameter trainable (0.73%)**.
+- Per-utterance: **100 membaik / 7 memburuk / 47 tetap** (mayoritas "tetap" sudah 0% sejak E1).
+
+---
+
+## 2. Masalah & motivasi
+
+Anak dengan cleft lip and palate (CLP) punya karakteristik artikulasi yang berbeda (hipernasalitas, konsonan lemah, kompensasi glotal). ASR umum dilatih di suara dewasa tipikal → gagal mengenali suara mereka. Untuk teknologi bantu terapi wicara (misal latihan pengucapan dengan feedback ASR), perlu diketahui:
+
+1. **G1**: Seberapa besar gap WER antara clean speech dan cleft speech pada model pretrained?
+2. **G2**: Bisakah adaptasi murah (LoRA, bukan full fine-tune) menutup gap itu secara signifikan?
+3. **G3**: Bagaimana pola error berubah sebelum vs sesudah adaptasi?
+
+Novelty: dari penelusuran literatur terverifikasi (20 claims, lihat §8), **tidak ditemukan prior work yang memakai corpus UltraSuite/UPX cleft untuk evaluasi ASR** — studi ini yang pertama sejauh yang terdokumentasi.
+
+---
+
+## 3. Data
+
+### 3.1 UPX Cleft (UltraSuite core-cleft)
+- 29 anak berbahasa Inggris (aksen Skotlandia), umur 3.4–10.8 tahun, 3 tipe cleft: CP / UCLP / BCLP
+- Direkam SLT di lingkungan rumah sakit; tiap utterance = wav (22.05kHz mono 16-bit) + prompt text
+- **Lisensi CC BY-NC 4.0** (non-commercial) — data TIDAK didistribusikan via git; download via rsync (lihat §9)
+
+Prompt types (didekode dari data — dokumentasi resmi tidak merinci):
+
+| Tipe | Jumlah | Isi | Peran dalam eksperimen |
 |---|---|---|---|
-| B0 | whisper small.en, LibriSpeech test-clean | 3.89% | 2.17% |
-| E1 | whisper small.en, cleft test | 49.25% | 37.69% |
-| **E2** | **+ LoRA r16 (0.73% params)** | **13.25%** | **9.69%** |
+| A | 303 utt | wordlist kata nyata (46 prompt unik, termasuk counting "1 2 3…10") | **primary** |
+| B | 576 utt | **nonwords** 1 kata (18 unik: acha, afa, aka, …) | secondary (lihat §6.3) |
+| C | 470 utt | kalimat kata nyata (14 unik, mis. "Funny Shaun is washing a dirty dish") | **primary** |
+| E | 92 utt | tugas menelan ("swallow cor beg") — bukan target transkripsi | **excluded** |
 
-LoRA menutup **79.3%** gap B0→E1. Detail + limitations: [`reports/FINAL_REPORT.md`](reports/FINAL_REPORT.md).
+Bonus: `labels-cleft` = 291 TextGrid transkripsi manual SLT (21/29 speaker) — aset untuk error analysis lanjutan.
 
-## Struktur project
+### 3.2 Split (FROZEN v1.0 — `reports/split_manifest.json`, sha256 di dalam file)
 
-Satu stage pipeline = satu folder bernomor di `pipeline/`, isinya .py stage itu. Jalanin berurutan 01→06, atau pakai orchestrator.
+Split **by speaker** (bukan by utterance) → tidak ada speaker leakage:
+
+| Split | Speakers | Primary utts | Primary words | Nonword utts |
+|---|---|---|---|---|
+| train | 21 | 486 | 3,325 | 400 |
+| val | 3 (09M, 12F, 14F) | 95 | 638 | 67 |
+| test | 5 (01M, 03F, 11M, 16M, 30F) | 154 | **1,061** | 108 |
+
+- Test meng-cover **ketiga tipe cleft** (BCLP 01M · UCLP 03F, 16M · CP 11M, 30F) dan rentang umur 4.4–10.4 tahun.
+- Speaker dengan data sangat tipis (19F: 4 utt, 26M: 2, 32M: 2, 34M: 5, 05M: 13) → **train-only**, tidak layak jadi test.
+- Sesi Therapy (hanya ada di 01M, 14F) → train-only; semua evaluasi pakai sesi Assessment saja.
+- Split dibekukan **sebelum** evaluasi apa pun dijalankan.
+
+### 3.3 Baseline clean (B0)
+LibriSpeech test-clean, subset 49 utt / 1,079 kata / 26 speaker (seed 42) — word-budget disamakan dengan test cleft (1,061 kata) agar perbandingan gap apple-to-apple.
+
+### 3.4 Quality control (noise)
+- Audit SNR semua 1,310 utt (estimasi: p90−p10 frame-RMS dB, frame 23ms) → `reports/snr_audit.json`
+- Median SNR 24.9 dB (mayoritas bersih). Pengecualian: speaker 03F median 13.7 dB (recording noisy), 05M 9.4 dB (train-only), 3 utt artifact awal-sesi (~1 dB)
+- **Rule (frozen)**: SNR < 8 dB → excluded dari metric primary, tetap dihitung di sensitivity analysis (all-utts). 15 utt ke-flag; dampak di test primary hanya 1 utt.
+- **Tanpa denoising** — preprocessing (trim silence) identik untuk semua kondisi agar perbandingan B0/E1/E2 tetap bersih.
+
+---
+
+## 4. Metode
+
+### 4.1 Model & LoRA
+- Base: **Whisper `small.en`** (243.5M params)
+- LoRA (PEFT): r=16, alpha=32, dropout=0.05, target `q_proj`+`v_proj` di attention **encoder+decoder** → **1,769,472 params trainable (0.73%)**
+- Training: AdamW lr 1e-4, linear schedule + warmup 20 steps, batch 1 × grad-accum 16 (efektif 16), fp16 + gradient checkpointing → **muat di RTX 4050 6GB laptop** (~150–220 s/epoch)
+- Data latih: 483 primary utts dari 21 speaker train (utt ber-SNR rendah di-exclude); nonwords TIDAK dipakai latihan
+- Early stopping di **val WER** (3 speaker yang tak terlihat)
+
+Kurva training (bukti: `models/lora_cleft/train_log.json`):
+
+| Epoch | Train loss | Val WER |
+|---|---|---|
+| 1 | 3.17 | 83.12% |
+| 2 | 1.57 | 51.75% |
+| 3 | 0.34 | 48.25% |
+| 4 | 0.20 | 35.99% |
+| 5 | 0.15 | **32.80%** ← best |
+| 6 | 0.13 | 35.99% (naik → overfit mulai, early stop pakai checkpoint epoch 5) |
+
+### 4.2 Protokol evaluasi (v1.1, FROZEN — identik untuk B0/E1/E2)
+
+Dua komponen kritis yang ditemukan lewat eksperimen (tanpa ini E1 = 330% WER, lihat §6.2):
+
+1. **Anti-hallucination decoding**: `no_repeat_ngram_size=3, repetition_penalty=1.2, max_new_tokens=80` — Whisper rawan repetition-loop di audio anak yang pelan/mumbling.
+2. **Custom text normalizer** (`pipeline/common/normalization.py`): lowercase → strip punctuation → **per-digit expansion** ("1 2 3" ≡ "123" ≡ "one two three" → semuanya "one two three") → buang filler (uh/um/hmm) → collapse spaces.
+   - Menggantikan `EnglishTextNormalizer` bawaan Whisper yang meng-collapse deretan angka jadi digit concat ("one two three"→"123") — asimetrik dan fatal untuk counting-prompt tipe A.
+
+Metrik: **WER** (jiwer, primary), **CER** (secondary), breakdown S/D/I, per-speaker, RTF (sanity check). Normalisasi diterapkan identik ke reference dan hypothesis di semua kondisi.
+
+### 4.3 Desain eksperimen
+
+| Kond | Model | Audio | Menjawab |
+|---|---|---|---|
+| B0 | pretrained | clean (LibriSpeech) | sistem normal sebagus apa? |
+| E1 | pretrained | cleft test | gap-nya seberapa besar? |
+| E2 | LoRA-merged | cleft test (**identik E1**) | adaptasi menutup berapa % gap? |
+
+---
+
+## 5. Hasil lengkap
+
+### 5.1 Headline
+
+| Kond | WER primary | WER all-utts (sensitivitas) | CER | S | D | I | RTF |
+|---|---|---|---|---|---|---|---|
+| B0 clean | **3.89%** | 3.89% | 2.17% | 25 | 12 | 5 | 0.203 |
+| E1 cleft pretrained | **49.25%** | 49.39% | 37.69% | 267 | 33 | 224 | 0.130 |
+| E2 cleft LoRA | **13.25%** | 13.50% | 9.69% | 103 | 29 | 9 | 0.039 |
+
+Sensitivity analysis (mengikutkan utt ber-SNR rendah) mengubah WER < 0.15 poin → rule exclusion tidak mengemudi hasil.
+
+### 5.2 Per-speaker (test)
+
+| Speaker | Cleft | Umur | E1 WER | E2 WER | Δ |
+|---|---|---|---|---|---|
+| 01M | BCLP | 10.4 | 77.03% | 40.09% | −36.9 |
+| 03F | UCLP | 5.8 | 33.80% | 11.74% | −22.1 |
+| 11M | CP | 4.4 | 82.03% | 11.98% | **−70.1** |
+| 16M | UCLP | 9.3 | 23.08% | 0.48% | −22.6 |
+| 30F | CP | 7.4 | 26.96% | 0.00% | −27.0 |
+
+- Semua speaker membaik. Gain terbesar di speaker terberat (11M: 82→12%).
+- 01M (BCLP, bilateral = biasanya paling berat) tetap tertinggi pasca-adaptasi (40%) → konsisten literatur bahwa severe CLP residual-nya tinggi (arXiv 2608.00186: severe 52% bahkan setelah full fine-tune).
+- Variabilitas antar-speaker E1 (23–82%) = proxy severity yang tidak berlabel di corpus ini.
+
+### 5.3 Nonwords — bukti adaptasi akustik, bukan hafalan
+
+Nonwords (acha, afa, aka, …) **tidak pernah dilatih**. Kalau E2 cuma "menghafal prompt", nonword tidak akan membaik:
+
+| | WER | CER | Insertions |
+|---|---|---|---|
+| E1 (pretrained) | 303.88% | 319.39% | 239 |
+| E2 (LoRA) | 207.77% | **145.15%** | 116 |
+
+- CER nonword turun >50% → adaptasi akustik general ke materi yang tak pernah dilihat.
+- WER nonword >100% di kedua kondisi = **lexicon bias Whisper**: nonword "dikoreksi" jadi kata nyata (mis. "acha"→"a cha…"). Karena itu nonword WER tidak dibaca sebagai akurasi, hanya CER + insertion count (keputusan protokol sejak awal, §4.2).
+
+### 5.4 Error analysis (E1 → E2, detail: `reports/M4_error_analysis.md`)
+
+**100 utt membaik · 7 memburuk · 47 tetap.** Contoh before/after:
+
+```
+03F-Assessment-034C   (WER 271% → 0%)
+  ref: funny shaun is washing a dirty dish
+  E1 : youre too quick funny sean is washing a dirty dish you try it
+       without me funny sean is washing the dirty dish your turn okay
+  E2 : funny shaun is washing a dirty dish
+
+30F-Assessment-029A   (WER 225% → 0%)
+  ref: a can a cheer a shock a sack
+  E1 : a can a cheer a shulk a sack a can a cheer a shulk a snack
+       and a sack at the end sack good girl
+  E2 : a can a cheer a shock a sack
+```
+
+Pola yang terlihat:
+- **Insertion collapse 224 → 9.** Sumber insertion E1 sebagian besar adalah *suara terapis/penguji yang ikut terekam* ("good girl", "your turn", "lets try that one again") + pengulangan anak — audio klinis memang berisi lebih dari sekadar prompt. Model LoRA belajar boundary prompt sehingga berhenti mentranskrip suara latar.
+- Substitusi E1 didominasi dua kelas: (a) *homophone spelling* (shaun→sean, stewarts→stuarts) — ortografi prompt, bukan salah dengar; (b) *konsonan khas cleft* (sock→got, chap→chat, tore→tour).
+- Sisa error E2 = konsonan artikulasi nyata (tore→core, sam→stand, bus→grass, sock→scot) — error yang memang mencerminkan produksi bicara anak, bukan kegagalan model.
+- 7 regresi semuanya minor (delta kecil), tidak ada pola sistemik.
+
+---
+
+## 6. Diskusi
+
+### 6.1 Konteks literatur (deep-research: 102 agent, 20 klaim terverifikasi — detail `reports/FINDINGS.md` F7)
+
+| Temuan kami | Pembanding terverifikasi |
+|---|---|
+| E1 = 49.25% | Whisper-small pretrained di CLP: pooled WER 62.46% (arXiv 2609.03982) |
+| E2 = 13.25% (−73% rel) | Severity-aware FT CLP: 62.46→22.72% (2609.03982); MyST child-speech FT: −35% rel (2309.07927) |
+| B0 = 3.89% | LibriSpeech SOTA <2–4%; child speech zero-shot 18–26% (2502.08587) |
+| LoRA di data 80 mnt | Prior work menolak 2.2 jam/60 speaker sebagai "too small" untuk full FT (2502.08587) → pilihan LoRA tepat skala |
+
+Gain kami (−36 poin) berada di ujung atas rentang literatur, dengan catatan desain kami lebih "mudah" (closed prompt set, lihat limitation).
+
+### 6.2 Temuan metodologis: hallucination Whisper di audio anak
+
+Run pertama tanpa protokol v1.1 menghasilkan **E1 = 330% WER** (I=3,283 pada 1,061 kata) — bukan karena cleft speech-nya, tapi **repetition-loop hallucination** Whisper di audio pelan/mumbling (bukti ekstrem: ref 1 kata → hipotesis "fine" ×446). Ini jebakan yang harus diantisipasi siapa pun yang mengevaluasi Whisper di audio anak/klinis: selalu pakai decoding constraint + inspeksi hipotesis terpanjang sebelum mempercayai angka WER.
+
+### 6.3 Limitations (jujur — wajib dikutip bila memakai hasil ini)
+
+1. **Reference = prompt text (intended transcript)**, bukan transkripsi verbatim. WER mengasumsikan anak mengucapkan prompt persis; disfluency/pengulangan anak dihitung error.
+2. **Closed prompt set**: hanya 60 prompt unik (46 A + 14 C) yang diulang lintas speaker. E2 sebagian mencerminkan kemampuan mengenali prompt lintas speaker = generalisasi *within-corpus*, bukan open-vocabulary ASR. Bukti penyeimbang: nonword (materi tak dilihat) tetap membaik signifikan (§5.3).
+3. **Insertion E1 sebagian = suara terapis** yang terekam di audio klinis → WER E1 sedikit overestimate gap artikulasi murni. Protokol tetap frozen (E2 mendengar audio identik → perbandingan fair).
+4. **Ortografi prompt meng-inflate WER**: homophone (shaun→sean) dihitung substitution padahal fonetis benar.
+5. **Test kecil**: 5 speaker / 1,061 kata → interval kepercayaan lebar; severity tidak berlabel resmi (hanya proxy per-speaker WER).
+6. **Populasi spesifik**: anak aksen Skotlandia 3–11 tahun; generalisasi ke populasi/bahasa lain belum teruji.
+7. **Overfit speaker train** adalah risiko nyata di 80 menit data; mitigasi: speaker-disjoint split + val early stopping (kurva epoch 6 menunjukkan mekanisme ini bekerja).
+8. WER alone adalah indikator utilitas yang lemah di error-rate tinggi khas disordered speech (arXiv 2209.10591) — CER + S/D/I + error analysis kualitatif disertakan sebagai pelengkap.
+
+---
+
+## 7. Struktur project
+
+Satu stage pipeline = satu folder bernomor; tiap folder bisa jalan sendiri, atau pakai orchestrator.
 
 ```
 ├── README.md
 ├── pipeline/
-│   ├── run_pipeline.py       # orchestrator semua stage (idempotent)
+│   ├── run_pipeline.py       # orchestrator (idempotent — skip stage yang output-nya ada)
 │   ├── common/               # dipakai lintas stage
 │   │   ├── normalization.py  # text normalizer protocol v1.1
-│   │   └── eval_whisper.py   # core evaluator (b0/e1/e1-nonword, model apa pun)
-│   ├── 01_data_prep/         # M1: inventory.py → make_split.py → noise_analysis.py
+│   │   └── eval_whisper.py   # core evaluator (kondisi b0/e1/e1-nonword, model apa pun)
+│   ├── 01_data_prep/         # inventory.py → make_split.py → noise_analysis.py
 │   ├── 02_preprocess/        # trim_silence.py, build_b0.py, package_colab.py
-│   ├── 03_eval_pretrained/   # M2: run_evals.py (B0 + E1 + E1-nonword)
-│   ├── 04_train/             # M3: train_lora.py, merge_adapter.py
-│   ├── 05_eval_lora/         # M3: run_evals.py (E2 di test set identik)
-│   └── 06_report/            # M4: error_analysis.py, make_final_report.py
-├── data/
-│   ├── core-cleft/           # dataset UPX mentah: wav+txt, 29 speaker (rsync UltraSuite)
-│   ├── labels-cleft/         # 291 TextGrid transkripsi manual SLT (aset error analysis)
-│   ├── librispeech/          # test-clean (baseline B0, re-download dari openslr.org/resources/12)
-│   └── processed/            # wav hasil trim silence (dipakai semua eval/train)
-├── models/
-│   ├── lora_cleft/           # adapter LoRA terbaik (val WER 32.8%, epoch 5) + train_config/log
-│   └── whisper-small.en-cleft-lora/   # model merged buat inference E2 (regenerate: 04_train/merge_adapter.py)
+│   ├── 03_eval_pretrained/   # run_evals.py  → B0 + E1 + E1-nonword
+│   ├── 04_train/             # train_lora.py, merge_adapter.py
+│   ├── 05_eval_lora/         # run_evals.py  → E2 (test set identik)
+│   └── 06_report/            # error_analysis.py, make_final_report.py
 ├── notebooks/
-│   └── colab_train_eval.ipynb  # runner Colab (eval pakai adapter / retrain dari nol)
-└── reports/                  # SEMUA bukti & hasil (lihat bawah)
+│   └── colab_train_eval.ipynb  # runner Colab: eval pakai adapter / retrain dari nol
+├── data/                     # (gitignored — download via rsync, lihat §9)
+│   ├── core-cleft/           # UPX mentah: wav+txt 29 speaker
+│   ├── labels-cleft/         # 291 TextGrid SLT
+│   ├── librispeech/          # test-clean (B0)
+│   └── processed/            # wav trim silence (input semua eval/train)
+├── models/
+│   ├── lora_cleft/           # adapter terbaik (val 32.8% ep5) + train_config/log — IKUT di git
+│   └── whisper-small.en-cleft-lora/  # merged 465MB (gitignored; regenerate: 04_train/merge_adapter.py)
+└── reports/                  # SEMUA bukti & hasil mentah (ikut di git)
 ```
 
-### reports/ (arsip bukti — jangan dihapus/dipindah)
+### reports/ — arsip bukti
 
 | File | Isi |
 |---|---|
-| `FINAL_REPORT.md` | report lengkap: desain, hasil, limitations, related work |
-| `FINDINGS.md` | living log F1–F9: semua temuan + bukti + keputusan (compaction-safe) |
+| `FINAL_REPORT.md` | report ringkas hasil + limitations + related work |
+| `FINDINGS.md` | log temuan F1–F9: semua angka, bukti, keputusan protokol, dan alasan (termasuk run 330% yang di-supersede) |
 | `M1_report.md` | inventory dataset + alasan split |
-| `M4_error_analysis.md` | 10 improvement terbesar, 7 regresi, pola substitusi |
-| `split_manifest.json` | **split FROZEN v1.0** (+sha256) — jangan diubah setelah eval |
+| `M4_error_analysis.md` | 10 improvement terbesar, 7 regresi, pola substitusi E1/E2 |
+| `split_manifest.json` | **split FROZEN v1.0** + sha256 — jangan diubah setelah eval |
 | `quality_flags.json` | rule SNR<8dB + 15 utt yang di-flag |
-| `inventory.csv`, `snr_audit.json`, `preprocess_log.json`, `b0_manifest.json` | audit trail M1/M2 |
-| `eval_*.json` | hasil mentah per kondisi (b0/e1/e1-nonword × small.en/lora) |
+| `inventory.csv` · `snr_audit.json` · `preprocess_log.json` · `b0_manifest.json` | audit trail M1/M2 |
+| `eval_*.json` | hasil mentah per kondisi (b0/e1/e1-nonword × small.en/lora) — termasuk hipotesis per utterance |
 | `error_analysis.json` | data per-utterance E1 vs E2 |
 
-## Pipeline & reproduce
+---
 
-**Orchestrator:** `pipeline/run_pipeline.py` — 6 stage berurutan, otomatis skip stage yang output-nya udah ada.
+## 8. Menjalankan
 
-```
-data ──► preprocess ──► eval_base ──► train ──► eval_e2 ──► report
-(01)      (02)           (03 B0+E1)    (04 LoRA)  (05 E2)     (06)
-```
+### Orchestrator (disarankan)
 
 ```bash
-python pipeline/run_pipeline.py                # semua stage (idempotent — skip yang done)
+python pipeline/run_pipeline.py                # semua stage, skip yang sudah ada output-nya
 python pipeline/run_pipeline.py --list         # status tiap stage
 python pipeline/run_pipeline.py --from train   # lanjut dari stage tertentu
 python pipeline/run_pipeline.py --only eval_e2
 python pipeline/run_pipeline.py --force        # rerun semua dari nol
 ```
 
-Atau manual per-stage (urutan folder = urutan jalan; semua command dari root project):
+Alur stage:
+
+```
+data ──► preprocess ──► eval_base ──► train ──► eval_e2 ──► report
+(01)      (02)           (03 B0+E1)    (04 LoRA)  (05 E2)     (06)
+```
+
+### Manual per-stage
 
 ```bash
-# 01 — data prep (setelah download core-cleft & labels-cleft via rsync, lihat bawah)
+# 01 — data prep (setelah download data, lihat §9)
 python pipeline/01_data_prep/inventory.py          # statistik per speaker → reports/inventory.csv
 python pipeline/01_data_prep/make_split.py         # split FROZEN → reports/split_manifest.json
-python pipeline/01_data_prep/noise_analysis.py     # SNR audit → snr_audit.json + quality_flags.json
+python pipeline/01_data_prep/noise_analysis.py     # SNR audit → quality_flags.json
 
 # 02 — preprocess
 python pipeline/02_preprocess/trim_silence.py      # → data/processed/cleft/
@@ -89,44 +291,59 @@ python pipeline/02_preprocess/package_colab.py     # (opsional) → colab_bundle
 # 03 — eval pretrained (B0 + E1 + E1-nonword)
 python pipeline/03_eval_pretrained/run_evals.py
 
-# 04 — LoRA training (lokal RTX 4050 6GB bisa; atau Colab via notebooks/)
+# 04 — LoRA training + merge (RTX 4050 6GB cukup; Colab T4 juga)
 python pipeline/04_train/train_lora.py --epochs 6 --r 16 --lr 1e-4
 python pipeline/04_train/merge_adapter.py --out models/whisper-small.en-cleft-lora
 
-# 05 — eval E2 (test set IDENTIK E1)
+# 05 — eval E2 (test set IDENTIK)
 python pipeline/05_eval_lora/run_evals.py
 
-# 06 — error analysis + report final
+# 06 — error analysis + report
 python pipeline/06_report/error_analysis.py
 python pipeline/06_report/make_final_report.py     # → reports/FINAL_REPORT.md
 ```
 
-Download data mentah (butuh rsync; di Windows pakai WSL):
+### Colab (tanpa setup lokal)
+
+Buka `notebooks/colab_train_eval.ipynb` di Colab (T4 GPU): clone repo (perlu PAT karena repo private) → rsync data → **Opsi A** eval E2 pakai adapter yang sudah dilatih (~5 menit) atau **Opsi B** retrain dari nol (~25–45 menit). Adapter LoRA (11MB) ikut di git, jadi tidak wajib training ulang.
+
+---
+
+## 9. Download data (tidak ikut di git)
+
+Butuh `rsync` (Windows: pakai WSL):
 
 ```bash
+# UPX cleft: wav+txt saja (~625MB; file ultrasound .ult sengaja tidak diambil)
 rsync -a --include='*/' --include='*.wav' --include='*.txt' --exclude='*' \
   ultrasuite-rsync.inf.ed.ac.uk::ultrasuite/core-cleft data/
 rsync -a ultrasuite-rsync.inf.ed.ac.uk::ultrasuite/labels-cleft data/
+
+# LibriSpeech test-clean (~330MB, baseline B0)
+mkdir -p data/librispeech
 curl -L -o data/librispeech/test-clean.tar.gz https://www.openslr.org/resources/12/test-clean.tar.gz
 tar -xzf data/librispeech/test-clean.tar.gz -C data/librispeech
 ```
 
-## Keputusan protokol (frozen — alasan detail di `reports/FINDINGS.md`)
+---
 
-- **Protocol v1.1**: anti-hallucination decoding (`no_repeat_ngram_size=3, repetition_penalty=1.2, max_new_tokens=80`) + custom normalizer (`pipeline/common/normalization.py`, per-digit expansion). Berlaku identik B0/E1/E2. Tanpa ini E1 = 330% WER karena repetition loop Whisper di audio anak.
-- **Prompt types**: A (wordlist) + C (sentence) = primary; B (nonword) = metric sekunder (lexicon bias Whisper); E (swallow task) = excluded.
-- **Noise**: SNR < 8 dB → exclude dari primary, lapor di sensitivity. Tanpa denoising — preprocessing identik semua kondisi.
-- **Split by speaker** (bukan utterance): train 21 / val 3 / test 5, cover 3 cleft type, umur 4.4–10.4. Speaker sparse train-only; sesi Therapy train-only.
-- **Metrics**: jiwer WER (primary), CER (secondary), S/D/I breakdown, per-speaker, RTF sanity check.
+## 10. Environment
 
-## Environment
+- Python 3.13 · `torch 2.7.1+cu118` (verified RTX 4050 Laptop 6GB) · `transformers 5.9.0` · `peft` · `jiwer` · `librosa` · `soundfile` · `datasets` · `noisereduce`
+- Training LoRA di 6GB: batch 1 × grad-accum 16, fp16 + gradient checkpointing (~150–220 s/epoch, 6 epoch ≈ 16–20 menit)
+- Inference: RTF 0.04–0.2 di GPU laptop → real-time capable (catatan: metric real-time penuh di luar scope track ini)
+- Gotcha transformers 5.x (normalizer API berubah, model `*.en` menolak kwarg `language`, `condition_on_previous_text` ditolak generate, input fp32 harus di-cast fp16 saat training) — semua terdokumentasi di `reports/FINDINGS.md` F8
 
-- Python 3.13, `torch 2.7.1+cu118` (RTX 4050 6GB verified), `transformers 5.9.0`, `peft`, `jiwer`, `datasets`, `librosa`, `soundfile`, `noisereduce`
-- Training LoRA muat di 6GB: batch 1 × grad-accum 16, fp16 + gradient checkpointing (~150–220 s/epoch)
-- Gotcha transformers 5.x tercatat di FINDINGS.md F8 (normalizer API, english-only model nolak `language` kwarg, fp16 input cast)
+---
 
-## Data & lisensi
+## 11. Lisensi & sitasi
 
-- Dataset: UltraSuite **core-cleft** — © Kontributor UltraSuite, **CC BY-NC 4.0** (non-commercial). Cite: Eshky, A., Cleland, J., Ribeiro, M.S., Richmond, K., Renals, S. (2021). *Automatic audiovisual synchronisation for ultrasound tongue imaging.*
-- Baseline clean: LibriSpeech test-clean (CC BY 4.0).
-- Reference = **prompt text (intended transcript)**, bukan verbatim — limitation utama WER di corpus ini.
+- **Data**: UltraSuite core-cleft © kontributor UltraSuite, **CC BY-NC 4.0** (non-commercial). Sitasi wajib:
+  Eshky, A., Cleland, J., Ribeiro, M.S., Richmond, K., Renals, S. (2021). *Automatic audiovisual synchronisation for ultrasound tongue imaging.*
+- **Baseline**: LibriSpeech test-clean (CC BY 4.0).
+- **Model**: Whisper (MIT) · PEFT (Apache-2.0).
+- Related work yang direferensikan di §6: arXiv 2609.03982, 2608.00186, 2502.08587, 2309.07927, 2209.10591, 2406.09873, 2505.20477, 2604.06507, 2406.06619.
+
+---
+
+*Semua angka di README ini dapat direproduksi dari `reports/*.json` (hasil mentah) dan pipeline di atas. Log temuan lengkap termasuk eksperimen yang gagal: `reports/FINDINGS.md`.*

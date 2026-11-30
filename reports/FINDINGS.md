@@ -7,7 +7,7 @@
 - [x] M1: download, inventory, split frozen, noise audit
 - [x] M2 prep: preprocess (trim silence), B0 subset builder, eval script, LoRA train script (Colab-ready), merge script, colab_bundle.zip (482MB)
 - [x] M2: B0=3.89% / E1=49.25% / E1-nonword=303.88% (protocol v1.1)
-- [x] M3: LoRA train LOKAL 6 epoch (best val 32.8% ep5) + E2=13.25% (79.3% gap tertutup)
+- [x] M3: LoRA train LOKAL 6 epoch (best val 32.8% ep5) + E2=13.25% (79.4% gap tertutup)
 - [x] M4: error analysis (100 improve/7 regresi) + FINAL_REPORT.md + limitations (closed prompt set, homophone spelling)
 - [x] deep-research workflow: DONE (20 verified claims → F7)
 - [ ] Handoff ke PRD app (di luar track ini)
@@ -138,7 +138,7 @@ Config: whisper small.en + LoRA r=16 alpha=32 dropout=0.05 target q_proj,v_proj 
 | E1 cleft pretrained | 49.25% | 37.69% | 267 | 33 | 224 | 0.13 |
 | **E2 cleft LoRA** | **13.25%** | **9.69%** | 103 | 29 | 9 | 0.039 |
 
-- **G2 terjawab: delta E1→E2 = −36.0 poin absolut (−73% relative). LoRA menutup 79.3% gap B0→E1.**
+- **G2 terjawab: delta E1→E2 = −36.0 poin absolut (−73% relative). LoRA menutup 79.4% gap B0→E1.**
 - Per-speaker E1→E2: 01M 77.0→40.1 · 03F 33.8→11.7 · 11M 82.0→12.0 · 16M 23.1→0.5 · 30F 27.0→0.0
 - Utterance-level: **100 improve / 7 regresi / 47 unchanged** (mayoritas unchanged udah 0%)
 - Insertion collapse 224→9: LoRA juga mengurangi transkripsi suara terapis/loop — model belajar boundary prompt
