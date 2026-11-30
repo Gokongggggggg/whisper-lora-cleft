@@ -47,11 +47,12 @@ def confusion_pairs(utterances):
 def run_error_analysis(
     config, e1_path=None, e2_path=None, nw1_path=None, nw2_path=None
 ):
-    reports_dir = config["paths"]["reports"]
-    e1_path = e1_path or f"{reports_dir}/eval_e1_small.en.json"
-    e2_path = e2_path or f"{reports_dir}/eval_e1_lora.json"
-    nw1_path = nw1_path or f"{reports_dir}/eval_e1-nonword_small.en.json"
-    nw2_path = nw2_path or f"{reports_dir}/eval_e1-nonword_lora.json"
+    metrics_dir = config["paths"]["reports_metrics"]
+    summary_dir = config["paths"]["reports_summary"]
+    e1_path = e1_path or f"{metrics_dir}/eval_e1_small.en.json"
+    e2_path = e2_path or f"{metrics_dir}/eval_e1_lora.json"
+    nw1_path = nw1_path or f"{metrics_dir}/eval_e1-nonword_small.en.json"
+    nw2_path = nw2_path or f"{metrics_dir}/eval_e1-nonword_lora.json"
 
     e1 = load_json(e1_path)
     e2 = load_json(e2_path)
@@ -142,7 +143,7 @@ def run_error_analysis(
         }
 
     with open(
-        PROJECT_ROOT / reports_dir / "error_analysis.json", "w", encoding="utf-8"
+        PROJECT_ROOT / metrics_dir / "error_analysis.json", "w", encoding="utf-8"
     ) as handle:
         json.dump({"summary": summary, "utterances": rows}, handle, indent=1)
 
@@ -195,7 +196,7 @@ def run_error_analysis(
         lines.append(f"  - E1: `{row['hyp_e1']}`")
         lines.append(f"  - E2: `{row['hyp_e2']}`")
     with open(
-        PROJECT_ROOT / reports_dir / "M4_error_analysis.md", "w", encoding="utf-8"
+        PROJECT_ROOT / summary_dir / "M4_error_analysis.md", "w", encoding="utf-8"
     ) as handle:
         handle.write("\n".join(lines))
 
@@ -205,7 +206,7 @@ def run_error_analysis(
         ]
     )
     print(
-        f"saved -> {reports_dir}/M4_error_analysis.md, {reports_dir}/error_analysis.json"
+        f"saved -> {summary_dir}/M4_error_analysis.md, {metrics_dir}/error_analysis.json"
     )
     return summary
 
@@ -220,14 +221,15 @@ SPEAKER_PROFILE = {
 
 
 def generate_final_report(config):
-    reports_dir = config["paths"]["reports"]
-    b0 = load_json(f"{reports_dir}/eval_b0_small.en.json")
-    e1 = load_json(f"{reports_dir}/eval_e1_small.en.json")
-    e2 = load_json(f"{reports_dir}/eval_e1_lora.json")
-    nw1 = load_json(f"{reports_dir}/eval_e1-nonword_small.en.json")
-    nw2 = load_json(f"{reports_dir}/eval_e1-nonword_lora.json")
+    metrics_dir = config["paths"]["reports_metrics"]
+    summary_dir = config["paths"]["reports_summary"]
+    b0 = load_json(f"{metrics_dir}/eval_b0_small.en.json")
+    e1 = load_json(f"{metrics_dir}/eval_e1_small.en.json")
+    e2 = load_json(f"{metrics_dir}/eval_e1_lora.json")
+    nw1 = load_json(f"{metrics_dir}/eval_e1-nonword_small.en.json")
+    nw2 = load_json(f"{metrics_dir}/eval_e1-nonword_lora.json")
     train_log = load_json("models/lora_cleft/train_log.json")
-    error_analysis = load_json(f"{reports_dir}/error_analysis.json")
+    error_analysis = load_json(f"{metrics_dir}/error_analysis.json")
 
     lines = []
     lines.append(
@@ -341,7 +343,7 @@ def generate_final_report(config):
         lines.append(
             f"- Improved: {summary['improved_utts']} utts | Regressed: {summary['regressed_utts']} | Unchanged: {summary['unchanged_utts']}"
         )
-        lines.append("- Detail + contoh: reports/M4_error_analysis.md")
+        lines.append("- Detail + contoh: reports/summary/M4_error_analysis.md")
         lines.append("")
 
     lines.append("## Limitations (wajib dikutip)")
@@ -372,7 +374,7 @@ def generate_final_report(config):
     lines.append("")
     lines.append("## Reproducibility")
     lines.append(
-        "- Split frozen: reports/split_manifest.json (v1.0, sha256 di dalam) · Quality flags: reports/quality_flags.json · Normalizer: src/cleft_asr/normalization.py · Decoding: generation block di configs/default.yaml · Training: models/lora_cleft/train_config.json + train_log.json · License data CC BY-NC 4.0, cite Eshky et al. 2021 · Perintah lengkap: README.md"
+        "- Split frozen: reports/data_audit/split_manifest.json (v1.0, sha256 di dalam) · Quality flags: reports/data_audit/quality_flags.json · Normalizer: src/cleft_asr/normalization.py · Decoding: generation block di configs/default.yaml · Training: models/lora_cleft/train_config.json + train_log.json · License data CC BY-NC 4.0, cite Eshky et al. 2021 · Perintah lengkap: README.md"
     )
     lines.append("")
     lines.append("## Related work (verified via deep-research, detail FINDINGS.md F7)")
@@ -392,8 +394,8 @@ def generate_final_report(config):
         "- Tidak ditemukan prior work ASR di corpus UPX cleft = novelty studi ini"
     )
 
-    output_path = PROJECT_ROOT / reports_dir / "FINAL_REPORT.md"
+    output_path = PROJECT_ROOT / summary_dir / "FINAL_REPORT.md"
     with open(output_path, "w", encoding="utf-8") as handle:
         handle.write("\n".join(lines) + "\n")
-    print(f"saved -> {reports_dir}/FINAL_REPORT.md")
+    print(f"saved -> {summary_dir}/FINAL_REPORT.md")
     return output_path

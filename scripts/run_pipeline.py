@@ -61,23 +61,32 @@ STAGES = [
 
 DONE_MARKERS = {
     "data": [
-        "reports/split_manifest.json",
-        "reports/quality_flags.json",
-        "reports/snr_audit.json",
-        "reports/inventory.csv",
+        "reports/data_audit/split_manifest.json",
+        "reports/data_audit/quality_flags.json",
+        "reports/data_audit/snr_audit.json",
+        "reports/data_audit/inventory.csv",
     ],
-    "preprocess": ["reports/preprocess_log.json", "reports/b0_manifest.json"],
+    "preprocess": [
+        "reports/data_audit/preprocess_log.json",
+        "reports/data_audit/b0_manifest.json",
+    ],
     "eval_base": [
-        "reports/eval_b0_small.en.json",
-        "reports/eval_e1_small.en.json",
-        "reports/eval_e1-nonword_small.en.json",
+        "reports/metrics/eval_b0_small.en.json",
+        "reports/metrics/eval_e1_small.en.json",
+        "reports/metrics/eval_e1-nonword_small.en.json",
     ],
     "train": [
         "models/lora_cleft/adapter_best/adapter_model.safetensors",
         "models/whisper-small.en-cleft-lora/model.safetensors",
     ],
-    "eval_e2": ["reports/eval_e1_lora.json", "reports/eval_e1-nonword_lora.json"],
-    "report": ["reports/M4_error_analysis.md", "reports/FINAL_REPORT.md"],
+    "eval_e2": [
+        "reports/metrics/eval_e1_lora.json",
+        "reports/metrics/eval_e1-nonword_lora.json",
+    ],
+    "report": [
+        "reports/summary/M4_error_analysis.md",
+        "reports/summary/FINAL_REPORT.md",
+    ],
 }
 
 
@@ -137,7 +146,7 @@ def main():
             continue
         run_stage(name, commands)
 
-    print("\nPIPELINE DONE. Results: reports/FINAL_REPORT.md")
+    print("\nPIPELINE DONE. Results: reports/summary/FINAL_REPORT.md")
 
 
 if __name__ == "__main__":

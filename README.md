@@ -50,7 +50,7 @@ Prompt types (didekode dari data — dokumentasi resmi tidak merinci):
 
 Bonus: `labels-cleft` = 291 TextGrid transkripsi manual SLT (21/29 speaker) — aset untuk error analysis lanjutan.
 
-### 3.2 Split (FROZEN v1.0 — `reports/split_manifest.json`, sha256 di dalam file)
+### 3.2 Split (FROZEN v1.0 — `reports/data_audit/split_manifest.json`, sha256 di dalam file)
 
 Split **by speaker** (bukan by utterance) → tidak ada speaker leakage:
 
@@ -69,7 +69,7 @@ Split **by speaker** (bukan by utterance) → tidak ada speaker leakage:
 LibriSpeech test-clean, subset 49 utt / 1,079 kata / 26 speaker (seed 42) — word-budget disamakan dengan test cleft (1,061 kata) agar perbandingan gap apple-to-apple.
 
 ### 3.4 Quality control (noise)
-- Audit SNR semua 1,310 utt (estimasi: p90−p10 frame-RMS dB, frame 23ms) → `reports/snr_audit.json`
+- Audit SNR semua 1,310 utt (estimasi: p90−p10 frame-RMS dB, frame 23ms) → `reports/data_audit/snr_audit.json`
 - Median SNR 24.9 dB (mayoritas bersih). Pengecualian: speaker 03F median 13.7 dB (recording noisy), 05M 9.4 dB (train-only), 3 utt artifact awal-sesi (~1 dB)
 - **Rule (frozen)**: SNR < 8 dB → excluded dari metric primary, tetap dihitung di sensitivity analysis (all-utts). 15 utt ke-flag; dampak di test primary hanya 1 utt.
 - **Tanpa denoising** — preprocessing (trim silence) identik untuk semua kondisi agar perbandingan B0/E1/E2 tetap bersih.
@@ -154,7 +154,7 @@ Nonwords (acha, afa, aka, …) **tidak pernah dilatih**. Kalau E2 cuma "menghafa
 - CER nonword turun >50% → adaptasi akustik general ke materi yang tak pernah dilihat.
 - WER nonword >100% di kedua kondisi = **lexicon bias Whisper**: nonword "dikoreksi" jadi kata nyata (mis. "acha"→"a cha…"). Karena itu nonword WER tidak dibaca sebagai akurasi, hanya CER + insertion count (keputusan protokol sejak awal, §4.2).
 
-### 5.4 Error analysis (E1 → E2, detail: `reports/M4_error_analysis.md`)
+### 5.4 Error analysis (E1 → E2, detail: `reports/summary/M4_error_analysis.md`)
 
 **100 utt membaik · 7 memburuk · 47 tetap.** Contoh before/after:
 
@@ -182,7 +182,7 @@ Pola yang terlihat:
 
 ## 6. Diskusi
 
-### 6.1 Konteks literatur (deep-research: 102 agent, 20 klaim terverifikasi — detail `reports/FINDINGS.md` F7)
+### 6.1 Konteks literatur (deep-research: 102 agent, 20 klaim terverifikasi — detail `reports/summary/FINDINGS.md` F7)
 
 | Temuan kami | Pembanding terverifikasi |
 |---|---|
@@ -244,10 +244,15 @@ Layout ML-engineering standar: config terpusat, logic di package `src/`, entry p
 ├── models/
 │   ├── lora_cleft/           # adapter terbaik (val 32.8% ep5) + train_config/log — IKUT di git
 │   └── whisper-small.en-cleft-lora/  # merged 465MB (gitignored; regenerate: 03_train_lora.py --merge-only)
-└── reports/                  # SEMUA bukti & hasil mentah (ikut di git, FROZEN — jangan diubah)
+└── reports/                  # SEMUA bukti & hasil (ikut di git, FROZEN — jangan diubah)
+    ├── summary/              # dokumen naratif: FINAL_REPORT.md, FINDINGS.md, M1_report.md, M4_error_analysis.md
+    ├── metrics/              # hasil mentah: eval_*.json, error_analysis.json
+    └── data_audit/           # audit trail data: split_manifest.json, quality_flags.json, inventory.csv, snr_audit.json, preprocess_log.json, b0_manifest.json
 ```
 
 ### reports/ — arsip bukti
+
+**`reports/summary/`** (dokumen naratif)
 
 | File | Isi |
 |---|---|
@@ -255,11 +260,22 @@ Layout ML-engineering standar: config terpusat, logic di package `src/`, entry p
 | `FINDINGS.md` | log temuan F1–F9: semua angka, bukti, keputusan protokol, dan alasan (termasuk run 330% yang di-supersede) |
 | `M1_report.md` | inventory dataset + alasan split |
 | `M4_error_analysis.md` | 10 improvement terbesar, 7 regresi, pola substitusi E1/E2 |
+
+**`reports/metrics/`** (hasil mentah per kondisi)
+
+| File | Isi |
+|---|---|
+| `eval_b0_small.en.json` · `eval_e1_small.en.json` · `eval_e1-nonword_small.en.json` | hasil pretrained (B0/E1) termasuk hipotesis per utterance |
+| `eval_e1_lora.json` · `eval_e1-nonword_lora.json` | hasil LoRA (E2) di test set identik |
+| `error_analysis.json` | data per-utterance E1 vs E2 |
+
+**`reports/data_audit/`** (audit trail data — dasar semua keputusan protokol)
+
+| File | Isi |
+|---|---|
 | `split_manifest.json` | **split FROZEN v1.0** + sha256 — jangan diubah setelah eval |
 | `quality_flags.json` | rule SNR<8dB + 15 utt yang di-flag |
-| `inventory.csv` · `snr_audit.json` · `preprocess_log.json` · `b0_manifest.json` | audit trail M1/M2 |
-| `eval_*.json` | hasil mentah per kondisi (b0/e1/e1-nonword × small.en/lora) — termasuk hipotesis per utterance |
-| `error_analysis.json` | data per-utterance E1 vs E2 |
+| `inventory.csv` · `snr_audit.json` · `preprocess_log.json` · `b0_manifest.json` | inventory M1, audit SNR, log trimming, subset B0 |
 
 ---
 
@@ -286,8 +302,8 @@ data ──► preprocess ──► eval_base ──► train ──► eval_e2 
 
 ```bash
 # 01 — data prep (setelah download data, lihat §9)
-python scripts/01_prepare_data.py --step inventory   # statistik per speaker → reports/inventory.csv
-python scripts/01_prepare_data.py --step split       # split FROZEN → reports/split_manifest.json
+python scripts/01_prepare_data.py --step inventory   # statistik per speaker → reports/data_audit/inventory.csv
+python scripts/01_prepare_data.py --step split       # split FROZEN → reports/data_audit/split_manifest.json
 python scripts/01_prepare_data.py --step noise       # SNR audit → quality_flags.json
 
 # 02 — preprocess
@@ -344,7 +360,7 @@ tar -xzf data/librispeech/test-clean.tar.gz -C data/librispeech
 - Python 3.13 · `torch 2.7.1+cu118` (verified RTX 4050 Laptop 6GB) · `transformers 5.9.0` · `peft` · `jiwer` · `librosa` · `soundfile` · `datasets` · `noisereduce`
 - Training LoRA di 6GB: batch 1 × grad-accum 16, fp16 + gradient checkpointing (~150–220 s/epoch, 6 epoch ≈ 16–20 menit)
 - Inference: RTF 0.04–0.2 di GPU laptop → real-time capable (catatan: metric real-time penuh di luar scope track ini)
-- Gotcha transformers 5.x (normalizer API berubah, model `*.en` menolak kwarg `language`, `condition_on_previous_text` ditolak generate, input fp32 harus di-cast fp16 saat training) — semua terdokumentasi di `reports/FINDINGS.md` F8
+- Gotcha transformers 5.x (normalizer API berubah, model `*.en` menolak kwarg `language`, `condition_on_previous_text` ditolak generate, input fp32 harus di-cast fp16 saat training) — semua terdokumentasi di `reports/summary/FINDINGS.md` F8
 
 ---
 
@@ -358,4 +374,4 @@ tar -xzf data/librispeech/test-clean.tar.gz -C data/librispeech
 
 ---
 
-*Semua angka di README ini dapat direproduksi dari `reports/*.json` (hasil mentah) dan pipeline di atas. Log temuan lengkap termasuk eksperimen yang gagal: `reports/FINDINGS.md`.*
+*Semua angka di README ini dapat direproduksi dari `reports/metrics/*.json` (hasil mentah) dan pipeline di atas. Log temuan lengkap termasuk eksperimen yang gagal: `reports/summary/FINDINGS.md`.*

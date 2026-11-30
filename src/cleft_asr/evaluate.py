@@ -167,7 +167,7 @@ def run_evaluation(config, mode, model_path=None, tag=None, output_path=None):
     if output_path is None:
         output_path = (
             PROJECT_ROOT
-            / config["paths"]["reports"]
+            / config["paths"]["reports_metrics"]
             / f"eval_{condition}_{resolved_tag}.json"
         )
     output_path = Path(output_path)

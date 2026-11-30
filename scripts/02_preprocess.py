@@ -14,8 +14,8 @@ from cleft_asr.config import PROJECT_ROOT, load_config
 
 def run_trim(config):
     entries = preprocess.process_all_cleft_splits(config)
-    reports_dir = PROJECT_ROOT / config["paths"]["reports"]
-    with open(reports_dir / "preprocess_log.json", "w", encoding="utf-8") as handle:
+    audit_dir = PROJECT_ROOT / config["paths"]["reports_data_audit"]
+    with open(audit_dir / "preprocess_log.json", "w", encoding="utf-8") as handle:
         json.dump(entries, handle, indent=1)
     total_original = 0.0
     total_trimmed = 0.0
@@ -32,8 +32,8 @@ def run_trim(config):
 
 def run_b0(config):
     entries = preprocess.build_b0_subset(config)
-    reports_dir = PROJECT_ROOT / config["paths"]["reports"]
-    with open(reports_dir / "b0_manifest.json", "w", encoding="utf-8") as handle:
+    audit_dir = PROJECT_ROOT / config["paths"]["reports_data_audit"]
+    with open(audit_dir / "b0_manifest.json", "w", encoding="utf-8") as handle:
         json.dump(entries, handle, indent=1)
     total_words = 0
     total_seconds = 0.0
@@ -69,10 +69,10 @@ def run_bundle(config):
                         wav_path, f"data/processed/cleft/{split}/{utterance['id']}.wav"
                     )
                     wav_count += 1
-        reports_dir = config["paths"]["reports"]
+        audit_dir = config["paths"]["reports_data_audit"]
         for report_file in ["split_manifest.json", "quality_flags.json"]:
             bundle.write(
-                PROJECT_ROOT / reports_dir / report_file, f"{reports_dir}/{report_file}"
+                PROJECT_ROOT / audit_dir / report_file, f"{audit_dir}/{report_file}"
             )
         bundle.write(PROJECT_ROOT / "configs" / "default.yaml", "configs/default.yaml")
         source_files = sorted((PROJECT_ROOT / "src" / "cleft_asr").glob("*.py"))

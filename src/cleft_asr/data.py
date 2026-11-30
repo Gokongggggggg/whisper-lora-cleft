@@ -129,13 +129,17 @@ def write_inventory_csv(rows, output_path):
 
 
 def load_split_manifest(config):
-    manifest_path = PROJECT_ROOT / config["paths"]["reports"] / "split_manifest.json"
+    manifest_path = (
+        PROJECT_ROOT / config["paths"]["reports_data_audit"] / "split_manifest.json"
+    )
     with open(manifest_path, "r", encoding="utf-8") as manifest_file:
         return json.load(manifest_file)
 
 
 def load_flagged_ids(config):
-    flags_path = PROJECT_ROOT / config["paths"]["reports"] / "quality_flags.json"
+    flags_path = (
+        PROJECT_ROOT / config["paths"]["reports_data_audit"] / "quality_flags.json"
+    )
     with open(flags_path, "r", encoding="utf-8") as flags_file:
         flags = json.load(flags_file)
     flagged_ids = set()
@@ -145,7 +149,9 @@ def load_flagged_ids(config):
 
 
 def load_b0_manifest(config):
-    manifest_path = PROJECT_ROOT / config["paths"]["reports"] / "b0_manifest.json"
+    manifest_path = (
+        PROJECT_ROOT / config["paths"]["reports_data_audit"] / "b0_manifest.json"
+    )
     with open(manifest_path, "r", encoding="utf-8") as manifest_file:
         return json.load(manifest_file)
 

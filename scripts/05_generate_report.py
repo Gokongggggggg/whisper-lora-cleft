@@ -21,7 +21,13 @@ def main():
     args = parser.parse_args()
     config = load_config(args.config)
     if args.step in ("errors", "all"):
-        analysis.run_error_analysis(config, e1_path=args.e1, e2_path=args.e2, nw1_path=args.nw1, nw2_path=args.nw2)
+        analysis.run_error_analysis(
+            config,
+            e1_path=args.e1,
+            e2_path=args.e2,
+            nw1_path=args.nw1,
+            nw2_path=args.nw2,
+        )
     if args.step in ("report", "all"):
         analysis.generate_final_report(config)
 

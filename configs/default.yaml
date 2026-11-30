@@ -9,6 +9,9 @@ paths:
   librispeech: data/librispeech/LibriSpeech/test-clean
   processed: data/processed
   reports: reports
+  reports_summary: reports/summary
+  reports_metrics: reports/metrics
+  reports_data_audit: reports/data_audit
   models: models
   adapter_out: models/lora_cleft
   merged_model: models/whisper-small.en-cleft-lora

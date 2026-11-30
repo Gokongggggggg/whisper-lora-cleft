@@ -32,7 +32,9 @@ def main():
 
     if not args.merge_only:
         modeling.train_lora(
-            config, output_dir=args.out, grad_checkpointing=not args.no_grad_checkpointing
+            config,
+            output_dir=args.out,
+            grad_checkpointing=not args.no_grad_checkpointing,
         )
     if args.merge_only or not args.skip_merge:
         adapter_dir = Path(args.out) / "adapter_best" if args.out else None

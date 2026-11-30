@@ -13,8 +13,8 @@ from cleft_asr.config import PROJECT_ROOT, load_config
 
 def run_inventory(config):
     rows, problems = data.build_inventory(config)
-    reports_dir = PROJECT_ROOT / config["paths"]["reports"]
-    data.write_inventory_csv(rows, reports_dir / "inventory.csv")
+    audit_dir = PROJECT_ROOT / config["paths"]["reports_data_audit"]
+    data.write_inventory_csv(rows, audit_dir / "inventory.csv")
     total_primary_utts = 0
     total_primary_words = 0
     for row in rows:
@@ -30,8 +30,8 @@ def run_inventory(config):
 
 def run_split(config):
     manifest = data.build_split_manifest(config)
-    reports_dir = PROJECT_ROOT / config["paths"]["reports"]
-    with open(reports_dir / "split_manifest.json", "w", encoding="utf-8") as handle:
+    audit_dir = PROJECT_ROOT / config["paths"]["reports_data_audit"]
+    with open(audit_dir / "split_manifest.json", "w", encoding="utf-8") as handle:
         json.dump(manifest, handle, indent=1)
     for split in ["train", "val", "test"]:
         utterances = manifest["splits"][split]
@@ -51,10 +51,10 @@ def run_split(config):
 def run_noise(config):
     rows = data.run_snr_audit(config)
     flags = data.build_quality_flags(config, rows)
-    reports_dir = PROJECT_ROOT / config["paths"]["reports"]
-    with open(reports_dir / "snr_audit.json", "w", encoding="utf-8") as handle:
+    audit_dir = PROJECT_ROOT / config["paths"]["reports_data_audit"]
+    with open(audit_dir / "snr_audit.json", "w", encoding="utf-8") as handle:
         json.dump(rows, handle, indent=1)
-    with open(reports_dir / "quality_flags.json", "w", encoding="utf-8") as handle:
+    with open(audit_dir / "quality_flags.json", "w", encoding="utf-8") as handle:
         json.dump(flags, handle, indent=1)
     print(
         f"utts analyzed: {len(rows)}  flagged (<{flags['threshold_db']:g} dB): {flags['flagged_count']}"
