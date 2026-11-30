@@ -49,7 +49,22 @@ LoRA menutup **79.3%** gap B0→E1. Detail + limitations: [`reports/FINAL_REPORT
 
 ## Pipeline & reproduce
 
-Semua command dari root project. Urutan = urutan milestone.
+**Satu entry point:** `run_pipeline.py` — 6 stage berurutan, otomatis skip stage yang output-nya udah ada.
+
+```
+data ──► preprocess ──► eval_base ──► train ──► eval_e2 ──► report
+(M1)      (M1/M2)        (M2 B0+E1)   (M3 LoRA)  (M3 E2)     (M4)
+```
+
+```bash
+python run_pipeline.py                # semua stage (idempotent — skip yang done)
+python run_pipeline.py --list         # status tiap stage
+python run_pipeline.py --from train   # lanjut dari stage tertentu
+python run_pipeline.py --only eval_e2
+python run_pipeline.py --force        # rerun semua dari nol
+```
+
+Atau manual per-step (urutan = urutan milestone):
 
 ```bash
 # M1 — data prep (setelah download core-cleft & labels-cleft via rsync, lihat bawah)
