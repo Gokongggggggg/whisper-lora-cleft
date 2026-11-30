@@ -1,5 +1,5 @@
 """Merge LoRA adapter into base model -> standalone model dir for E2 eval.
-Usage: python scripts/merge_adapter.py --base openai/whisper-small.en --adapter models/lora_cleft/adapter_best --out models/whisper-small.en-cleft-lora
+Usage: python pipeline/04_train/merge_adapter.py --base openai/whisper-small.en --adapter models/lora_cleft/adapter_best --out models/whisper-small.en-cleft-lora
 """
 import argparse
 from pathlib import Path

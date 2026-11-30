@@ -1,12 +1,12 @@
 """LoRA fine-tune Whisper small.en on cleft train split. Designed for Colab T4 (16GB), works on any CUDA GPU.
 
-Data layout expected (see scripts/package_colab.py):
+Data layout expected (see pipeline/02_preprocess/package_colab.py):
   data/processed/cleft/{train,val}/*.wav   (silence-trimmed, 22.05kHz)
   reports/split_manifest.json
   reports/quality_flags.json
 
 Usage:
-  python scripts/train_lora.py [--r 16] [--lr 1e-4] [--epochs 6] [--base openai/whisper-small.en]
+  python pipeline/04_train/train_lora.py [--r 16] [--lr 1e-4] [--epochs 6] [--base openai/whisper-small.en]
 Outputs:
   models/lora_cleft/adapter_*  (best by val primary WER) + train_config.json + train_log.json
 """
@@ -31,7 +31,7 @@ from normalization import norm_text
 ROOT = Path(__file__).resolve().parents[2]
 TARGET_SR = 16000
 
-# anti-hallucination decoding, identical to scripts/eval_whisper.py (protocol v1.1)
+# anti-hallucination decoding, identical to pipeline/common/eval_whisper.py (protocol v1.1)
 GEN_KWARGS = {"no_repeat_ngram_size": 3, "repetition_penalty": 1.2, "max_new_tokens": 80}
 
 

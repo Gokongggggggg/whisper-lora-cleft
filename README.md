@@ -14,9 +14,21 @@ LoRA menutup **79.3%** gap B0→E1. Detail + limitations: [`reports/FINAL_REPORT
 
 ## Struktur project
 
+Satu stage pipeline = satu folder bernomor di `pipeline/`, isinya .py stage itu. Jalanin berurutan 01→06, atau pakai orchestrator.
+
 ```
 ├── README.md
-├── colab_bundle.zip          # (dihapus, regenerate via scripts/data_prep/package_colab.py)
+├── pipeline/
+│   ├── run_pipeline.py       # orchestrator semua stage (idempotent)
+│   ├── common/               # dipakai lintas stage
+│   │   ├── normalization.py  # text normalizer protocol v1.1
+│   │   └── eval_whisper.py   # core evaluator (b0/e1/e1-nonword, model apa pun)
+│   ├── 01_data_prep/         # M1: inventory.py → make_split.py → noise_analysis.py
+│   ├── 02_preprocess/        # trim_silence.py, build_b0.py, package_colab.py
+│   ├── 03_eval_pretrained/   # M2: run_evals.py (B0 + E1 + E1-nonword)
+│   ├── 04_train/             # M3: train_lora.py, merge_adapter.py
+│   ├── 05_eval_lora/         # M3: run_evals.py (E2 di test set identik)
+│   └── 06_report/            # M4: error_analysis.py, make_final_report.py
 ├── data/
 │   ├── core-cleft/           # dataset UPX mentah: wav+txt, 29 speaker (rsync UltraSuite)
 │   ├── labels-cleft/         # 291 TextGrid transkripsi manual SLT (aset error analysis)
@@ -24,13 +36,10 @@ LoRA menutup **79.3%** gap B0→E1. Detail + limitations: [`reports/FINAL_REPORT
 │   └── processed/            # wav hasil trim silence (dipakai semua eval/train)
 ├── models/
 │   ├── lora_cleft/           # adapter LoRA terbaik (val WER 32.8%, epoch 5) + train_config/log
-│   └── whisper-small.en-cleft-lora/   # model merged buat inference E2
-├── reports/                  # SEMUA bukti & hasil (lihat bawah)
-└── scripts/
-    ├── common/normalization.py        # text normalizer protocol v1.1
-    ├── data_prep/                     # M1: inventory → split → noise audit → preprocess → B0 → colab bundle
-    ├── train/                         # M3: train_lora.py (Colab/lokal) + merge_adapter.py
-    └── eval/                          # M2/M4: eval_whisper.py + error_analysis.py + make_final_report.py
+│   └── whisper-small.en-cleft-lora/   # model merged buat inference E2 (regenerate: 04_train/merge_adapter.py)
+├── notebooks/
+│   └── colab_train_eval.ipynb  # runner Colab (eval pakai adapter / retrain dari nol)
+└── reports/                  # SEMUA bukti & hasil (lihat bawah)
 ```
 
 ### reports/ (arsip bukti — jangan dihapus/dipindah)
@@ -49,48 +58,47 @@ LoRA menutup **79.3%** gap B0→E1. Detail + limitations: [`reports/FINAL_REPORT
 
 ## Pipeline & reproduce
 
-**Satu entry point:** `run_pipeline.py` — 6 stage berurutan, otomatis skip stage yang output-nya udah ada.
+**Orchestrator:** `pipeline/run_pipeline.py` — 6 stage berurutan, otomatis skip stage yang output-nya udah ada.
 
 ```
 data ──► preprocess ──► eval_base ──► train ──► eval_e2 ──► report
-(M1)      (M1/M2)        (M2 B0+E1)   (M3 LoRA)  (M3 E2)     (M4)
+(01)      (02)           (03 B0+E1)    (04 LoRA)  (05 E2)     (06)
 ```
 
 ```bash
-python run_pipeline.py                # semua stage (idempotent — skip yang done)
-python run_pipeline.py --list         # status tiap stage
-python run_pipeline.py --from train   # lanjut dari stage tertentu
-python run_pipeline.py --only eval_e2
-python run_pipeline.py --force        # rerun semua dari nol
+python pipeline/run_pipeline.py                # semua stage (idempotent — skip yang done)
+python pipeline/run_pipeline.py --list         # status tiap stage
+python pipeline/run_pipeline.py --from train   # lanjut dari stage tertentu
+python pipeline/run_pipeline.py --only eval_e2
+python pipeline/run_pipeline.py --force        # rerun semua dari nol
 ```
 
-Atau manual per-step (urutan = urutan milestone):
+Atau manual per-stage (urutan folder = urutan jalan; semua command dari root project):
 
 ```bash
-# M1 — data prep (setelah download core-cleft & labels-cleft via rsync, lihat bawah)
-python scripts/data_prep/inventory.py          # statistik per speaker → reports/inventory.csv
-python scripts/data_prep/make_split.py         # split FROZEN → reports/split_manifest.json
-python scripts/data_prep/noise_analysis.py     # SNR audit → snr_audit.json + quality_flags.json
-python scripts/data_prep/preprocess.py         # trim silence → data/processed/cleft/
-python scripts/data_prep/build_b0.py           # subset LibriSpeech → data/processed/librispeech/
+# 01 — data prep (setelah download core-cleft & labels-cleft via rsync, lihat bawah)
+python pipeline/01_data_prep/inventory.py          # statistik per speaker → reports/inventory.csv
+python pipeline/01_data_prep/make_split.py         # split FROZEN → reports/split_manifest.json
+python pipeline/01_data_prep/noise_analysis.py     # SNR audit → snr_audit.json + quality_flags.json
 
-# M2 — eval pretrained (B0 + E1)
-python scripts/eval/eval_whisper.py --condition b0 --tag small.en
-python scripts/eval/eval_whisper.py --condition e1 --tag small.en
-python scripts/eval/eval_whisper.py --condition e1-nonword --tag small.en
+# 02 — preprocess
+python pipeline/02_preprocess/trim_silence.py      # → data/processed/cleft/
+python pipeline/02_preprocess/build_b0.py          # subset LibriSpeech → data/processed/librispeech/
+python pipeline/02_preprocess/package_colab.py     # (opsional) → colab_bundle.zip
 
-# M3 — LoRA training (lokal RTX 4050 6GB bisa; atau Colab via bundle)
-python scripts/data_prep/package_colab.py      # → colab_bundle.zip (opsional)
-python scripts/train/train_lora.py --epochs 6 --r 16 --lr 1e-4
-python scripts/train/merge_adapter.py --out models/whisper-small.en-cleft-lora
+# 03 — eval pretrained (B0 + E1 + E1-nonword)
+python pipeline/03_eval_pretrained/run_evals.py
 
-# M3 — eval E2 (test set IDENTIK E1)
-python scripts/eval/eval_whisper.py --condition e1 --model models/whisper-small.en-cleft-lora --tag lora
-python scripts/eval/eval_whisper.py --condition e1-nonword --model models/whisper-small.en-cleft-lora --tag lora
+# 04 — LoRA training (lokal RTX 4050 6GB bisa; atau Colab via notebooks/)
+python pipeline/04_train/train_lora.py --epochs 6 --r 16 --lr 1e-4
+python pipeline/04_train/merge_adapter.py --out models/whisper-small.en-cleft-lora
 
-# M4 — error analysis + report final
-python scripts/eval/error_analysis.py
-python scripts/eval/make_final_report.py       # → reports/FINAL_REPORT.md
+# 05 — eval E2 (test set IDENTIK E1)
+python pipeline/05_eval_lora/run_evals.py
+
+# 06 — error analysis + report final
+python pipeline/06_report/error_analysis.py
+python pipeline/06_report/make_final_report.py     # → reports/FINAL_REPORT.md
 ```
 
 Download data mentah (butuh rsync; di Windows pakai WSL):
@@ -105,7 +113,7 @@ tar -xzf data/librispeech/test-clean.tar.gz -C data/librispeech
 
 ## Keputusan protokol (frozen — alasan detail di `reports/FINDINGS.md`)
 
-- **Protocol v1.1**: anti-hallucination decoding (`no_repeat_ngram_size=3, repetition_penalty=1.2, max_new_tokens=80`) + custom normalizer (`scripts/common/normalization.py`, per-digit expansion). Berlaku identik B0/E1/E2. Tanpa ini E1 = 330% WER karena repetition loop Whisper di audio anak.
+- **Protocol v1.1**: anti-hallucination decoding (`no_repeat_ngram_size=3, repetition_penalty=1.2, max_new_tokens=80`) + custom normalizer (`pipeline/common/normalization.py`, per-digit expansion). Berlaku identik B0/E1/E2. Tanpa ini E1 = 330% WER karena repetition loop Whisper di audio anak.
 - **Prompt types**: A (wordlist) + C (sentence) = primary; B (nonword) = metric sekunder (lexicon bias Whisper); E (swallow task) = excluded.
 - **Noise**: SNR < 8 dB → exclude dari primary, lapor di sensitivity. Tanpa denoising — preprocessing identik semua kondisi.
 - **Split by speaker** (bukan utterance): train 21 / val 3 / test 5, cover 3 cleft type, umur 4.4–10.4. Speaker sparse train-only; sesi Therapy train-only.

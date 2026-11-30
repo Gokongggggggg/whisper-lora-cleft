@@ -5,7 +5,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from preprocess import trim, PROCESSED
+from trim_silence import trim, PROCESSED
 
 ROOT = Path(__file__).resolve().parents[2]
 LIBRI = ROOT / "data" / "librispeech" / "LibriSpeech" / "test-clean"

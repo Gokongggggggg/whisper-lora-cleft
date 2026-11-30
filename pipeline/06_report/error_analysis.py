@@ -1,5 +1,5 @@
 """M4 error analysis: compare E1 (pretrained) vs E2 (LoRA) per-utterance on frozen test split.
-Usage: python scripts/error_analysis.py [--e1 reports/eval_e1_small.en.json] [--e2 reports/eval_e1_lora.json]
+Usage: python pipeline/06_report/error_analysis.py [--e1 reports/eval_e1_small.en.json] [--e2 reports/eval_e1_lora.json]
 Outputs: reports/M4_error_analysis.md + reports/error_analysis.json
 """
 import argparse

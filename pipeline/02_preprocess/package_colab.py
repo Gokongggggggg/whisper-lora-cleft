@@ -23,8 +23,8 @@ def main():
                 z.write(wav, f"data/processed/cleft/{split}/{uid}.wav")
         for f in ["split_manifest.json", "quality_flags.json"]:
             z.write(ROOT / "reports" / f, f"reports/{f}")
-        for f in ["scripts/train/train_lora.py", "scripts/train/merge_adapter.py",
-                  "scripts/common/normalization.py"]:
+        for f in ["pipeline/04_train/train_lora.py", "pipeline/04_train/merge_adapter.py",
+                  "pipeline/common/normalization.py"]:
             z.write(ROOT / f, f)
 
     size_mb = OUT.stat().st_size / 1e6
@@ -33,7 +33,7 @@ def main():
     print("  1. upload colab_bundle.zip to Google Drive, unzip in notebook:")
     print("     !unzip -q /content/drive/MyDrive/colab_bundle.zip -d /content/cleft")
     print("  2. !pip install peft jiwer librosa")
-    print("  3. cd /content/cleft && python scripts/train_lora.py --r 16 --epochs 6")
+    print("  3. cd /content/cleft && python pipeline/04_train/train_lora.py --r 16 --epochs 6")
     print("  4. copy models/lora_cleft/adapter_best back to Drive, download to local models/lora_cleft/adapter_best")
 
 

@@ -1,5 +1,5 @@
 """Evaluate a Whisper model on one condition. Usage:
-  python scripts/eval_whisper.py --condition {b0,e1,e1-nonword} [--model openai/whisper-small.en] [--tag small.en]
+  python pipeline/common/eval_whisper.py --condition {b0,e1,e1-nonword} [--model openai/whisper-small.en] [--tag small.en]
 Conditions:
   b0          LibriSpeech test-clean subset (clean baseline)
   e1          cleft frozen test split, primary A+C utts (SNR-flagged utts reported separately)

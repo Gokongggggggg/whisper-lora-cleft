@@ -64,7 +64,7 @@ Best val WER: 32.8%. Config: r=16 alpha=32 dropout=0.05 q_proj+v_proj (enc+dec),
 8. Ortografi prompt meng-inflate WER: homophone nama (shaun->sean, stewarts->stuarts) dihitung substitution padahal fonetis benar — sebagian 'error' E1 adalah mismatch ejaan, bukan artikulasi
 
 ## Reproducibility
-- Split frozen: reports/split_manifest.json (v1.0, sha256 di dalam) · Quality flags: reports/quality_flags.json · Normalizer: scripts/common/normalization.py · Decoding: GEN_KWARGS di scripts/eval/eval_whisper.py · Training: models/lora_cleft/train_config.json + train_log.json · License data CC BY-NC 4.0, cite Eshky et al. 2021 · Perintah lengkap: README.md
+- Split frozen: reports/split_manifest.json (v1.0, sha256 di dalam) · Quality flags: reports/quality_flags.json · Normalizer: pipeline/common/normalization.py · Decoding: GEN_KWARGS di pipeline/common/eval_whisper.py · Training: models/lora_cleft/train_config.json + train_log.json · License data CC BY-NC 4.0, cite Eshky et al. 2021 · Perintah lengkap: README.md
 
 ## Related work (verified via deep-research, detail FINDINGS.md F7)
 - Whisper-small pretrained di CLP speech: WER 62.46% (arXiv 2609.03982) — E1 kita 49.25% searah

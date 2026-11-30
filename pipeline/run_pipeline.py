@@ -20,36 +20,33 @@ import subprocess
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parent.parent
 
 PY = sys.executable
 
 STAGES = [
     ("data", [
-        ["scripts/data_prep/inventory.py"],
-        ["scripts/data_prep/make_split.py"],
-        ["scripts/data_prep/noise_analysis.py"],
+        ["pipeline/01_data_prep/inventory.py"],
+        ["pipeline/01_data_prep/make_split.py"],
+        ["pipeline/01_data_prep/noise_analysis.py"],
     ]),
     ("preprocess", [
-        ["scripts/data_prep/preprocess.py"],
-        ["scripts/data_prep/build_b0.py"],
+        ["pipeline/02_preprocess/trim_silence.py"],
+        ["pipeline/02_preprocess/build_b0.py"],
     ]),
     ("eval_base", [
-        ["scripts/eval/eval_whisper.py", "--condition", "b0", "--tag", "small.en"],
-        ["scripts/eval/eval_whisper.py", "--condition", "e1", "--tag", "small.en"],
-        ["scripts/eval/eval_whisper.py", "--condition", "e1-nonword", "--tag", "small.en"],
+        ["pipeline/03_eval_pretrained/run_evals.py"],
     ]),
     ("train", [
-        ["scripts/train/train_lora.py", "--epochs", "6", "--r", "16", "--lr", "1e-4"],
-        ["scripts/train/merge_adapter.py", "--out", "models/whisper-small.en-cleft-lora"],
+        ["pipeline/04_train/train_lora.py", "--epochs", "6", "--r", "16", "--lr", "1e-4"],
+        ["pipeline/04_train/merge_adapter.py", "--out", "models/whisper-small.en-cleft-lora"],
     ]),
     ("eval_e2", [
-        ["scripts/eval/eval_whisper.py", "--condition", "e1", "--model", "models/whisper-small.en-cleft-lora", "--tag", "lora"],
-        ["scripts/eval/eval_whisper.py", "--condition", "e1-nonword", "--model", "models/whisper-small.en-cleft-lora", "--tag", "lora"],
+        ["pipeline/05_eval_lora/run_evals.py"],
     ]),
     ("report", [
-        ["scripts/eval/error_analysis.py"],
-        ["scripts/eval/make_final_report.py"],
+        ["pipeline/06_report/error_analysis.py"],
+        ["pipeline/06_report/make_final_report.py"],
     ]),
 ]
 
