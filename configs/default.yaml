@@ -1,0 +1,52 @@
+seed: 42
+
+base_model: openai/whisper-small.en
+
+paths:
+  data_root: data
+  raw_cleft: data/core-cleft/core
+  raw_labels: data/labels-cleft
+  librispeech: data/librispeech/LibriSpeech/test-clean
+  processed: data/processed
+  reports: reports
+  models: models
+  adapter_out: models/lora_cleft
+  merged_model: models/whisper-small.en-cleft-lora
+  colab_bundle: colab_bundle.zip
+
+preprocessing:
+  snr_threshold: 8.0
+  trim_top_db: 40
+  trim_pad_ms: 100
+  sample_rate: 16000
+  native_sample_rate: 22050
+  frame_samples: 512
+
+split:
+  test_speakers: ["01M", "03F", "11M", "16M", "30F"]
+  val_speakers: ["09M", "12F", "14F"]
+  primary_prompt_types: ["A", "C"]
+  nonword_prompt_types: ["B"]
+  excluded_prompt_types: ["E"]
+
+b0:
+  word_budget: 1061
+
+lora:
+  r: 16
+  lora_alpha: 32
+  lora_dropout: 0.05
+  target_modules: ["q_proj", "v_proj"]
+  bias: none
+  lr: 1.0e-4
+  epochs: 6
+  batch_size: 1
+  grad_accum: 16
+  warmup_steps: 20
+  early_stop_patience: 2
+  grad_clip: 1.0
+
+generation:
+  no_repeat_ngram_size: 3
+  repetition_penalty: 1.2
+  max_new_tokens: 80

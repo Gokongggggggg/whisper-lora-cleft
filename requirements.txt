@@ -1,0 +1,11 @@
+torch==2.7.1
+transformers==5.9.0
+peft==0.22.0
+jiwer==4.0.0
+librosa==1.0.0
+soundfile==0.14.0
+datasets==5.2.0
+noisereduce==3.0.3
+pyyaml==6.0.2
+numpy==2.2.3
+huggingface-hub==1.33.0

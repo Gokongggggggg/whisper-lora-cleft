@@ -101,7 +101,7 @@ Kurva training (bukti: `models/lora_cleft/train_log.json`):
 Dua komponen kritis yang ditemukan lewat eksperimen (tanpa ini E1 = 330% WER, lihat §6.2):
 
 1. **Anti-hallucination decoding**: `no_repeat_ngram_size=3, repetition_penalty=1.2, max_new_tokens=80` — Whisper rawan repetition-loop di audio anak yang pelan/mumbling.
-2. **Custom text normalizer** (`pipeline/common/normalization.py`): lowercase → strip punctuation → **per-digit expansion** ("1 2 3" ≡ "123" ≡ "one two three" → semuanya "one two three") → buang filler (uh/um/hmm) → collapse spaces.
+2. **Custom text normalizer** (`src/cleft_asr/normalization.py`): lowercase → strip punctuation → **per-digit expansion** ("1 2 3" ≡ "123" ≡ "one two three" → semuanya "one two three") → buang filler (uh/um/hmm) → collapse spaces.
    - Menggantikan `EnglishTextNormalizer` bawaan Whisper yang meng-collapse deretan angka jadi digit concat ("one two three"→"123") — asimetrik dan fatal untuk counting-prompt tipe A.
 
 Metrik: **WER** (jiwer, primary), **CER** (secondary), breakdown S/D/I, per-speaker, RTF (sanity check). Normalisasi diterapkan identik ke reference dan hypothesis di semua kondisi.
@@ -212,21 +212,28 @@ Run pertama tanpa protokol v1.1 menghasilkan **E1 = 330% WER** (I=3,283 pada 1,0
 
 ## 7. Struktur project
 
-Satu stage pipeline = satu folder bernomor; tiap folder bisa jalan sendiri, atau pakai orchestrator.
+Layout ML-engineering standar: config terpusat, logic di package `src/`, entry point CLI tipis di `scripts/`. Satu stage = satu script bernomor.
 
 ```
 ├── README.md
-├── pipeline/
+├── configs/
+│   └── default.yaml          # SEMUA konstanta: paths, split, SNR threshold, LoRA hyperparams, generation constraints, seed
+├── requirements.txt          # versi terpin (tested: Python 3.13, CUDA 11.8)
+├── src/cleft_asr/            # core library
+│   ├── config.py             # YAML loader + path resolver
+│   ├── normalization.py      # text normalizer protocol v1.1 (JANGAN diubah — frozen)
+│   ├── data.py               # inventory, split manifest, SNR audit, quality flags
+│   ├── preprocess.py         # trim silence + B0 subset builder
+│   ├── modeling.py           # Whisper loading, LoRA setup, training loop, merge
+│   ├── evaluate.py           # evaluator terpadu (mode: b0/e1/e1-nonword/e2/e2-nonword)
+│   └── analysis.py           # error analysis + FINAL_REPORT generator
+├── scripts/                  # CLI entry points (argparse + --config)
 │   ├── run_pipeline.py       # orchestrator (idempotent — skip stage yang output-nya ada)
-│   ├── common/               # dipakai lintas stage
-│   │   ├── normalization.py  # text normalizer protocol v1.1
-│   │   └── eval_whisper.py   # core evaluator (kondisi b0/e1/e1-nonword, model apa pun)
-│   ├── 01_data_prep/         # inventory.py → make_split.py → noise_analysis.py
-│   ├── 02_preprocess/        # trim_silence.py, build_b0.py, package_colab.py
-│   ├── 03_eval_pretrained/   # run_evals.py  → B0 + E1 + E1-nonword
-│   ├── 04_train/             # train_lora.py, merge_adapter.py
-│   ├── 05_eval_lora/         # run_evals.py  → E2 (test set identik)
-│   └── 06_report/            # error_analysis.py, make_final_report.py
+│   ├── 01_prepare_data.py    # --step inventory|split|noise|all
+│   ├── 02_preprocess.py      # --step trim|b0|bundle|all
+│   ├── 03_train_lora.py      # [--merge-only] [--epochs N] [--skip-merge]
+│   ├── 04_evaluate.py        # --mode b0|e1|e1-nonword|e2|e2-nonword|all [--model-path] [--out]
+│   └── 05_generate_report.py # --step errors|report|all
 ├── notebooks/
 │   └── colab_train_eval.ipynb  # runner Colab: eval pakai adapter / retrain dari nol
 ├── data/                     # (gitignored — download via rsync, lihat §9)
@@ -236,8 +243,8 @@ Satu stage pipeline = satu folder bernomor; tiap folder bisa jalan sendiri, atau
 │   └── processed/            # wav trim silence (input semua eval/train)
 ├── models/
 │   ├── lora_cleft/           # adapter terbaik (val 32.8% ep5) + train_config/log — IKUT di git
-│   └── whisper-small.en-cleft-lora/  # merged 465MB (gitignored; regenerate: 04_train/merge_adapter.py)
-└── reports/                  # SEMUA bukti & hasil mentah (ikut di git)
+│   └── whisper-small.en-cleft-lora/  # merged 465MB (gitignored; regenerate: 03_train_lora.py --merge-only)
+└── reports/                  # SEMUA bukti & hasil mentah (ikut di git, FROZEN — jangan diubah)
 ```
 
 ### reports/ — arsip bukti
@@ -261,11 +268,11 @@ Satu stage pipeline = satu folder bernomor; tiap folder bisa jalan sendiri, atau
 ### Orchestrator (disarankan)
 
 ```bash
-python pipeline/run_pipeline.py                # semua stage, skip yang sudah ada output-nya
-python pipeline/run_pipeline.py --list         # status tiap stage
-python pipeline/run_pipeline.py --from train   # lanjut dari stage tertentu
-python pipeline/run_pipeline.py --only eval_e2
-python pipeline/run_pipeline.py --force        # rerun semua dari nol
+python scripts/run_pipeline.py                # semua stage, skip yang sudah ada output-nya
+python scripts/run_pipeline.py --list         # status tiap stage
+python scripts/run_pipeline.py --from train   # lanjut dari stage tertentu
+python scripts/run_pipeline.py --only eval_e2
+python scripts/run_pipeline.py --force        # rerun semua dari nol
 ```
 
 Alur stage:
@@ -279,29 +286,34 @@ data ──► preprocess ──► eval_base ──► train ──► eval_e2 
 
 ```bash
 # 01 — data prep (setelah download data, lihat §9)
-python pipeline/01_data_prep/inventory.py          # statistik per speaker → reports/inventory.csv
-python pipeline/01_data_prep/make_split.py         # split FROZEN → reports/split_manifest.json
-python pipeline/01_data_prep/noise_analysis.py     # SNR audit → quality_flags.json
+python scripts/01_prepare_data.py --step inventory   # statistik per speaker → reports/inventory.csv
+python scripts/01_prepare_data.py --step split       # split FROZEN → reports/split_manifest.json
+python scripts/01_prepare_data.py --step noise       # SNR audit → quality_flags.json
 
 # 02 — preprocess
-python pipeline/02_preprocess/trim_silence.py      # → data/processed/cleft/
-python pipeline/02_preprocess/build_b0.py          # subset LibriSpeech → data/processed/librispeech/
-python pipeline/02_preprocess/package_colab.py     # (opsional) → colab_bundle.zip
+python scripts/02_preprocess.py --step trim          # → data/processed/cleft/
+python scripts/02_preprocess.py --step b0            # subset LibriSpeech → data/processed/librispeech/
+python scripts/02_preprocess.py --step bundle        # (opsional) → colab_bundle.zip
 
 # 03 — eval pretrained (B0 + E1 + E1-nonword)
-python pipeline/03_eval_pretrained/run_evals.py
+python scripts/04_evaluate.py --mode b0
+python scripts/04_evaluate.py --mode e1
+python scripts/04_evaluate.py --mode e1-nonword
 
 # 04 — LoRA training + merge (RTX 4050 6GB cukup; Colab T4 juga)
-python pipeline/04_train/train_lora.py --epochs 6 --r 16 --lr 1e-4
-python pipeline/04_train/merge_adapter.py --out models/whisper-small.en-cleft-lora
+python scripts/03_train_lora.py --epochs 6           # train + auto-merge
+python scripts/03_train_lora.py --merge-only         # merge adapter yang udah ada (tanpa train)
 
 # 05 — eval E2 (test set IDENTIK)
-python pipeline/05_eval_lora/run_evals.py
+python scripts/04_evaluate.py --mode e2
+python scripts/04_evaluate.py --mode e2-nonword
 
 # 06 — error analysis + report
-python pipeline/06_report/error_analysis.py
-python pipeline/06_report/make_final_report.py     # → reports/FINAL_REPORT.md
+python scripts/05_generate_report.py --step errors   # → M4_error_analysis.md
+python scripts/05_generate_report.py --step report   # → FINAL_REPORT.md
 ```
+
+Semua script menerima `--config configs/default.yaml` (default) — hyperparameter, path, dan constraint protokol ada di satu file itu.
 
 ### Colab (tanpa setup lokal)
 
