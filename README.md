@@ -331,7 +331,7 @@ Semua script menerima `--config configs/default.yaml` (default) — hyperparamet
 
 ### Colab (tanpa setup lokal, TANPA training ulang)
 
-Cara tercepat: pakai **Drive pack** `cleft_data_and_model.zip` (~1.7GB) — isinya SEMUA yang dibutuhkan, extract langsung run:
+Cara tercepat: pakai **Drive pack** `cleft_data_and_model.zip` (~1.4GB) — isinya SEMUA yang dibutuhkan, extract langsung run:
 
 | Isi pack | Path di zip | Buat apa |
 |---|---|---|
