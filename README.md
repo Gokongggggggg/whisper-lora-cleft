@@ -331,28 +331,32 @@ Semua script menerima `--config configs/default.yaml` (default) — hyperparamet
 
 ### Colab (tanpa setup lokal, TANPA training ulang)
 
-Adapter LoRA hasil training (11MB) sudah ada di repo — di Colab cukup merge + eval (~5 menit, T4 GPU):
+Cara tercepat: pakai **Drive pack** `cleft_data_and_model.zip` (~1.7GB) — isinya SEMUA yang dibutuhkan, extract langsung run:
+
+| Isi pack | Path di zip | Buat apa |
+|---|---|---|
+| Data RAW UPX (wav+txt, 29 speaker) + labels SLT | `data/core-cleft/`, `data/labels-cleft/` | arsip mentah / rerun preprocess dari nol |
+| Data PROCESSED (wav trimmed: train/val/test + B0 LibriSpeech) | `data/processed/` | input langsung eval & training |
+| Adapter LoRA hasil training (+ train config/log) | `models/lora_cleft/` | merge ulang / audit hasil training |
+| **Model FINAL merged** (small.en + LoRA, 465MB) | `models/whisper-small.en-cleft-lora/` | langsung dipakai eval E2, tanpa step merge |
+| Manifests (split frozen, quality flags, b0) | `reports/data_audit/` | rujukan eval |
 
 ```bash
+# 1. clone repo (dapat kode + reports + configs)
 !git clone https://github.com/Gokongggggggg/whisper-lora-cleft.git /content/cleft
 %cd /content/cleft
 !pip install -q -r requirements.txt
 
-# data — pilih salah satu:
-# (a) rsync langsung dari UltraSuite (~625MB):
-!rsync -a --include='*/' --include='*.wav' --include='*.txt' --exclude='*' ultrasuite-rsync.inf.ed.ac.uk::ultrasuite/core-cleft data/
-# (b) ATAU unzip cleft_data_and_model.zip dari Google Drive (isi: wav processed trimmed + adapter LoRA hasil training; skip step trim):
-#     from google.colab import drive; drive.mount('/content/drive')
-#     !unzip -q -o /content/drive/MyDrive/cleft_data_and_model.zip -d /content/cleft
+# 2. mount Drive + extract pack (upload cleft_data_and_model.zip ke MyDrive/ dulu)
+from google.colab import drive; drive.mount('/content/drive')
+!unzip -q -o /content/drive/MyDrive/cleft_data_and_model.zip -d /content/cleft
 
-# kalau pakai rute (a), trim silence dulu:
-!python scripts/02_preprocess.py --step trim
-
-# merge adapter (tanpa training) + eval E2:
-!python scripts/03_train_lora.py --merge-only
+# 3. LANGSUNG eval E2 — tidak perlu rsync, trim, merge, atau training apa pun
 !python scripts/04_evaluate.py --mode e2
 # hasil: reports/metrics/eval_e1_lora.json — harusnya WER 13.25% / CER 9.69%
 ```
+
+Alternatif tanpa Drive pack (download data manual): rsync dari UltraSuite (~625MB, lihat §9) → `python scripts/02_preprocess.py --step trim` → `python scripts/03_train_lora.py --merge-only` → `python scripts/04_evaluate.py --mode e2`.
 
 Training dari nol di Colab tetap bisa kalau mau (`python scripts/03_train_lora.py --epochs 6`, ~25–45 menit di T4), tapi tidak diperlukan untuk mereproduksi E2.
 

@@ -8,7 +8,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
-from cleft_asr import data, preprocess
+from cleft_asr import preprocess
 from cleft_asr.config import PROJECT_ROOT, load_config
 
 
@@ -48,42 +48,65 @@ def run_b0(config):
 
 
 def run_pack(config):
-    manifest = data.load_split_manifest(config)
     pack_path = PROJECT_ROOT / config["paths"]["drive_pack"]
-    wav_count = 0
-    with zipfile.ZipFile(pack_path, "w", zipfile.ZIP_DEFLATED) as pack:
-        for split in ["train", "val", "test"]:
-            for utterance in manifest["splits"][split]:
-                if utterance["role"] not in ("primary", "nonword"):
-                    continue
-                wav_path = (
-                    PROJECT_ROOT
-                    / "data"
-                    / "processed"
-                    / "cleft"
-                    / split
-                    / f"{utterance['id']}.wav"
-                )
-                if wav_path.exists():
-                    pack.write(
-                        wav_path, f"data/processed/cleft/{split}/{utterance['id']}.wav"
-                    )
-                    wav_count += 1
-        adapter_dir = PROJECT_ROOT / config["paths"]["adapter_out"]
-        model_files = sorted(adapter_dir.rglob("*"))
-        model_count = 0
-        for model_file in model_files:
-            if model_file.is_file():
-                pack.write(model_file, model_file.relative_to(PROJECT_ROOT).as_posix())
-                model_count += 1
-        audit_dir = config["paths"]["reports_data_audit"]
-        for report_file in ["split_manifest.json", "quality_flags.json"]:
+    counts = {"raw": 0, "processed": 0, "model": 0, "other": 0}
+
+    def add_tree(pack, source_dir, arcname_prefix, counter_key, extensions=None):
+        source_path = PROJECT_ROOT / source_dir
+        if not source_path.exists():
+            return
+        for file_path in sorted(source_path.rglob("*")):
+            if not file_path.is_file():
+                continue
+            if extensions is not None and file_path.suffix.lower() not in extensions:
+                continue
             pack.write(
-                PROJECT_ROOT / audit_dir / report_file, f"{audit_dir}/{report_file}"
+                file_path,
+                f"{arcname_prefix}/{file_path.relative_to(source_path).as_posix()}",
             )
+            counts[counter_key] += 1
+
+    with zipfile.ZipFile(pack_path, "w", zipfile.ZIP_DEFLATED) as pack:
+        add_tree(
+            pack,
+            config["paths"]["raw_cleft"],
+            "data/core-cleft/core",
+            "raw",
+            {".wav", ".txt"},
+        )
+        add_tree(pack, config["paths"]["raw_labels"], "data/labels-cleft", "raw")
+        add_tree(
+            pack, "data/processed/cleft", "data/processed/cleft", "processed", {".wav"}
+        )
+        add_tree(
+            pack,
+            "data/processed/librispeech",
+            "data/processed/librispeech",
+            "processed",
+            {".wav"},
+        )
+        add_tree(
+            pack,
+            config["paths"]["adapter_out"],
+            config["paths"]["adapter_out"],
+            "model",
+        )
+        merged_dir = config["paths"]["merged_model"]
+        add_tree(pack, merged_dir, merged_dir, "model")
+        audit_dir = config["paths"]["reports_data_audit"]
+        for report_file in [
+            "split_manifest.json",
+            "quality_flags.json",
+            "b0_manifest.json",
+        ]:
+            source_file = PROJECT_ROOT / audit_dir / report_file
+            if source_file.exists():
+                pack.write(source_file, f"{audit_dir}/{report_file}")
+                counts["other"] += 1
     size_mb = pack_path.stat().st_size / 1e6
     print(
-        f"{pack_path.name}: {wav_count} wavs (data) + {model_count} model files (adapter LoRA hasil training) + manifests, {size_mb:.1f} MB"
+        f"{pack_path.name}: raw={counts['raw']} processed={counts['processed']} "
+        f"model={counts['model']} manifests={counts['other']} — {size_mb:.1f} MB"
     )
 
 
