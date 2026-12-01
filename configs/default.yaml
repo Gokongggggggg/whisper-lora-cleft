@@ -15,7 +15,7 @@ paths:
   models: models
   adapter_out: models/lora_cleft
   merged_model: models/whisper-small.en-cleft-lora
-  colab_bundle: colab_bundle.zip
+  drive_pack: cleft_data_and_model.zip
 
 preprocessing:
   snr_threshold: 8.0

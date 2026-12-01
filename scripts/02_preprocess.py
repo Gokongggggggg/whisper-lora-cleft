@@ -1,4 +1,4 @@
-"""Stage 02 — silence trimming, B0 clean-baseline subset, Colab bundle."""
+"""Stage 02 — silence trimming, B0 clean-baseline subset, Drive pack (data + trained model)."""
 
 import argparse
 import json
@@ -47,11 +47,11 @@ def run_b0(config):
     )
 
 
-def run_bundle(config):
+def run_pack(config):
     manifest = data.load_split_manifest(config)
-    bundle_path = PROJECT_ROOT / config["paths"]["colab_bundle"]
+    pack_path = PROJECT_ROOT / config["paths"]["drive_pack"]
     wav_count = 0
-    with zipfile.ZipFile(bundle_path, "w", zipfile.ZIP_STORED) as bundle:
+    with zipfile.ZipFile(pack_path, "w", zipfile.ZIP_DEFLATED) as pack:
         for split in ["train", "val", "test"]:
             for utterance in manifest["splits"][split]:
                 if utterance["role"] not in ("primary", "nonword"):
@@ -65,42 +65,40 @@ def run_bundle(config):
                     / f"{utterance['id']}.wav"
                 )
                 if wav_path.exists():
-                    bundle.write(
+                    pack.write(
                         wav_path, f"data/processed/cleft/{split}/{utterance['id']}.wav"
                     )
                     wav_count += 1
+        adapter_dir = PROJECT_ROOT / config["paths"]["adapter_out"]
+        model_files = sorted(adapter_dir.rglob("*"))
+        model_count = 0
+        for model_file in model_files:
+            if model_file.is_file():
+                pack.write(model_file, model_file.relative_to(PROJECT_ROOT).as_posix())
+                model_count += 1
         audit_dir = config["paths"]["reports_data_audit"]
         for report_file in ["split_manifest.json", "quality_flags.json"]:
-            bundle.write(
+            pack.write(
                 PROJECT_ROOT / audit_dir / report_file, f"{audit_dir}/{report_file}"
             )
-        bundle.write(PROJECT_ROOT / "configs" / "default.yaml", "configs/default.yaml")
-        source_files = sorted((PROJECT_ROOT / "src" / "cleft_asr").glob("*.py"))
-        for source_file in source_files:
-            bundle.write(source_file, f"src/cleft_asr/{source_file.name}")
-        script_files = sorted((PROJECT_ROOT / "scripts").glob("*.py"))
-        for script_file in script_files:
-            bundle.write(script_file, f"scripts/{script_file.name}")
-    size_mb = bundle_path.stat().st_size / 1e6
+    size_mb = pack_path.stat().st_size / 1e6
     print(
-        f"colab_bundle.zip: {wav_count} wavs + manifests + src + scripts, {size_mb:.1f} MB"
+        f"{pack_path.name}: {wav_count} wavs (data) + {model_count} model files (adapter LoRA hasil training) + manifests, {size_mb:.1f} MB"
     )
 
 
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--config", default=None)
-    parser.add_argument(
-        "--step", choices=["trim", "b0", "bundle", "all"], default="all"
-    )
+    parser.add_argument("--step", choices=["trim", "b0", "pack", "all"], default="all")
     args = parser.parse_args()
     config = load_config(args.config)
     if args.step in ("trim", "all"):
         run_trim(config)
     if args.step in ("b0", "all"):
         run_b0(config)
-    if args.step in ("bundle",):
-        run_bundle(config)
+    if args.step in ("pack",):
+        run_pack(config)
 
 
 if __name__ == "__main__":

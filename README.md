@@ -230,7 +230,7 @@ Layout ML-engineering standar: config terpusat, logic di package `src/`, entry p
 ├── scripts/                  # CLI entry points (argparse + --config)
 │   ├── run_pipeline.py       # orchestrator (idempotent — skip stage yang output-nya ada)
 │   ├── 01_prepare_data.py    # --step inventory|split|noise|all
-│   ├── 02_preprocess.py      # --step trim|b0|bundle|all
+│   ├── 02_preprocess.py      # --step trim|b0|pack|all
 │   ├── 03_train_lora.py      # [--merge-only] [--epochs N] [--skip-merge]
 │   ├── 04_evaluate.py        # --mode b0|e1|e1-nonword|e2|e2-nonword|all [--model-path] [--out]
 │   └── 05_generate_report.py # --step errors|report|all
@@ -307,7 +307,7 @@ python scripts/01_prepare_data.py --step noise       # SNR audit → quality_fla
 # 02 — preprocess
 python scripts/02_preprocess.py --step trim          # → data/processed/cleft/
 python scripts/02_preprocess.py --step b0            # subset LibriSpeech → data/processed/librispeech/
-python scripts/02_preprocess.py --step bundle        # (opsional) → colab_bundle.zip
+python scripts/02_preprocess.py --step pack          # (opsional) → cleft_data_and_model.zip (buat upload ke Drive)
 
 # 03 — eval pretrained (B0 + E1 + E1-nonword)
 python scripts/04_evaluate.py --mode b0
@@ -341,9 +341,9 @@ Adapter LoRA hasil training (11MB) sudah ada di repo — di Colab cukup merge + 
 # data — pilih salah satu:
 # (a) rsync langsung dari UltraSuite (~625MB):
 !rsync -a --include='*/' --include='*.wav' --include='*.txt' --exclude='*' ultrasuite-rsync.inf.ed.ac.uk::ultrasuite/core-cleft data/
-# (b) ATAU unzip colab_bundle.zip dari Google Drive (wav sudah trimmed, skip step trim):
+# (b) ATAU unzip cleft_data_and_model.zip dari Google Drive (isi: wav processed trimmed + adapter LoRA hasil training; skip step trim):
 #     from google.colab import drive; drive.mount('/content/drive')
-#     !unzip -q -o /content/drive/MyDrive/colab_bundle.zip -d /content/cleft
+#     !unzip -q -o /content/drive/MyDrive/cleft_data_and_model.zip -d /content/cleft
 
 # kalau pakai rute (a), trim silence dulu:
 !python scripts/02_preprocess.py --step trim

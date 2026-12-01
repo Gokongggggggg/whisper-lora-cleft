@@ -4,7 +4,7 @@ data/
 # model merged 465MB (regenerate: python scripts/03_train_lora.py --merge-only)
 models/whisper-small.en-cleft-lora/
 
-# bundle Colab 460MB (regenerate: python scripts/02_preprocess.py --step bundle)
+# Drive pack: data + model hasil training (regenerate: python scripts/02_preprocess.py --step pack)
 *.zip
 
 # session/tool artifacts
