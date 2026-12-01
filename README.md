@@ -234,8 +234,6 @@ Layout ML-engineering standar: config terpusat, logic di package `src/`, entry p
 │   ├── 03_train_lora.py      # [--merge-only] [--epochs N] [--skip-merge]
 │   ├── 04_evaluate.py        # --mode b0|e1|e1-nonword|e2|e2-nonword|all [--model-path] [--out]
 │   └── 05_generate_report.py # --step errors|report|all
-├── notebooks/
-│   └── colab_train_eval.ipynb  # runner Colab: eval pakai adapter / retrain dari nol
 ├── data/                     # (gitignored — download via rsync, lihat §9)
 │   ├── core-cleft/           # UPX mentah: wav+txt 29 speaker
 │   ├── labels-cleft/         # 291 TextGrid SLT
@@ -331,9 +329,32 @@ python scripts/05_generate_report.py --step report   # → FINAL_REPORT.md
 
 Semua script menerima `--config configs/default.yaml` (default) — hyperparameter, path, dan constraint protokol ada di satu file itu.
 
-### Colab (tanpa setup lokal)
+### Colab (tanpa setup lokal, TANPA training ulang)
 
-Buka `notebooks/colab_train_eval.ipynb` di Colab (T4 GPU): clone repo (perlu PAT karena repo private) → rsync data → **Opsi A** eval E2 pakai adapter yang sudah dilatih (~5 menit) atau **Opsi B** retrain dari nol (~25–45 menit). Adapter LoRA (11MB) ikut di git, jadi tidak wajib training ulang.
+Adapter LoRA hasil training (11MB) sudah ada di repo — di Colab cukup merge + eval (~5 menit, T4 GPU):
+
+```bash
+!git clone https://github.com/Gokongggggggg/whisper-lora-cleft.git /content/cleft
+%cd /content/cleft
+!pip install -q -r requirements.txt
+
+# data — pilih salah satu:
+# (a) rsync langsung dari UltraSuite (~625MB):
+!rsync -a --include='*/' --include='*.wav' --include='*.txt' --exclude='*' ultrasuite-rsync.inf.ed.ac.uk::ultrasuite/core-cleft data/
+# (b) ATAU unzip colab_bundle.zip dari Google Drive (wav sudah trimmed, skip step trim):
+#     from google.colab import drive; drive.mount('/content/drive')
+#     !unzip -q -o /content/drive/MyDrive/colab_bundle.zip -d /content/cleft
+
+# kalau pakai rute (a), trim silence dulu:
+!python scripts/02_preprocess.py --step trim
+
+# merge adapter (tanpa training) + eval E2:
+!python scripts/03_train_lora.py --merge-only
+!python scripts/04_evaluate.py --mode e2
+# hasil: reports/metrics/eval_e1_lora.json — harusnya WER 13.25% / CER 9.69%
+```
+
+Training dari nol di Colab tetap bisa kalau mau (`python scripts/03_train_lora.py --epochs 6`, ~25–45 menit di T4), tapi tidak diperlukan untuk mereproduksi E2.
 
 ---
 
