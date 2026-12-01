@@ -52,7 +52,7 @@ def run_bundle(config):
     bundle_path = PROJECT_ROOT / config["paths"]["colab_bundle"]
     wav_count = 0
     with zipfile.ZipFile(bundle_path, "w", zipfile.ZIP_STORED) as bundle:
-        for split in ["train", "val"]:
+        for split in ["train", "val", "test"]:
             for utterance in manifest["splits"][split]:
                 if utterance["role"] not in ("primary", "nonword"):
                     continue
