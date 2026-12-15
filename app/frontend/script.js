@@ -31,7 +31,7 @@ let recordingSampleRate = 0;
 
 // Chunk configuration
 const CHUNK_DURATION = 3;
-const CHUNK_OVERLAP = 1;
+const CHUNK_OVERLAP = 0.5;
 const MIN_FINAL_DURATION = 0.5;
 
 let chunkWorker = null;
@@ -136,6 +136,27 @@ async function startRecording() {
         isRecording = false;
         cleanupAudio();
     }
+}
+
+// Calculate audio energy using RMS
+function calculateRMS(audioData) {
+    if (!audioData || audioData.length === 0) {
+        return 0;
+    }
+    let sum = 0;
+
+    for (let i = 0; i < audioData.length; i++) {
+        sum += audioData[i] * audioData[i];
+    }
+    return Math.sqrt(sum / audioData.length);
+}
+
+// Detect whether audio contains meaningful sound
+function isSpeechCandidate(audioData) {
+    const rms = calculateRMS(audioData);
+    console.log("Audio RMS:", rms.toFixed(5));
+    // Initial threshold; must be calibrated using real recordings
+    return rms >= 0.018;
 }
 
 // Add newly captured audio to the queue
@@ -265,9 +286,15 @@ async function processAvailableChunks(flush = false) {
                 audioData = newAudio;
             }
 
-            // Preserve the last 1 second for the next chunk
+            // Preserve overlap for the next chunk
             overlapTail = audioData.slice(-overlapSamples);
             hasSentFirstChunk = true;
+
+            // Skip chunks with very low audio energy
+            if (!isSpeechCandidate(audioData)) {
+                console.log("Silent/noise chunk skipped");
+                continue;
+            }
 
             const wavBlob = createWavBlob(
                 [audioData],
