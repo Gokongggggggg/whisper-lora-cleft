@@ -1,4 +1,3 @@
-
 const backendStatus = document.getElementById("backendStatus");
 const statusDot = document.getElementById("statusDot");
 const connectionLabel = document.getElementById("connectionLabel");
@@ -13,9 +12,28 @@ const liveIndicator = document.getElementById("liveIndicator");
 const transcript = document.getElementById("transcript");
 const clearButton = document.getElementById("clearButton");
 
+// Audio file upload elements
+const audioFileInput = document.getElementById("audioFileInput");
+const uploadButton = document.getElementById("uploadButton");
+const removeAudioButton = document.getElementById("removeAudioButton");
+const uploadDropzone = document.getElementById("uploadDropzone");
+const uploadFileName = document.getElementById("uploadFileName");
+const uploadFileInfo = document.getElementById("uploadFileInfo");
+const uploadProgress = document.getElementById("uploadProgress");
+const uploadProgressLabel = document.getElementById("uploadProgressLabel");
+const uploadProgressPercent = document.getElementById("uploadProgressPercent");
+const uploadProgressFill = document.getElementById("uploadProgressFill");
+const uploadProgressDetail = document.getElementById("uploadProgressDetail");
+const uploadMessage = document.getElementById("uploadMessage");
+const audioPreview = document.getElementById("audioPreview");
+const audioPreviewPlayer = document.getElementById("audioPreviewPlayer");
+
 // Recording state
 let isRecording = false;
 let isProcessing = false;
+let isUploading = false;
+let selectedAudioFile = null;
+let selectedAudioObjectUrl = null;
 
 // Audio resources
 let audioStream = null;
@@ -53,7 +71,9 @@ async function checkBackend() {
         backendStatus.textContent = "Backend connected";
         statusDot.classList.add("online");
         connectionLabel.textContent = "CONNECTED";
+
         recordButton.disabled = false;
+        uploadButton.disabled = !selectedAudioFile;
 
     } catch (error) {
         console.error("Backend connection error:", error);
@@ -61,7 +81,9 @@ async function checkBackend() {
         backendStatus.textContent = "Backend is offline";
         statusDot.classList.remove("online");
         connectionLabel.textContent = "OFFLINE";
+
         recordButton.disabled = true;
+        uploadButton.disabled = true;
     }
 }
 
@@ -143,20 +165,24 @@ function calculateRMS(audioData) {
     if (!audioData || audioData.length === 0) {
         return 0;
     }
+
     let sum = 0;
 
     for (let i = 0; i < audioData.length; i++) {
         sum += audioData[i] * audioData[i];
     }
+
     return Math.sqrt(sum / audioData.length);
 }
 
 // Detect whether audio contains meaningful sound
 function isSpeechCandidate(audioData) {
     const rms = calculateRMS(audioData);
+
     console.log("Audio RMS:", rms.toFixed(5));
+
     // Initial threshold; must be calibrated using real recordings
-    return rms >= 0.018;
+    return rms >= 0.025;
 }
 
 // Add newly captured audio to the queue
@@ -216,7 +242,7 @@ function concatenateAudio(first, second) {
     return combined;
 }
 
-// Process queued audio sequentially
+// Process queued microphone audio sequentially
 async function processAvailableChunks(flush = false) {
     if (chunkWorker) {
         await chunkWorker;
@@ -431,11 +457,15 @@ function updateTranscript(newText) {
 
     recordStatus.textContent = isRecording
         ? "Listening and transcribing..."
-        : "Transcription completed";
+        : isUploading
+            ? "Transcribing uploaded audio..."
+            : "Transcription completed";
 
     recordHint.textContent = isRecording
         ? "Your transcription is being updated"
-        : "You can record another sentence";
+        : isUploading
+            ? "Your uploaded audio is being processed"
+            : "You can record another sentence or upload another file";
 }
 
 // Stop recording
@@ -590,6 +620,356 @@ function createWavBlob(chunks, sampleRate) {
     );
 }
 
+// Format file size for the upload panel
+function formatFileSize(bytes) {
+    if (bytes < 1024 * 1024) {
+        return `${(bytes / 1024).toFixed(1)} KB`;
+    }
+
+    return `${(bytes / (1024 * 1024)).toFixed(2)} MB`;
+}
+
+function setUploadProgress(percent, label, detail) {
+    const safePercent = Math.max(0, Math.min(100, percent));
+
+    uploadProgress.hidden = false;
+    uploadProgressLabel.textContent = label;
+    uploadProgressPercent.textContent = `${Math.round(safePercent)}%`;
+    uploadProgressFill.style.width = `${safePercent}%`;
+    uploadProgressDetail.textContent = detail;
+}
+
+function resetUploadProgress() {
+    uploadProgress.hidden = true;
+    uploadProgressLabel.textContent = "Preparing audio...";
+    uploadProgressPercent.textContent = "0%";
+    uploadProgressFill.style.width = "0%";
+    uploadProgressDetail.textContent = "Your audio is being processed in short segments.";
+}
+
+function clearAudioPreview() {
+    audioPreviewPlayer.pause();
+    audioPreviewPlayer.removeAttribute("src");
+    audioPreviewPlayer.load();
+    audioPreview.hidden = true;
+
+    if (selectedAudioObjectUrl) {
+        URL.revokeObjectURL(selectedAudioObjectUrl);
+        selectedAudioObjectUrl = null;
+    }
+}
+
+function resetSelectedAudio() {
+    selectedAudioFile = null;
+    audioFileInput.value = "";
+    clearAudioPreview();
+
+    uploadFileName.textContent = "Choose an audio file";
+    uploadFileInfo.textContent = "Click to browse your device · Audio formats supported by your browser";
+
+    uploadDropzone.classList.remove("has-file");
+
+    uploadButton.disabled = true;
+    removeAudioButton.disabled = true;
+
+    uploadMessage.textContent = "";
+
+    resetUploadProgress();
+}
+
+function handleAudioFile(file) {
+    if (!file) return;
+
+    if (isRecording || isProcessing) return;
+
+    const allowedAudioExtension = /\.(wav|mp3|m4a|ogg|oga|webm|flac|aac)$/i.test(file.name);
+    const hasAudioMimeType = Boolean(file.type && file.type.startsWith("audio/"));
+
+    if (!hasAudioMimeType && !allowedAudioExtension) {
+        uploadMessage.textContent = "Unsupported file type. Please choose an audio file.";
+        return;
+    }
+
+    // Maximum source file size: 100 MB
+    const maxFileSize = 100 * 1024 * 1024;
+
+    if (file.size === 0) {
+        uploadMessage.textContent = "The selected file is empty.";
+        return;
+    }
+
+    if (file.size > maxFileSize) {
+        uploadMessage.textContent = "The audio file is too large. Please choose a file smaller than 100 MB.";
+        return;
+    }
+
+    // Create a local preview so the user can listen before transcription.
+    clearAudioPreview();
+    selectedAudioFile = file;
+    selectedAudioObjectUrl = URL.createObjectURL(file);
+    audioPreviewPlayer.src = selectedAudioObjectUrl;
+    audioPreview.hidden = false;
+    audioPreviewPlayer.load();
+
+    uploadFileName.textContent = file.name;
+    uploadFileInfo.textContent = `${formatFileSize(file.size)} · Ready to transcribe`;
+
+    uploadDropzone.classList.add("has-file");
+
+    uploadButton.disabled = connectionLabel.textContent !== "CONNECTED";
+    removeAudioButton.disabled = false;
+
+    uploadMessage.textContent = "";
+
+    resetUploadProgress();
+}
+
+// Convert decoded browser audio to mono Float32 samples
+function decodeToMono(audioBuffer) {
+    const channelCount = audioBuffer.numberOfChannels;
+    const length = audioBuffer.length;
+
+    const mono = new Float32Array(length);
+
+    if (channelCount === 1) {
+        mono.set(audioBuffer.getChannelData(0));
+        return mono;
+    }
+
+    for (let channel = 0; channel < channelCount; channel++) {
+        const channelData = audioBuffer.getChannelData(channel);
+
+        for (let i = 0; i < length; i++) {
+            mono[i] += channelData[i] / channelCount;
+        }
+    }
+
+    return mono;
+}
+
+// Process uploaded audio in 3-second windows with 0.5-second overlap
+async function transcribeUploadedAudio() {
+    if (!selectedAudioFile || isRecording || isProcessing) return;
+
+    isProcessing = true;
+    isUploading = true;
+
+    uploadButton.disabled = true;
+    removeAudioButton.disabled = true;
+    audioFileInput.disabled = true;
+
+    recordButton.disabled = true;
+    clearButton.disabled = true;
+
+    uploadMessage.textContent = "Decoding audio in your browser...";
+
+    liveIndicator.classList.remove("active");
+    liveIndicator.innerHTML = "<span></span> UPLOADING";
+
+    recordStatus.textContent = "Preparing uploaded audio...";
+    recordHint.textContent = "Please keep this page open while the audio is processed";
+
+    // Start a fresh transcript for this upload
+    finalTranscript = "";
+    transcript.textContent = "Processing uploaded audio...";
+
+    let temporaryAudioContext = null;
+
+    try {
+        const fileBuffer = await selectedAudioFile.arrayBuffer();
+
+        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+        if (!AudioContextClass) {
+            throw new Error("This browser does not support audio decoding. Please use a recent version of Chrome or Edge.");
+        }
+
+        temporaryAudioContext = new AudioContextClass();
+        if (temporaryAudioContext.state === "suspended") {
+            await temporaryAudioContext.resume();
+        }
+
+        let decodedAudio;
+        try {
+            decodedAudio = await temporaryAudioContext.decodeAudioData(
+                fileBuffer.slice(0)
+            );
+        } catch (decodeError) {
+            throw new Error("The browser cannot decode this audio format. Try WAV, MP3, or M4A, then upload again.");
+        }
+
+        const monoAudio = decodeToMono(decodedAudio);
+        const sampleRate = decodedAudio.sampleRate;
+
+        if (!monoAudio.length || !sampleRate) {
+            throw new Error("The selected audio file contains no readable audio.");
+        }
+
+        const windowSamples = Math.floor(
+            sampleRate * CHUNK_DURATION
+        );
+
+        const overlapSamples = Math.floor(
+            sampleRate * CHUNK_OVERLAP
+        );
+
+        const strideSamples = windowSamples - overlapSamples;
+
+        // Build chunk positions first so the progress counter always matches
+        // the number of requests. Keep the 0.5-second overlap and avoid sending
+        // a tiny trailing fragment that adds almost no new audio.
+        const chunkStarts = [0];
+        let nextStart = 0;
+
+        while (
+            nextStart + windowSamples < monoAudio.length - overlapSamples
+        ) {
+            nextStart += strideSamples;
+            chunkStarts.push(nextStart);
+        }
+
+        const totalChunks = chunkStarts.length;
+        let completedChunks = 0;
+
+        uploadMessage.textContent = "Audio decoded successfully. Starting transcription...";
+
+        setUploadProgress(
+            0,
+            "Transcribing audio...",
+            `0 of ${totalChunks} segments processed`
+        );
+
+        for (const start of chunkStarts) {
+            const end = Math.min(
+                start + windowSamples,
+                monoAudio.length
+            );
+
+            const audioSegment = monoAudio.slice(start, end);
+
+            if (audioSegment.length === 0) break;
+
+            const wavBlob = createWavBlob(
+                [audioSegment],
+                sampleRate
+            );
+
+            const result = await sendChunkToBackend(wavBlob);
+
+            if (result) {
+                updateTranscript(result);
+            }
+
+            completedChunks++;
+
+            const progress = (
+                completedChunks / totalChunks
+            ) * 100;
+
+            setUploadProgress(
+                progress,
+                progress >= 100
+                    ? "Finishing transcription..."
+                    : "Transcribing audio...",
+                `${completedChunks} of ${totalChunks} segments processed`
+            );
+        }
+
+        if (!finalTranscript) {
+            transcript.textContent = "No speech recognized in this audio.";
+        }
+
+        setUploadProgress(
+            100,
+            "Transcription completed",
+            `${completedChunks} of ${totalChunks} segments processed`
+        );
+
+        uploadMessage.textContent = "Your audio has been transcribed successfully.";
+
+        recordStatus.textContent = "Transcription completed";
+        recordHint.textContent = "You can upload another file or use the microphone";
+
+    } catch (error) {
+        console.error("Audio upload transcription error:", error);
+
+        uploadMessage.textContent = error.message ||
+            "Unable to process this audio file.";
+
+        recordStatus.textContent = "Audio transcription failed";
+        recordHint.textContent = "Try another audio file or check the browser-supported formats";
+
+        if (!finalTranscript) {
+            transcript.textContent = "Transcription could not be completed.";
+        }
+
+    } finally {
+        if (
+            temporaryAudioContext &&
+            temporaryAudioContext.state !== "closed"
+        ) {
+            await temporaryAudioContext.close().catch(error => {
+                console.warn("AudioContext close error:", error);
+            });
+        }
+
+        isUploading = false;
+        isProcessing = false;
+
+        // Keep the preview available after transcription, but stop playback.
+        audioPreviewPlayer.pause();
+
+        audioFileInput.disabled = false;
+
+        uploadButton.disabled = !selectedAudioFile;
+        removeAudioButton.disabled = !selectedAudioFile;
+
+        recordButton.disabled = connectionLabel.textContent !== "CONNECTED";
+        clearButton.disabled = false;
+
+        liveIndicator.classList.remove("active");
+        liveIndicator.innerHTML = "<span></span> READY";
+    }
+}
+
+// File picker
+audioFileInput.addEventListener("change", event => {
+    handleAudioFile(event.target.files[0]);
+});
+
+// Upload button
+uploadButton.addEventListener(
+    "click",
+    transcribeUploadedAudio
+);
+
+// Remove selected audio
+removeAudioButton.addEventListener("click", () => {
+    if (!isProcessing) {
+        resetSelectedAudio();
+    }
+});
+
+// Drag and drop support
+uploadDropzone.addEventListener("dragover", event => {
+    event.preventDefault();
+
+    if (!isProcessing) {
+        uploadDropzone.classList.add("drag-over");
+    }
+});
+
+uploadDropzone.addEventListener("dragleave", () => {
+    uploadDropzone.classList.remove("drag-over");
+});
+
+uploadDropzone.addEventListener("drop", event => {
+    event.preventDefault();
+
+    uploadDropzone.classList.remove("drag-over");
+
+    handleAudioFile(event.dataTransfer.files[0]);
+});
+
 // Record button
 recordButton.addEventListener("click", async () => {
     if (isProcessing) return;
@@ -621,3 +1001,10 @@ clearButton.addEventListener("click", () => {
 
 // Initialize
 checkBackend();
+
+window.addEventListener("pagehide", () => {
+    if (selectedAudioObjectUrl) {
+        URL.revokeObjectURL(selectedAudioObjectUrl);
+        selectedAudioObjectUrl = null;
+    }
+});
